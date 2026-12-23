@@ -1,0 +1,293 @@
+# =============================================================================
+# Itopsy — Podman / Docker Compose
+# -----------------------------------------------------------------------------
+# Usage:
+#   cp .env.example .env && $EDITOR .env
+#   podman-compose up -d                      # graph + hub + UI + Keycloak (sign-in)
+#   podman-compose --profile ai up -d         # + local LLM (Ollama)
+#   podman-compose --profile agent up -d      # + an agent scanning this host
+#   podman-compose --profile tools up -d      # + Memgraph Lab
+#   podman-compose down -v                    # tear down + remove volumes
+#
+# Ports bind to 127.0.0.1 by default. Remote agents need to reach the hub:
+# set HUB_BIND=0.0.0.0 in .env (and put TLS in front of it in production).
+# Users sign in to the UI through Keycloak; see docs/authentication.md.
+# =============================================================================
+
+volumes:
+  memgraph_data:
+    name: itopsy_memgraph_data
+  memgraph_logs:
+    name: itopsy_memgraph_logs
+  hub_data:
+    name: itopsy_hub_data
+  ollama_models:
+    name: itopsy_ollama_models
+  agent_intel:
+    name: itopsy_agent_intel
+  agent_bin:
+    name: itopsy_agent_bin
+  keycloak_db:
+    name: itopsy_keycloak_db
+
+x-common-env: &common-env
+  TZ: ${TZ:-UTC}
+
+x-graph-env: &graph-env
+  ITOPSY_GRAPHDB_URI: bolt://memgraph:7687
+  ITOPSY_GRAPHDB_USERNAME: ${MEMGRAPH_USER:-}
+  ITOPSY_GRAPHDB_PASSWORD: ${MEMGRAPH_PASSWORD:-}
+
+networks:
+  itopsy_net:
+    driver: bridge
+
+services:
+  # ---------------------------------------------------------------------------
+  # Memgraph — the security graph (hosts, identity, software, vulnerabilities)
+  # MAGE ships graph algorithms (shortest paths, centrality, ...) in-image.
+  # ---------------------------------------------------------------------------
+  memgraph:
+    image: docker.io/memgraph/memgraph-mage:3.12.0
+    container_name: itopsy_memgraph
+    command:
+      - "--also-log-to-stderr=false"
+      - "--storage-properties-on-edges=true"
+      - "--telemetry-enabled=false" # on by default in Memgraph
+    environment:
+      <<: *common-env
+      MEMGRAPH_USER: ${MEMGRAPH_USER:-}
+      MEMGRAPH_PASSWORD: ${MEMGRAPH_PASSWORD:-}
+    ports:
+      - "127.0.0.1:7687:7687" # Bolt
+    volumes:
+      - memgraph_data:/var/lib/memgraph
+      - memgraph_logs:/var/log/memgraph
+      # Custom query modules (kept as a subdirectory so MAGE modules stay visible)
+      # - ./memgraph/modules:/usr/lib/memgraph/query_modules/custom
+    networks: [itopsy_net]
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "echo 'RETURN 1;' | mgconsole ${MEMGRAPH_USER:+--username $MEMGRAPH_USER --password $MEMGRAPH_PASSWORD} || exit 1",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+    restart: unless-stopped
+
+  # ---------------------------------------------------------------------------
+  # Hub — central API. Agents upload intel bundles; the hub merges them into
+  # the graph. Also used by the UI for manual imports and agent status.
+  # ---------------------------------------------------------------------------
+  hub:
+    build:
+      context: ./collector
+      target: hub
+    image: localhost/itopsy-hub:latest
+    container_name: itopsy_hub
+    environment:
+      <<: [*common-env, *graph-env]
+      ITOPSY_AGENT_TOKEN: ${ITOPSY_AGENT_TOKEN:?set ITOPSY_AGENT_TOKEN in .env}
+      ITOPSY_ADMIN_TOKEN: ${ITOPSY_ADMIN_TOKEN:?set ITOPSY_ADMIN_TOKEN in .env}
+      ITOPSY_SECRETS_KEY: ${ITOPSY_SECRETS_KEY:-}
+      ITOPSY_SMTP_HOST: ${ITOPSY_SMTP_HOST:-}
+      ITOPSY_SMTP_PORT: ${ITOPSY_SMTP_PORT:-}
+      ITOPSY_SMTP_TLS: ${ITOPSY_SMTP_TLS:-}
+      ITOPSY_SMTP_USERNAME: ${ITOPSY_SMTP_USERNAME:-}
+      ITOPSY_SMTP_PASSWORD: ${ITOPSY_SMTP_PASSWORD:-}
+      ITOPSY_SMTP_FROM: ${ITOPSY_SMTP_FROM:-}
+      ITOPSY_PUBLIC_URL: ${ITOPSY_PUBLIC_URL:-}
+    ports:
+      - "${HUB_BIND:-127.0.0.1}:8090:8090"
+    volumes:
+      - hub_data:/data
+    depends_on:
+      memgraph: { condition: service_healthy }
+    networks: [itopsy_net]
+    restart: unless-stopped
+
+  # ---------------------------------------------------------------------------
+  # UI — Next.js app (graph views, insights, mitigations, assistant)
+  # ---------------------------------------------------------------------------
+  ui:
+    build:
+      context: ./ui
+    image: localhost/itopsy-ui:latest
+    container_name: itopsy_ui
+    environment:
+      <<: *common-env
+      ITOPSY_MEMGRAPH_URI: bolt://memgraph:7687
+      ITOPSY_MEMGRAPH_USER: ${MEMGRAPH_USER:-}
+      ITOPSY_MEMGRAPH_PASSWORD: ${MEMGRAPH_PASSWORD:-}
+      ITOPSY_HUB_URL: http://hub:8090
+      ITOPSY_ADMIN_TOKEN: ${ITOPSY_ADMIN_TOKEN}
+      ITOPSY_DATA_SOURCE: ${ITOPSY_DATA_SOURCE:-memgraph} # "mock" = bundled demo data
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://ollama:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-gemma4:12b}
+      # An OpenAI-style server (llama.cpp, vLLM, ...) instead of Ollama: docs/assistant.md.
+      ITOPSY_OPENAI_URL: ${ITOPSY_OPENAI_URL:-}
+      ITOPSY_OPENAI_MODEL: ${ITOPSY_OPENAI_MODEL:-}
+      ITOPSY_OPENAI_API_KEY: ${ITOPSY_OPENAI_API_KEY:-}
+      # Sign-in (docs/authentication.md). ITOPSY_AUTH=off disables it: demo use only.
+      ITOPSY_AUTH: ${ITOPSY_AUTH:-keycloak}
+      ITOPSY_PUBLIC_URL: ${ITOPSY_PUBLIC_URL:-http://localhost:3000}
+      ITOPSY_AUTH_ISSUER: ${KEYCLOAK_URL:-http://localhost:8080}/realms/itopsy
+      ITOPSY_AUTH_INTERNAL_URL: http://keycloak:8080
+      ITOPSY_AUTH_CLIENT_ID: itopsy-ui
+      ITOPSY_AUTH_CLIENT_SECRET: ${ITOPSY_AUTH_CLIENT_SECRET:-}
+      ITOPSY_AUTH_SECRET: ${ITOPSY_AUTH_SECRET:-}
+    ports:
+      - "${UI_BIND:-127.0.0.1}:3000:3000"
+    depends_on:
+      memgraph: { condition: service_healthy }
+      hub: { condition: service_started }
+      keycloak: { condition: service_started }
+    networks: [itopsy_net]
+    restart: unless-stopped
+
+  # ---------------------------------------------------------------------------
+  # Keycloak — sign-in for the UI (OpenID Connect). On first start it imports
+  # config/keycloak/itopsy-realm.json: the "itopsy" realm, the itopsy-ui client,
+  # the itopsy-admins / itopsy-viewers groups and a first administrator.
+  # The image is the official one plus the Itopsy sign-in theme (keycloak/theme).
+  # Admin console: ${KEYCLOAK_URL}/admin (bootstrap admin from .env).
+  # ---------------------------------------------------------------------------
+  keycloak:
+    build:
+      context: ./keycloak
+    image: localhost/itopsy-keycloak:latest
+    container_name: itopsy_keycloak
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        # Refuse to start with empty or placeholder secrets ("variable:name in .env").
+        for p in KC_BOOTSTRAP_ADMIN_PASSWORD:KEYCLOAK_ADMIN_PASSWORD KC_DB_PASSWORD:KEYCLOAK_DB_PASSWORD \
+                 ITOPSY_AUTH_CLIENT_SECRET:ITOPSY_AUTH_CLIENT_SECRET ITOPSY_INITIAL_ADMIN_PASSWORD:ITOPSY_INITIAL_ADMIN_PASSWORD; do
+          v=$${p%%:*}
+          case "$${!v}" in ""|CHANGE_ME*) echo "keycloak: set $${p#*:} in .env (see .env.example)" >&2; exit 1 ;; esac
+        done
+        exec /opt/keycloak/bin/kc.sh start --import-realm
+    environment:
+      <<: *common-env
+      KC_DB: postgres
+      KC_DB_URL: jdbc:postgresql://keycloak-db:5432/keycloak
+      KC_DB_USERNAME: keycloak
+      KC_DB_PASSWORD: ${KEYCLOAK_DB_PASSWORD:-}
+      # The URL browsers use. Behind a TLS reverse proxy, set KEYCLOAK_URL to its https:// URL.
+      KC_HOSTNAME: ${KEYCLOAK_URL:-http://localhost:8080}
+      # Lets the UI reach Keycloak at http://keycloak:8080 inside this network.
+      KC_HOSTNAME_BACKCHANNEL_DYNAMIC: "true"
+      KC_HTTP_ENABLED: "true"
+      KC_HEALTH_ENABLED: "true"
+      KC_BOOTSTRAP_ADMIN_USERNAME: ${KEYCLOAK_ADMIN_USER:-admin}
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KEYCLOAK_ADMIN_PASSWORD:-}
+      # Used by the realm import (first start only).
+      ITOPSY_PUBLIC_URL: ${ITOPSY_PUBLIC_URL:-http://localhost:3000}
+      ITOPSY_AUTH_CLIENT_SECRET: ${ITOPSY_AUTH_CLIENT_SECRET:-}
+      ITOPSY_INITIAL_ADMIN_USER: ${ITOPSY_INITIAL_ADMIN_USER:-itopsy-admin}
+      ITOPSY_INITIAL_ADMIN_EMAIL: ${ITOPSY_INITIAL_ADMIN_EMAIL:-admin@itopsy.example}
+      ITOPSY_INITIAL_ADMIN_PASSWORD: ${ITOPSY_INITIAL_ADMIN_PASSWORD:-}
+    ports:
+      - "${KEYCLOAK_BIND:-127.0.0.1}:${KEYCLOAK_PORT:-8080}:8080"
+    volumes:
+      - ./config/keycloak:/opt/keycloak/data/import:ro,Z
+    depends_on:
+      keycloak-db: { condition: service_healthy }
+    networks: [itopsy_net]
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - >-
+          exec 3<>/dev/tcp/127.0.0.1/9000 &&
+          printf 'GET /health/ready HTTP/1.1\r\nHost: localhost\r\nConnection: close\r\n\r\n' >&3 &&
+          head -n 1 <&3 | grep -q ' 200 '
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+    restart: unless-stopped
+
+  keycloak-db:
+    image: docker.io/library/postgres:17-alpine
+    container_name: itopsy_keycloak_db
+    environment:
+      <<: *common-env
+      POSTGRES_DB: keycloak
+      POSTGRES_USER: keycloak
+      POSTGRES_PASSWORD: ${KEYCLOAK_DB_PASSWORD:-}
+    volumes:
+      - keycloak_db:/var/lib/postgresql/data
+    networks: [itopsy_net]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U keycloak -d keycloak"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  # ---------------------------------------------------------------------------
+  # Ollama — local LLM runtime for the Graph-RAG assistant   (profile: ai)
+  # Pull a model once:  podman exec itopsy_ollama ollama pull gemma4:12b
+  # NVIDIA GPU: add compose.gpu.yml, see docs/assistant.md.
+  # ---------------------------------------------------------------------------
+  ollama:
+    profiles: ["ai"]
+    image: docker.io/ollama/ollama:0.40.23
+    container_name: itopsy_ollama
+    environment:
+      <<: *common-env
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - ollama_models:/root/.ollama
+    networks: [itopsy_net]
+    restart: unless-stopped
+
+  # ---------------------------------------------------------------------------
+  # Agent — collects intel from THIS machine and uploads it to the hub
+  # (profile: agent). On other machines run the collector binary instead,
+  # see README.md. Host networking lets nmap see the real LAN.
+  # ---------------------------------------------------------------------------
+  agent:
+    profiles: ["agent"]
+    build:
+      context: ./collector
+      target: agent
+    image: localhost/itopsy-agent:latest
+    container_name: itopsy_agent
+    network_mode: host
+    cap_add: [NET_RAW, NET_ADMIN]
+    environment:
+      <<: *common-env
+      ITOPSY_COLLECT: ${AGENT_COLLECT:-syft,grype,nmap}
+      ITOPSY_SERIALIZE: "!"
+      ITOPSY_SYFT_DIR: /host${AGENT_SCAN_DIR:-/usr}
+      ITOPSY_NMAP_SUBNET: ${AGENT_SUBNET:-}
+      ITOPSY_NMAP_DEPTH: ${AGENT_DEPTH:-1}
+      ITOPSY_SERVER_URL: http://127.0.0.1:8090
+      ITOPSY_SERVER_TOKEN: ${ITOPSY_AGENT_TOKEN}
+      ITOPSY_AGENT_INTERVAL: ${AGENT_INTERVAL:-6h}
+    volumes:
+      - /:/host:ro
+      - agent_intel:/itopsy/intel
+      - agent_bin:/itopsy/bin # tools pulled from the hub
+    depends_on:
+      hub: { condition: service_started }
+    restart: unless-stopped
+
+  # ---------------------------------------------------------------------------
+  # Memgraph Lab — ad-hoc Cypher console   (profile: tools)
+  # ---------------------------------------------------------------------------
+  memgraph-lab:
+    profiles: ["tools"]
+    image: docker.io/memgraph/lab:3.12.1
+    container_name: itopsy_memgraph_lab
+    ports:
+      - "127.0.0.1:3001:3000"
+    environment:
+      QUICK_CONNECT_MG_HOST: memgraph
+      QUICK_CONNECT_MG_PORT: 7687
+    networks: [itopsy_net]

@@ -1,0 +1,2480 @@
+{
+    "nodes": [
+        {
+            "id": 1550,
+            "label": "BM@WRAITH.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-3702535222-3822678775-2090119576-1113",
+            "distinguishedname": "CN=BATMAN,OU=MYUSERS,DC=WRAITH,DC=CORP",
+            "domain": "WRAITH.CORP",
+            "domainsid": "S-1-5-21-3702535222-3822678775-2090119576",
+            "isaclprotected": true,
+            "name": "BM@WRAITH.CORP",
+            "objectid": "S-1-5-21-3702535222-3822678775-2090119576-1113",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1709665909,
+            "lastlogontimestamp": 1709304002,
+            "passwordnotreqd": false,
+            "pwdlastset": 1683465603,
+            "pwdneverexpires": true,
+            "samaccountname": "bm",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1683440403,
+            "displayname": "batman"
+        },
+        {
+            "id": 1464,
+            "label": "DOMAIN ADMINS@WRAITH.CORP",
+            "kind": "wgroup",
+            "sublabel": "S-1-5-21-3702535222-3822678775-2090119576-512",
+            "distinguishedname": "CN=DOMAIN ADMINS,CN=USERS,DC=WRAITH,DC=CORP",
+            "domain": "WRAITH.CORP",
+            "domainsid": "S-1-5-21-3702535222-3822678775-2090119576",
+            "isaclprotected": true,
+            "name": "DOMAIN ADMINS@WRAITH.CORP",
+            "objectid": "S-1-5-21-3702535222-3822678775-2090119576-512",
+            "samaccountname": "Domain Admins",
+            "whencreated": 1668394831,
+            "adminaccount": false,
+            "description": "Designated administrators of the domain",
+            "reconcile": false
+        },
+        {
+            "id": 546,
+            "label": "CHARLIE@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2179",
+            "distinguishedname": "CN=CHARLIE,OU=USERS,OU=TIER0,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "CHARLIE@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2179",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "passwordnotreqd": false,
+            "pwdlastset": 1681287535,
+            "pwdneverexpires": true,
+            "samaccountname": "charlie",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1681262335,
+            "displayname": "charlie"
+        },
+        {
+            "id": 459,
+            "label": "DOMAIN ADMINS@PHANTOM.CORP",
+            "kind": "wgroup",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-512",
+            "distinguishedname": "CN=DOMAIN ADMINS,CN=USERS,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "DOMAIN ADMINS@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-512",
+            "samaccountname": "Domain Admins",
+            "whencreated": 1653361642,
+            "adminaccount": false,
+            "description": "Designated administrators of the domain",
+            "reconcile": false
+        },
+        {
+            "id": 537,
+            "label": "HACKERDA@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2197",
+            "distinguishedname": "CN=HACKERDA,OU=USERS,OU=TIER0,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "HACKERDA@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2197",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1692123107,
+            "lastlogontimestamp": 1692123107,
+            "passwordnotreqd": false,
+            "pwdlastset": 1692113501,
+            "pwdneverexpires": true,
+            "samaccountname": "hackerda",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1692088301,
+            "displayname": "hackerda"
+        },
+        {
+            "id": 536,
+            "label": "FABIAN@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2191",
+            "distinguishedname": "CN=FABIAN,OU=USERS,OU=TIER0,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "FABIAN@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2191",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "passwordnotreqd": false,
+            "pwdlastset": 1685613344,
+            "pwdneverexpires": true,
+            "samaccountname": "Fabian",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1685588144,
+            "displayname": "Fabian"
+        },
+        {
+            "id": 1556,
+            "label": "XADMIN@WRAITH.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-3702535222-3822678775-2090119576-1104",
+            "distinguishedname": "CN=XADMIN,CN=USERS,DC=WRAITH,DC=CORP",
+            "domain": "WRAITH.CORP",
+            "domainsid": "S-1-5-21-3702535222-3822678775-2090119576",
+            "isaclprotected": true,
+            "name": "XADMIN@WRAITH.CORP",
+            "objectid": "S-1-5-21-3702535222-3822678775-2090119576-1104",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1669562727,
+            "lastlogontimestamp": 1669403383,
+            "passwordnotreqd": false,
+            "pwdlastset": 1668438498,
+            "pwdneverexpires": true,
+            "samaccountname": "xadmin",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1668409698,
+            "displayname": "xadmin"
+        },
+        {
+            "id": 556,
+            "label": "GMSA_SHS8$@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2138",
+            "distinguishedname": "CN=GMSA_SHS8,OU=SERVICEACCOUNTS,OU=TIER0,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "GMSA_SHS8$@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2138",
+            "admincount": true,
+            "description": "SharpHound service account for BloodHound Enterprise",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1676216880,
+            "lastlogontimestamp": 1676038779,
+            "passwordnotreqd": false,
+            "pwdlastset": 1676038690,
+            "pwdneverexpires": false,
+            "samaccountname": "gMSA_SHS8$",
+            "sensitive": true,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1676009890,
+            "displayname": "undefined"
+        },
+        {
+            "id": 544,
+            "label": "JD@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2113",
+            "distinguishedname": "CN=JOHNNY DÖNER,OU=USERS,OU=TIER0,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "JD@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2113",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1709665027,
+            "lastlogontimestamp": 1709541513,
+            "passwordnotreqd": false,
+            "pwdlastset": 1665158089,
+            "pwdneverexpires": true,
+            "samaccountname": "jd",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1665132889,
+            "displayname": "Johnny Döner"
+        },
+        {
+            "id": 661,
+            "label": "BH@GHOST.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2845847946-3451170323-4261139666-1104",
+            "distinguishedname": "CN=BINHEAD,CN=USERS,DC=GHOST,DC=CORP",
+            "domain": "GHOST.CORP",
+            "domainsid": "S-1-5-21-2845847946-3451170323-4261139666",
+            "isaclprotected": true,
+            "name": "BH@GHOST.CORP",
+            "objectid": "S-1-5-21-2845847946-3451170323-4261139666-1104",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1702916615,
+            "lastlogontimestamp": 1702913370,
+            "passwordnotreqd": false,
+            "pwdlastset": 1702913193,
+            "pwdneverexpires": true,
+            "samaccountname": "bh",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1702884393,
+            "displayname": "binhead"
+        },
+        {
+            "id": 616,
+            "label": "DOMAIN ADMINS@GHOST.CORP",
+            "kind": "wgroup",
+            "sublabel": "S-1-5-21-2845847946-3451170323-4261139666-512",
+            "distinguishedname": "CN=DOMAIN ADMINS,CN=USERS,DC=GHOST,DC=CORP",
+            "domain": "GHOST.CORP",
+            "domainsid": "S-1-5-21-2845847946-3451170323-4261139666",
+            "isaclprotected": true,
+            "name": "DOMAIN ADMINS@GHOST.CORP",
+            "objectid": "S-1-5-21-2845847946-3451170323-4261139666-512",
+            "samaccountname": "Domain Admins",
+            "whencreated": 1656555701,
+            "adminaccount": false,
+            "description": "Designated administrators of the domain",
+            "reconcile": false
+        },
+        {
+            "id": 534,
+            "label": "ANDY@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2187",
+            "distinguishedname": "CN=ANDY,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "ANDY@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2187",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1685544338,
+            "lastlogontimestamp": 1685544338,
+            "passwordnotreqd": false,
+            "pwdlastset": 1685544294,
+            "pwdneverexpires": true,
+            "samaccountname": "andy",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1685519094,
+            "displayname": "andy"
+        },
+        {
+            "id": 581,
+            "label": "SVC_PAYADMIN@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2117",
+            "distinguishedname": "CN=SVC_PAYADMIN,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "SVC_PAYADMIN@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2117",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1711209293,
+            "lastlogontimestamp": 1711209293,
+            "passwordnotreqd": false,
+            "pwdlastset": 1678309565,
+            "pwdneverexpires": true,
+            "samaccountname": "svc_payadmin",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1678280765,
+            "displayname": "svc_payadmin"
+        },
+        {
+            "id": 533,
+            "label": "ADMINISTRATOR@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-500",
+            "distinguishedname": "CN=ADMINISTRATOR,CN=USERS,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "ADMINISTRATOR@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-500",
+            "admincount": true,
+            "description": "Built-in account for administering the computer/domain",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "true",
+            "lastlogon": 1708330440,
+            "lastlogontimestamp": 1708258690,
+            "passwordnotreqd": false,
+            "pwdlastset": 1653386139,
+            "pwdneverexpires": true,
+            "samaccountname": "Administrator",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                [
+                    "test/test"
+                ]
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1653361617,
+            "displayname": "undefined"
+        },
+        {
+            "id": 662,
+            "label": "ADMINISTRATOR@GHOST.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2845847946-3451170323-4261139666-500",
+            "distinguishedname": "CN=ADMINISTRATOR,CN=USERS,DC=GHOST,DC=CORP",
+            "domain": "GHOST.CORP",
+            "domainsid": "S-1-5-21-2845847946-3451170323-4261139666",
+            "isaclprotected": true,
+            "name": "ADMINISTRATOR@GHOST.CORP",
+            "objectid": "S-1-5-21-2845847946-3451170323-4261139666-500",
+            "admincount": true,
+            "description": "Built-in account for administering the computer/domain",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1702913193,
+            "lastlogontimestamp": 1702913054,
+            "passwordnotreqd": false,
+            "pwdlastset": 1674763808,
+            "pwdneverexpires": true,
+            "samaccountname": "Administrator",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1656555664,
+            "displayname": "undefined"
+        },
+        {
+            "id": 1536,
+            "label": "ADMINISTRATOR@WRAITH.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-3702535222-3822678775-2090119576-500",
+            "distinguishedname": "CN=ADMINISTRATOR,CN=USERS,DC=WRAITH,DC=CORP",
+            "domain": "WRAITH.CORP",
+            "domainsid": "S-1-5-21-3702535222-3822678775-2090119576",
+            "isaclprotected": true,
+            "name": "ADMINISTRATOR@WRAITH.CORP",
+            "objectid": "S-1-5-21-3702535222-3822678775-2090119576-500",
+            "admincount": true,
+            "description": "Built-in account for administering the computer/domain",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1702922830,
+            "lastlogontimestamp": 1702922830,
+            "passwordnotreqd": false,
+            "pwdlastset": 1676466845,
+            "pwdneverexpires": true,
+            "samaccountname": "Administrator",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1668394808,
+            "displayname": "undefined"
+        },
+        {
+            "id": 543,
+            "label": "ROSHI@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2194",
+            "distinguishedname": "CN=ROSHI,OU=USERS,OU=TIER0,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "ROSHI@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2194",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1708677450,
+            "lastlogontimestamp": 1708414903,
+            "passwordnotreqd": false,
+            "pwdlastset": 1707055837,
+            "pwdneverexpires": true,
+            "samaccountname": "Roshi",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1690420899,
+            "displayname": "Roshi"
+        },
+        {
+            "id": 551,
+            "label": "SH3@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2140",
+            "distinguishedname": "CN=SH3,OU=SERVICEACCOUNTS,OU=TIER0,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "SH3@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2140",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1676270556,
+            "lastlogontimestamp": 1677139199,
+            "passwordnotreqd": false,
+            "pwdlastset": 1676040548,
+            "pwdneverexpires": true,
+            "samaccountname": "sh3",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1676011748,
+            "displayname": "sh3"
+        },
+        {
+            "id": 542,
+            "label": "DA-NOPW2@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2158",
+            "distinguishedname": "CN=DA-NOPW2,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "DA-NOPW2@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2158",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1677595952,
+            "lastlogontimestamp": 1677594759,
+            "passwordnotreqd": true,
+            "pwdlastset": 1677595099,
+            "pwdneverexpires": false,
+            "samaccountname": "da-nopw2",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1677565870,
+            "displayname": "undefined"
+        },
+        {
+            "id": 540,
+            "label": "CERTMAN@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2201",
+            "distinguishedname": "CN=CERTMAN,OU=USERS,OU=TIER0,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "CERTMAN@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2201",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1695966948,
+            "lastlogontimestamp": 1695966443,
+            "passwordnotreqd": false,
+            "pwdlastset": 1695966321,
+            "pwdneverexpires": true,
+            "samaccountname": "certman",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1695941121,
+            "displayname": "certman"
+        },
+        {
+            "id": 477,
+            "label": "ADMINISTRATORS@PHANTOM.CORP",
+            "kind": "wgroup",
+            "sublabel": "PHANTOM.CORP-S-1-5-32-544",
+            "distinguishedname": "CN=ADMINISTRATORS,CN=BUILTIN,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "ADMINISTRATORS@PHANTOM.CORP",
+            "objectid": "PHANTOM.CORP-S-1-5-32-544",
+            "samaccountname": "Administrators",
+            "whencreated": 1653361617,
+            "adminaccount": false,
+            "description": "Administrators have complete and unrestricted access to the computer/domain",
+            "reconcile": false
+        },
+        {
+            "id": 1553,
+            "label": "DU@WRAITH.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-3702535222-3822678775-2090119576-1168",
+            "distinguishedname": "CN=DU,OU=MYUSERS,DC=WRAITH,DC=CORP",
+            "domain": "WRAITH.CORP",
+            "domainsid": "S-1-5-21-3702535222-3822678775-2090119576",
+            "isaclprotected": false,
+            "name": "DU@WRAITH.CORP",
+            "objectid": "S-1-5-21-3702535222-3822678775-2090119576-1168",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1708330483,
+            "lastlogontimestamp": 1708257658,
+            "passwordnotreqd": false,
+            "pwdlastset": 1697525185,
+            "pwdneverexpires": true,
+            "samaccountname": "du",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1697499985,
+            "displayname": "du"
+        },
+        {
+            "id": 434,
+            "label": "ENTERPRISE ADMINS@PHANTOM.CORP",
+            "kind": "wgroup",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-519",
+            "distinguishedname": "CN=ENTERPRISE ADMINS,CN=USERS,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "ENTERPRISE ADMINS@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-519",
+            "samaccountname": "Enterprise Admins",
+            "whencreated": 1653361642,
+            "adminaccount": false,
+            "description": "Designated administrators of the enterprise",
+            "reconcile": false
+        },
+        {
+            "id": 1486,
+            "label": "ADMINISTRATORS@WRAITH.CORP",
+            "kind": "wgroup",
+            "sublabel": "WRAITH.CORP-S-1-5-32-544",
+            "distinguishedname": "CN=ADMINISTRATORS,CN=BUILTIN,DC=WRAITH,DC=CORP",
+            "domain": "WRAITH.CORP",
+            "domainsid": "S-1-5-21-3702535222-3822678775-2090119576",
+            "isaclprotected": true,
+            "name": "ADMINISTRATORS@WRAITH.CORP",
+            "objectid": "WRAITH.CORP-S-1-5-32-544",
+            "samaccountname": "Administrators",
+            "whencreated": 1668394808,
+            "adminaccount": false,
+            "description": "Administrators have complete and unrestricted access to the computer/domain",
+            "reconcile": false
+        },
+        {
+            "id": 541,
+            "label": "ADDSELF@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2199",
+            "distinguishedname": "CN=ADDSELF,OU=USERS,OU=TIER0,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "ADDSELF@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2199",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1694508512,
+            "lastlogontimestamp": 1694508512,
+            "passwordnotreqd": false,
+            "pwdlastset": 1694508488,
+            "pwdneverexpires": true,
+            "samaccountname": "addself",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1694483288,
+            "displayname": "addself"
+        },
+        {
+            "id": 535,
+            "label": "ALICE@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2173",
+            "distinguishedname": "CN=ALICE,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "ALICE@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2173",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "passwordnotreqd": false,
+            "pwdlastset": 1681286877,
+            "pwdneverexpires": true,
+            "samaccountname": "alice",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1681261677,
+            "displayname": "alice"
+        },
+        {
+            "id": 470,
+            "label": "SUBDAS@PHANTOM.CORP",
+            "kind": "wgroup",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2200",
+            "distinguishedname": "CN=SUBDAS,OU=GROUPS,OU=TIER0,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "SUBDAS@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2200",
+            "samaccountname": "SubDAs",
+            "whencreated": 1694633448,
+            "adminaccount": false,
+            "description": "undefined",
+            "reconcile": false
+        },
+        {
+            "id": 1533,
+            "label": "RODCMANAGER@WRAITH.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-3702535222-3822678775-2090119576-1119",
+            "distinguishedname": "CN=RODCMANAGER,CN=USERS,DC=WRAITH,DC=CORP",
+            "domain": "WRAITH.CORP",
+            "domainsid": "S-1-5-21-3702535222-3822678775-2090119576",
+            "isaclprotected": true,
+            "name": "RODCMANAGER@WRAITH.CORP",
+            "objectid": "S-1-5-21-3702535222-3822678775-2090119576-1119",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1683480084,
+            "lastlogontimestamp": 1683479367,
+            "passwordnotreqd": false,
+            "pwdlastset": 1683479226,
+            "pwdneverexpires": true,
+            "samaccountname": "rodcmanager",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1683454026,
+            "displayname": "rodcmanager"
+        },
+        {
+            "id": 531,
+            "label": "DU001@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2202",
+            "distinguishedname": "CN=DU001,CN=USERS,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "DU001@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2202",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1705180369,
+            "lastlogontimestamp": 1705180369,
+            "passwordnotreqd": false,
+            "pwdlastset": 1698743073,
+            "pwdneverexpires": true,
+            "samaccountname": "du001",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1698717873,
+            "displayname": "du001"
+        },
+        {
+            "id": 548,
+            "label": "T1_TONYMONTANA@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2110",
+            "distinguishedname": "CN=T1_TONYMONTANA,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "T1_TONYMONTANA@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2110",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1674216447,
+            "lastlogontimestamp": 1673626093,
+            "passwordnotreqd": false,
+            "pwdlastset": 1664381451,
+            "pwdneverexpires": true,
+            "samaccountname": "T1_TonyMontana",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1664356251,
+            "displayname": "T1_TonyMontana"
+        },
+        {
+            "id": 185,
+            "label": "AM-WIN10-DEV02.PHANTOM.CORP",
+            "kind": "wcomputer",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2163",
+            "distinguishedname": "CN=AM-WIN10-DEV02,OU=COMPUTERS,OU=TIER0,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "AM-WIN10-DEV02.PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2163",
+            "samaccountname": "AM-WIN10-DEV02$",
+            "whencreated": 1678260945,
+            "enabled": true,
+            "haslaps": false,
+            "isdc": false,
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "operatingsystem": "undefined",
+            "pwdlastset": 1678289745,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraineddelegation": false
+        },
+        {
+            "id": 549,
+            "label": "CERTEXT@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2210",
+            "distinguishedname": "CN=CERTEXT,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "CERTEXT@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2210",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1706542139,
+            "lastlogontimestamp": 1706542085,
+            "passwordnotreqd": false,
+            "pwdlastset": 1706541813,
+            "pwdneverexpires": true,
+            "samaccountname": "certext",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1706513013,
+            "displayname": "certext"
+        },
+        {
+            "id": 428,
+            "label": "ACCOUNT OPERATORS@PHANTOM.CORP",
+            "kind": "wgroup",
+            "sublabel": "PHANTOM.CORP-S-1-5-32-548",
+            "distinguishedname": "CN=ACCOUNT OPERATORS,CN=BUILTIN,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "ACCOUNT OPERATORS@PHANTOM.CORP",
+            "objectid": "PHANTOM.CORP-S-1-5-32-548",
+            "samaccountname": "Account Operators",
+            "whencreated": 1653361642,
+            "adminaccount": false,
+            "description": "Members can administer domain user and group accounts",
+            "reconcile": false
+        },
+        {
+            "id": 569,
+            "label": "JBK@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2180",
+            "distinguishedname": "CN=JONAS BÜLOW KNUDSEN,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "JBK@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2180",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "passwordnotreqd": false,
+            "pwdlastset": 0,
+            "pwdneverexpires": false,
+            "samaccountname": "jbk",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1681357992,
+            "displayname": "Jonas Bülow Knudsen"
+        },
+        {
+            "id": 437,
+            "label": "DOMAIN USERS@PHANTOM.CORP",
+            "kind": "wgroup",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-513",
+            "distinguishedname": "CN=DOMAIN USERS,CN=USERS,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "DOMAIN USERS@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-513",
+            "samaccountname": "Domain Users",
+            "whencreated": 1653361642,
+            "adminaccount": false,
+            "description": "All domain users",
+            "reconcile": false
+        },
+        {
+            "id": 182,
+            "label": "ADMINSERVER01.PHANTOM.CORP",
+            "kind": "wcomputer",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2190",
+            "distinguishedname": "CN=ADMINSERVER01,OU=COMPUTERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "ADMINSERVER01.PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2190",
+            "samaccountname": "ADMINSERVER01$",
+            "whencreated": 1685588105,
+            "enabled": true,
+            "haslaps": false,
+            "isdc": false,
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "operatingsystem": "undefined",
+            "pwdlastset": 1685613305,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraineddelegation": false
+        },
+        {
+            "id": 555,
+            "label": "SH2@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2137",
+            "distinguishedname": "CN=SH2,OU=SERVICEACCOUNTS,OU=TIER0,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "SH2@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2137",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1676362118,
+            "lastlogontimestamp": 1676356748,
+            "passwordnotreqd": false,
+            "pwdlastset": 1675863387,
+            "pwdneverexpires": true,
+            "samaccountname": "sh2",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1675834587,
+            "displayname": "sh2"
+        },
+        {
+            "id": 570,
+            "label": "MANUEL@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2192",
+            "distinguishedname": "CN=MANUEL,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "MANUEL@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2192",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "passwordnotreqd": false,
+            "pwdlastset": 1687766419,
+            "pwdneverexpires": true,
+            "samaccountname": "manuel",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1687741219,
+            "displayname": "manuel"
+        },
+        {
+            "id": 574,
+            "label": "ZZZIGNE@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2216",
+            "distinguishedname": "CN=ZZZIGNE,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "ZZZIGNE@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2216",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "passwordnotreqd": false,
+            "pwdlastset": 1707939756,
+            "pwdneverexpires": true,
+            "samaccountname": "zzzigne",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1707910956,
+            "displayname": "zzzigne"
+        },
+        {
+            "id": 571,
+            "label": "DA-NOPW@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2157",
+            "distinguishedname": "CN=DA-NOPW,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "DA-NOPW@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2157",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "passwordnotreqd": true,
+            "pwdlastset": 0,
+            "pwdneverexpires": false,
+            "samaccountname": "da-nopw",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1677565787,
+            "displayname": "undefined"
+        },
+        {
+            "id": 573,
+            "label": "GMSA_SHS$@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2168",
+            "distinguishedname": "CN=GMSA_SHS,OU=SHARPHOUND TEST,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "GMSA_SHS$@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2168",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "passwordnotreqd": false,
+            "pwdlastset": 1697709409,
+            "pwdneverexpires": false,
+            "samaccountname": "gmsa_shs$",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1678282331,
+            "displayname": "undefined"
+        },
+        {
+            "id": 552,
+            "label": "SVC_KERB_DEL@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2170",
+            "distinguishedname": "CN=SVC_KERB_DEL,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "SVC_KERB_DEL@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2170",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "true",
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "passwordnotreqd": false,
+            "pwdlastset": 1680592074,
+            "pwdneverexpires": true,
+            "samaccountname": "svc_kerb_del",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                [
+                    "test/test2"
+                ]
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1680566874,
+            "displayname": "svc_kerb_del"
+        },
+        {
+            "id": 572,
+            "label": "ESC13USER2@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2219",
+            "distinguishedname": "CN=ESC13USER2,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "ESC13USER2@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2219",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1708361996,
+            "lastlogontimestamp": 1708361733,
+            "passwordnotreqd": false,
+            "pwdlastset": 1708361710,
+            "pwdneverexpires": true,
+            "samaccountname": "ESC13User2",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1708332910,
+            "displayname": "ESC13User2"
+        },
+        {
+            "id": 575,
+            "label": "SVC_DOMAINJOIN@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2181",
+            "distinguishedname": "CN=SVC_DOMAINJOIN,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "SVC_DOMAINJOIN@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2181",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "passwordnotreqd": false,
+            "pwdlastset": 1681385806,
+            "pwdneverexpires": true,
+            "samaccountname": "svc_domainjoin",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1681360606,
+            "displayname": "svc_domainjoin"
+        },
+        {
+            "id": 567,
+            "label": "MAPPER@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2215",
+            "distinguishedname": "CN=MAPPER,CN=USERS,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "MAPPER@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2215",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1707942141,
+            "lastlogontimestamp": 1707939895,
+            "passwordnotreqd": false,
+            "pwdlastset": 1707939670,
+            "pwdneverexpires": true,
+            "samaccountname": "mapper",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1707910870,
+            "displayname": "mapper"
+        },
+        {
+            "id": 577,
+            "label": "SVC_SHS@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2165",
+            "distinguishedname": "CN=SVC_SHS,OU=SHARPHOUND TEST,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "SVC_SHS@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2165",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "passwordnotreqd": false,
+            "pwdlastset": 1678309565,
+            "pwdneverexpires": true,
+            "samaccountname": "svc_shs",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1678280765,
+            "displayname": "svc_shs"
+        },
+        {
+            "id": 557,
+            "label": "SHARPHOUND@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2115",
+            "distinguishedname": "CN=SHARPHOUND,OU=SERVICEACCOUNTS,OU=TIER0,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "SHARPHOUND@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2115",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 0,
+            "lastlogontimestamp": 1677138756,
+            "passwordnotreqd": false,
+            "pwdlastset": 1665749370,
+            "pwdneverexpires": true,
+            "samaccountname": "sharphound",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1665724170,
+            "displayname": "sharphound"
+        },
+        {
+            "id": 566,
+            "label": "NOPREAUTH@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2220",
+            "distinguishedname": "CN=NOPREAUTH,OU=USERS,OU=TIER0,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "NOPREAUTH@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2220",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": true,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1708502828,
+            "lastlogontimestamp": 1708445555,
+            "passwordnotreqd": false,
+            "pwdlastset": 1708445540,
+            "pwdneverexpires": true,
+            "samaccountname": "nopreauth",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1708416740,
+            "displayname": "nopreauth"
+        },
+        {
+            "id": 565,
+            "label": "IAMADC@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2169",
+            "distinguishedname": "CN=IAMADC,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "IAMADC@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2169",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "passwordnotreqd": false,
+            "pwdlastset": 1680553057,
+            "pwdneverexpires": true,
+            "samaccountname": "IAmADC",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1680527857,
+            "displayname": "IAmADC"
+        },
+        {
+            "id": 579,
+            "label": "DAVID@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2134",
+            "distinguishedname": "CN=DAVID,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "DAVID@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2134",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1676362118,
+            "lastlogontimestamp": 1676356748,
+            "passwordnotreqd": false,
+            "pwdlastset": 1675863387,
+            "pwdneverexpires": true,
+            "samaccountname": "david",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1675834587,
+            "displayname": "david"
+        },
+        {
+            "id": 563,
+            "label": "DOMAINUSER@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2183",
+            "distinguishedname": "CN=DOMAINUSER,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "DOMAINUSER@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2183",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1683842359,
+            "lastlogontimestamp": 1683842359,
+            "passwordnotreqd": false,
+            "pwdlastset": 1682568305,
+            "pwdneverexpires": true,
+            "samaccountname": "domainuser",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1682543105,
+            "displayname": "domainuser"
+        },
+        {
+            "id": 580,
+            "label": "SCOTT@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2143",
+            "distinguishedname": "CN=SCOTT,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "SCOTT@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2143",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1676362118,
+            "lastlogontimestamp": 1676356748,
+            "passwordnotreqd": false,
+            "pwdlastset": 1675863387,
+            "pwdneverexpires": true,
+            "samaccountname": "Scott",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1675834587,
+            "displayname": "scott"
+        },
+        {
+            "id": 560,
+            "label": "GMANAGER@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2214",
+            "distinguishedname": "CN=GMANAGER,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "GMANAGER@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2214",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1707733327,
+            "lastlogontimestamp": 1707733327,
+            "passwordnotreqd": false,
+            "pwdlastset": 1707733292,
+            "pwdneverexpires": true,
+            "samaccountname": "gmanager",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1707704492,
+            "displayname": "gmanager"
+        },
+        {
+            "id": 562,
+            "label": "TARGET@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2221",
+            "distinguishedname": "CN=TARGET4,CN=USERS,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "TARGET@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2221",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1708682049,
+            "lastlogontimestamp": 1708680572,
+            "passwordnotreqd": false,
+            "pwdlastset": 1708500842,
+            "pwdneverexpires": true,
+            "samaccountname": "target",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1708472042,
+            "displayname": "target"
+        },
+        {
+            "id": 532,
+            "label": "STEPHEN@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2203",
+            "distinguishedname": "CN=DC01.PHANTOM.CORP,CN=USERS,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "STEPHEN@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2203",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1708508097,
+            "lastlogontimestamp": 1708507965,
+            "passwordnotreqd": false,
+            "pwdlastset": 1699376628,
+            "pwdneverexpires": true,
+            "samaccountname": "stephen",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1699347828,
+            "displayname": "stephen"
+        },
+        {
+            "id": 538,
+            "label": "BOB@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2175",
+            "distinguishedname": "CN=BOB,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "BOB@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2175",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1699543784,
+            "lastlogontimestamp": 1707234613,
+            "passwordnotreqd": false,
+            "pwdlastset": 1681287136,
+            "pwdneverexpires": true,
+            "samaccountname": "bob",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1681261936,
+            "displayname": "bob"
+        },
+        {
+            "id": 539,
+            "label": "T2_HANNAHMONTANA@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2116",
+            "distinguishedname": "CN=T2_HANNAHMONTANA,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "T2_HANNAHMONTANA@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2116",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1668409935,
+            "lastlogontimestamp": 1668371201,
+            "passwordnotreqd": false,
+            "pwdlastset": 1668371054,
+            "pwdneverexpires": true,
+            "samaccountname": "T2_HannahMontana",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1668342254,
+            "displayname": "T2_HannahMontana"
+        },
+        {
+            "id": 1540,
+            "label": "EXCHANGE-ADMIN@WRAITH.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-3702535222-3822678775-2090119576-1171",
+            "distinguishedname": "CN=EXCHANGE-ADMIN,CN=USERS,DC=WRAITH,DC=CORP",
+            "domain": "WRAITH.CORP",
+            "domainsid": "S-1-5-21-3702535222-3822678775-2090119576",
+            "isaclprotected": false,
+            "name": "EXCHANGE-ADMIN@WRAITH.CORP",
+            "objectid": "S-1-5-21-3702535222-3822678775-2090119576-1171",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1708371312,
+            "lastlogontimestamp": 1708371241,
+            "passwordnotreqd": false,
+            "pwdlastset": 1707311429,
+            "pwdneverexpires": true,
+            "samaccountname": "exchange-admin",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1707282629,
+            "displayname": "exchange-admin"
+        },
+        {
+            "id": 1506,
+            "label": "EXCHANGE TRUSTED SUBSYSTEM@WRAITH.CORP",
+            "kind": "wgroup",
+            "sublabel": "S-1-5-21-3702535222-3822678775-2090119576-1139",
+            "distinguishedname": "CN=EXCHANGE TRUSTED SUBSYSTEM,OU=MICROSOFT EXCHANGE SECURITY GROUPS,DC=WRAITH,DC=CORP",
+            "domain": "WRAITH.CORP",
+            "domainsid": "S-1-5-21-3702535222-3822678775-2090119576",
+            "isaclprotected": false,
+            "name": "EXCHANGE TRUSTED SUBSYSTEM@WRAITH.CORP",
+            "objectid": "S-1-5-21-3702535222-3822678775-2090119576-1139",
+            "samaccountname": "Exchange Trusted Subsystem",
+            "whencreated": 1685414726,
+            "adminaccount": false,
+            "description": "This group contains Exchange servers that run Exchange cmdlets on behalf of users via the management service. Its members have permission to read and modify all Exchange configuration, as well as user accounts and groups. This group should not be deleted.",
+            "reconcile": false
+        },
+        {
+            "id": 1495,
+            "label": "EXCHANGE WINDOWS PERMISSIONS@WRAITH.CORP",
+            "kind": "wgroup",
+            "sublabel": "S-1-5-21-3702535222-3822678775-2090119576-1141",
+            "distinguishedname": "CN=EXCHANGE WINDOWS PERMISSIONS,OU=MICROSOFT EXCHANGE SECURITY GROUPS,DC=WRAITH,DC=CORP",
+            "domain": "WRAITH.CORP",
+            "domainsid": "S-1-5-21-3702535222-3822678775-2090119576",
+            "isaclprotected": false,
+            "name": "EXCHANGE WINDOWS PERMISSIONS@WRAITH.CORP",
+            "objectid": "S-1-5-21-3702535222-3822678775-2090119576-1141",
+            "samaccountname": "Exchange Windows Permissions",
+            "whencreated": 1685414726,
+            "adminaccount": false,
+            "description": "This group contains Exchange servers that run Exchange cmdlets on behalf of users via the management service. Its members have permission to read and modify all Windows accounts and groups. This group should not be deleted.",
+            "reconcile": false
+        },
+        {
+            "id": 1572,
+            "label": "JACK@WRAITH.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-3702535222-3822678775-2090119576-1189",
+            "distinguishedname": "CN=JACK,OU=MYUSERS,DC=WRAITH,DC=CORP",
+            "domain": "WRAITH.CORP",
+            "domainsid": "S-1-5-21-3702535222-3822678775-2090119576",
+            "isaclprotected": false,
+            "name": "JACK@WRAITH.CORP",
+            "objectid": "S-1-5-21-3702535222-3822678775-2090119576-1189",
+            "admincount": false,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": false,
+            "hasspn": "false",
+            "lastlogon": 1221657838,
+            "lastlogontimestamp": 1221657838,
+            "passwordnotreqd": false,
+            "pwdlastset": 1117877458,
+            "pwdneverexpires": true,
+            "samaccountname": "jack",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1107164693,
+            "displayname": "jack"
+        },
+        {
+            "id": 547,
+            "label": "T1_FABIAN@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2147",
+            "distinguishedname": "CN=T1_FABIAN,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "T1_FABIAN@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2147",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1676893259,
+            "lastlogontimestamp": 1676892730,
+            "passwordnotreqd": false,
+            "pwdlastset": 1676883192,
+            "pwdneverexpires": true,
+            "samaccountname": "t1_fabian",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1676854392,
+            "displayname": "t1_fabian"
+        },
+        {
+            "id": 550,
+            "label": "SMSAMASTER@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2128",
+            "distinguishedname": "CN=SMSAMASTER,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "SMSAMASTER@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2128",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 1678192188,
+            "lastlogontimestamp": 1678192188,
+            "passwordnotreqd": false,
+            "pwdlastset": 1674225112,
+            "pwdneverexpires": true,
+            "samaccountname": "sMSAmaster",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1674196312,
+            "displayname": "sMSAmaster"
+        },
+        {
+            "id": 545,
+            "label": "SMSASIMON@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2132",
+            "distinguishedname": "CN=SMSASIMON,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "SMSASIMON@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2132",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "false",
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "passwordnotreqd": false,
+            "pwdlastset": 1674225459,
+            "pwdneverexpires": true,
+            "samaccountname": "smsasimon",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1674196659,
+            "displayname": "smsasimon"
+        },
+        {
+            "id": 480,
+            "label": "T1_ADMINS@PHANTOM.CORP",
+            "kind": "wgroup",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2111",
+            "distinguishedname": "CN=T1_ADMINS,OU=GROUPS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "T1_ADMINS@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2111",
+            "samaccountname": "T1_Admins",
+            "whencreated": 1664356276,
+            "adminaccount": false,
+            "description": "undefined",
+            "reconcile": false
+        }
+    ],
+    "edges": [
+        {
+            "id": 330,
+            "start": 1550,
+            "end": 1464,
+            "label": "MemberOf"
+        },
+        {
+            "id": 210,
+            "start": 546,
+            "end": 459,
+            "label": "MemberOf"
+        },
+        {
+            "id": 206,
+            "start": 537,
+            "end": 459,
+            "label": "MemberOf"
+        },
+        {
+            "id": 208,
+            "start": 536,
+            "end": 459,
+            "label": "MemberOf"
+        },
+        {
+            "id": 331,
+            "start": 1556,
+            "end": 1464,
+            "label": "MemberOf"
+        },
+        {
+            "id": 213,
+            "start": 556,
+            "end": 459,
+            "label": "MemberOf"
+        },
+        {
+            "id": 214,
+            "start": 544,
+            "end": 459,
+            "label": "MemberOf"
+        },
+        {
+            "id": 288,
+            "start": 661,
+            "end": 616,
+            "label": "MemberOf"
+        },
+        {
+            "id": 209,
+            "start": 534,
+            "end": 459,
+            "label": "MemberOf"
+        },
+        {
+            "id": 5994,
+            "start": 581,
+            "end": 459,
+            "label": "AddMember"
+        },
+        {
+            "id": 215,
+            "start": 533,
+            "end": 459,
+            "label": "MemberOf"
+        },
+        {
+            "id": 291,
+            "start": 662,
+            "end": 616,
+            "label": "MemberOf"
+        },
+        {
+            "id": 333,
+            "start": 1536,
+            "end": 1464,
+            "label": "MemberOf"
+        },
+        {
+            "id": 207,
+            "start": 543,
+            "end": 459,
+            "label": "MemberOf"
+        },
+        {
+            "id": 212,
+            "start": 551,
+            "end": 459,
+            "label": "MemberOf"
+        },
+        {
+            "id": 211,
+            "start": 542,
+            "end": 459,
+            "label": "MemberOf"
+        },
+        {
+            "id": 258,
+            "start": 540,
+            "end": 477,
+            "label": "MemberOf"
+        },
+        {
+            "id": 1178,
+            "start": 477,
+            "end": 459,
+            "label": "WriteOwner"
+        },
+        {
+            "id": 256,
+            "start": 1553,
+            "end": 477,
+            "label": "MemberOf"
+        },
+        {
+            "id": 138,
+            "start": 544,
+            "end": 434,
+            "label": "MemberOf"
+        },
+        {
+            "id": 1424,
+            "start": 434,
+            "end": 616,
+            "label": "WriteOwner"
+        },
+        {
+            "id": 357,
+            "start": 544,
+            "end": 1486,
+            "label": "MemberOf"
+        },
+        {
+            "id": 2558,
+            "start": 1486,
+            "end": 1464,
+            "label": "WriteOwner"
+        },
+        {
+            "id": 259,
+            "start": 541,
+            "end": 477,
+            "label": "MemberOf"
+        },
+        {
+            "id": 254,
+            "start": 535,
+            "end": 470,
+            "label": "MemberOf"
+        },
+        {
+            "id": 205,
+            "start": 470,
+            "end": 459,
+            "label": "MemberOf"
+        },
+        {
+            "id": 139,
+            "start": 533,
+            "end": 434,
+            "label": "MemberOf"
+        },
+        {
+            "id": 354,
+            "start": 1533,
+            "end": 1486,
+            "label": "MemberOf"
+        },
+        {
+            "id": 257,
+            "start": 531,
+            "end": 477,
+            "label": "MemberOf"
+        },
+        {
+            "id": 1142,
+            "start": 459,
+            "end": 434,
+            "label": "WriteOwner"
+        },
+        {
+            "id": 2788,
+            "start": 548,
+            "end": 185,
+            "label": "GenericAll"
+        },
+        {
+            "id": 476,
+            "start": 185,
+            "end": 534,
+            "label": "HasSession"
+        },
+        {
+            "id": 133,
+            "start": 549,
+            "end": 428,
+            "label": "MemberOf"
+        },
+        {
+            "id": 3136,
+            "start": 428,
+            "end": 581,
+            "label": "GenericAll"
+        },
+        {
+            "id": 1141,
+            "start": 477,
+            "end": 434,
+            "label": "WriteOwner"
+        },
+        {
+            "id": 1300,
+            "start": 459,
+            "end": 544,
+            "label": "WriteOwner"
+        },
+        {
+            "id": 176,
+            "start": 569,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 12614,
+            "start": 437,
+            "end": 182,
+            "label": "AdminTo"
+        },
+        {
+            "id": 491,
+            "start": 182,
+            "end": 546,
+            "label": "HasSession"
+        },
+        {
+            "id": 167,
+            "start": 555,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 177,
+            "start": 570,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 180,
+            "start": 574,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 178,
+            "start": 571,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 143,
+            "start": 573,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 166,
+            "start": 552,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 179,
+            "start": 572,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 181,
+            "start": 575,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 175,
+            "start": 567,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 182,
+            "start": 577,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 168,
+            "start": 557,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 174,
+            "start": 566,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 173,
+            "start": 565,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 184,
+            "start": 579,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 172,
+            "start": 563,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 185,
+            "start": 580,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 169,
+            "start": 560,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 171,
+            "start": 562,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 1299,
+            "start": 477,
+            "end": 544,
+            "label": "WriteOwner"
+        },
+        {
+            "id": 146,
+            "start": 532,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 5938,
+            "start": 1464,
+            "end": 1553,
+            "label": "GenericAll"
+        },
+        {
+            "id": 263,
+            "start": 533,
+            "end": 477,
+            "label": "MemberOf"
+        },
+        {
+            "id": 152,
+            "start": 538,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 153,
+            "start": 539,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 471,
+            "start": 185,
+            "end": 533,
+            "label": "HasSession"
+        },
+        {
+            "id": 414,
+            "start": 1540,
+            "end": 1506,
+            "label": "MemberOf"
+        },
+        {
+            "id": 368,
+            "start": 1506,
+            "end": 1495,
+            "label": "MemberOf"
+        },
+        {
+            "id": 11682,
+            "start": 1495,
+            "end": 1572,
+            "label": "WriteDacl"
+        },
+        {
+            "id": 332,
+            "start": 1572,
+            "end": 1464,
+            "label": "MemberOf"
+        },
+        {
+            "id": 360,
+            "start": 1536,
+            "end": 1486,
+            "label": "MemberOf"
+        },
+        {
+            "id": 2668,
+            "start": 1486,
+            "end": 1553,
+            "label": "WriteOwner"
+        },
+        {
+            "id": 161,
+            "start": 547,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 164,
+            "start": 550,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 159,
+            "start": 545,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 488,
+            "start": 182,
+            "end": 544,
+            "label": "HasSession"
+        },
+        {
+            "id": 11644,
+            "start": 1495,
+            "end": 1553,
+            "label": "WriteDacl"
+        },
+        {
+            "id": 163,
+            "start": 549,
+            "end": 437,
+            "label": "MemberOf"
+        },
+        {
+            "id": 265,
+            "start": 548,
+            "end": 480,
+            "label": "MemberOf"
+        },
+        {
+            "id": 12615,
+            "start": 480,
+            "end": 182,
+            "label": "AdminTo"
+        },
+        {
+            "id": 149,
+            "start": 535,
+            "end": 437,
+            "label": "MemberOf"
+        }
+    ]
+}

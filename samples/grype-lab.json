@@ -1,0 +1,1774 @@
+{
+ "matches": [
+  {
+   "vulnerability": {
+    "id": "GHSA-36p3-wjmg-h94x",
+    "dataSource": "https://github.com/advisories/GHSA-36p3-wjmg-h94x",
+    "namespace": "github:language:java",
+    "severity": "Critical",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2022-22965"
+    ],
+    "description": "Remote Code Execution in Spring Framework",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H",
+      "metrics": {
+       "baseScore": 9.8
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "5.3.18"
+     ],
+     "state": "fixed"
+    },
+    "knownExploited": [
+     {
+      "cve": "CVE-2022-22965",
+      "vendorProject": "VMware",
+      "product": "Spring Framework",
+      "dateAdded": "2022-04-04",
+      "knownRansomwareCampaignUse": "Unknown"
+     }
+    ],
+    "epss": [
+     {
+      "cve": "CVE-2022-22965",
+      "epss": 0.99638,
+      "percentile": 0.99949,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2022-22965",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2022-22965",
+     "namespace": "nvd:cpe",
+     "severity": "Critical"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "spring-beans",
+    "version": "5.3.17",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.springframework/spring-beans@5.3.17",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/spring-beans-5.3.17.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-hh26-6xwr-ggv7",
+    "dataSource": "https://github.com/advisories/GHSA-hh26-6xwr-ggv7",
+    "namespace": "github:language:java",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2022-22970"
+    ],
+    "description": "Denial of service in Spring Framework",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "metrics": {
+       "baseScore": 7.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "5.3.20"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2022-22970",
+      "epss": 0.01962,
+      "percentile": 0.81441,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2022-22970",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2022-22970",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "spring-beans",
+    "version": "5.3.17",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.springframework/spring-beans@5.3.17",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/spring-beans-5.3.17.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-jmp9-x22r-554x",
+    "dataSource": "https://github.com/advisories/GHSA-jmp9-x22r-554x",
+    "namespace": "github:language:java",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2025-41249"
+    ],
+    "description": "Spring Framework annotation detection mechanism may result in improper authorization",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "metrics": {
+       "baseScore": 7.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "6.2.11"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2025-41249",
+      "epss": 0.00509,
+      "percentile": 0.45015,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2025-41249",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2025-41249",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "spring-core",
+    "version": "5.3.17",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.springframework/spring-core@5.3.17",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/spring-core-5.3.17.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-7rjr-3q55-vv33",
+    "dataSource": "https://github.com/advisories/GHSA-7rjr-3q55-vv33",
+    "namespace": "github:language:java",
+    "severity": "Critical",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2021-45046"
+    ],
+    "description": "Incomplete fix for Apache Log4j vulnerability",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "metrics": {
+       "baseScore": 9.0
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.16.0"
+     ],
+     "state": "fixed"
+    },
+    "knownExploited": [
+     {
+      "cve": "CVE-2021-45046",
+      "vendorProject": "Apache",
+      "product": "Log4j2",
+      "dateAdded": "2023-05-01",
+      "knownRansomwareCampaignUse": "Known"
+     }
+    ],
+    "epss": [
+     {
+      "cve": "CVE-2021-45046",
+      "epss": 0.99978,
+      "percentile": 0.99979,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2021-45046",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2021-45046",
+     "namespace": "nvd:cpe",
+     "severity": "Critical"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "log4j-core",
+    "version": "2.14.1",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/log4j-core-2.14.1.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-8489-44mv-ggj8",
+    "dataSource": "https://github.com/advisories/GHSA-8489-44mv-ggj8",
+    "namespace": "github:language:java",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2021-44832"
+    ],
+    "description": "Improper Input Validation and Injection in Apache Log4j2",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "metrics": {
+       "baseScore": 6.6
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.17.1"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2021-44832",
+      "epss": 0.97906,
+      "percentile": 0.99908,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2021-44832",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2021-44832",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "log4j-core",
+    "version": "2.14.1",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/log4j-core-2.14.1.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-jfh8-c2jp-5v3q",
+    "dataSource": "https://github.com/advisories/GHSA-jfh8-c2jp-5v3q",
+    "namespace": "github:language:java",
+    "severity": "Critical",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2021-44228"
+    ],
+    "description": "Remote code injection in Log4j",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:H",
+      "metrics": {
+       "baseScore": 10.0
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.15.0"
+     ],
+     "state": "fixed"
+    },
+    "knownExploited": [
+     {
+      "cve": "CVE-2021-44228",
+      "vendorProject": "Apache",
+      "product": "Log4j2",
+      "dateAdded": "2021-12-10",
+      "knownRansomwareCampaignUse": "Known"
+     }
+    ],
+    "epss": [
+     {
+      "cve": "CVE-2021-44228",
+      "epss": 0.99999,
+      "percentile": 1.0,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2021-44228",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2021-44228",
+     "namespace": "nvd:cpe",
+     "severity": "Critical"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "log4j-core",
+    "version": "2.14.1",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/log4j-core-2.14.1.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-p6xc-xr62-6r2g",
+    "dataSource": "https://github.com/advisories/GHSA-p6xc-xr62-6r2g",
+    "namespace": "github:language:java",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2021-45105"
+    ],
+    "description": "Apache Log4j2 vulnerable to Improper Input Validation and Uncontrolled Recursion",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+      "metrics": {
+       "baseScore": 8.6
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.17.0"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2021-45105",
+      "epss": 0.99999,
+      "percentile": 0.9999,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2021-45105",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2021-45105",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "log4j-core",
+    "version": "2.14.1",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/log4j-core-2.14.1.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-vc5p-v9hr-52mj",
+    "dataSource": "https://github.com/advisories/GHSA-vc5p-v9hr-52mj",
+    "namespace": "github:language:java",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2025-68161"
+    ],
+    "description": "Apache Log4j does not verify the TLS hostname in its Socket Appender",
+    "cvss": [],
+    "fix": {
+     "versions": [
+      "2.25.3"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2025-68161",
+      "epss": 0.00796,
+      "percentile": 0.58272,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2025-68161",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2025-68161",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "log4j-core",
+    "version": "2.14.1",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/log4j-core-2.14.1.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-3x8x-79m2-3w2w",
+    "dataSource": "https://github.com/advisories/GHSA-3x8x-79m2-3w2w",
+    "namespace": "github:language:java",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2021-46877"
+    ],
+    "description": "jackson-databind possible Denial of Service if using JDK serialization to serialize JsonNode",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "metrics": {
+       "baseScore": 7.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.13.1"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2021-46877",
+      "epss": 0.01124,
+      "percentile": 0.67937,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2021-46877",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2021-46877",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "jackson-databind",
+    "version": "2.13.0",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.0",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/jackson-databind-2.13.0.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-57j2-w4cx-62h2",
+    "dataSource": "https://github.com/advisories/GHSA-57j2-w4cx-62h2",
+    "namespace": "github:language:java",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2020-36518"
+    ],
+    "description": "Deeply nested json in jackson-databind",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "metrics": {
+       "baseScore": 7.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.13.2.1"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2020-36518",
+      "epss": 0.0486,
+      "percentile": 0.92451,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2020-36518",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2020-36518",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "jackson-databind",
+    "version": "2.13.0",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.0",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/jackson-databind-2.13.0.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-jjjh-jjxp-wpff",
+    "dataSource": "https://github.com/advisories/GHSA-jjjh-jjxp-wpff",
+    "namespace": "github:language:java",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2022-42003"
+    ],
+    "description": "Uncontrolled Resource Consumption in Jackson-databind",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "metrics": {
+       "baseScore": 7.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.13.4.2"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2022-42003",
+      "epss": 0.03636,
+      "percentile": 0.9013,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2022-42003",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2022-42003",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "jackson-databind",
+    "version": "2.13.0",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.0",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/jackson-databind-2.13.0.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-rgv9-q543-rqg4",
+    "dataSource": "https://github.com/advisories/GHSA-rgv9-q543-rqg4",
+    "namespace": "github:language:java",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2022-42004"
+    ],
+    "description": "Uncontrolled Resource Consumption in FasterXML jackson-databind",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "metrics": {
+       "baseScore": 7.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.13.4"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2022-42004",
+      "epss": 0.03636,
+      "percentile": 0.9013,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2022-42004",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2022-42004",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "jackson-databind",
+    "version": "2.13.0",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.0",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/jackson-databind-2.13.0.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-h46c-h94j-95f3",
+    "dataSource": "https://github.com/advisories/GHSA-h46c-h94j-95f3",
+    "namespace": "github:language:java",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2025-52999"
+    ],
+    "description": "jackson-core can throw a StackoverflowError when processing deeply nested data",
+    "cvss": [],
+    "fix": {
+     "versions": [
+      "2.15.0"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2025-52999",
+      "epss": 0.00805,
+      "percentile": 0.58607,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2025-52999",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2025-52999",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "jackson-core",
+    "version": "2.13.0",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.0",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/jackson-core-2.13.0.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-599f-7c49-w659",
+    "dataSource": "https://github.com/advisories/GHSA-599f-7c49-w659",
+    "namespace": "github:language:java",
+    "severity": "Critical",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2022-42889"
+    ],
+    "description": "Arbitrary code execution in Apache Commons Text",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "metrics": {
+       "baseScore": 9.8
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "1.10.0"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2022-42889",
+      "epss": 0.99931,
+      "percentile": 0.99971,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2022-42889",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2022-42889",
+     "namespace": "nvd:cpe",
+     "severity": "Critical"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "commons-text",
+    "version": "1.9",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.apache.commons/commons-text@1.9",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/commons-text-1.9.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-j288-q9x7-2f5v",
+    "dataSource": "https://github.com/advisories/GHSA-j288-q9x7-2f5v",
+    "namespace": "github:language:java",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2025-48924"
+    ],
+    "description": "Apache Commons Lang is vulnerable to Uncontrolled Recursion when processing long inputs",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "metrics": {
+       "baseScore": 6.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "3.18.0"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2025-48924",
+      "epss": 0.02828,
+      "percentile": 0.87334,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2025-48924",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2025-48924",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "commons-lang3",
+    "version": "3.12.0",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.apache.commons/commons-lang3@3.12.0",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/commons-lang3-3.12.0.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-3mc7-4q67-w48m",
+    "dataSource": "https://github.com/advisories/GHSA-3mc7-4q67-w48m",
+    "namespace": "github:language:java",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2022-25857"
+    ],
+    "description": "Uncontrolled Resource Consumption in snakeyaml",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "metrics": {
+       "baseScore": 7.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "1.31"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2022-25857",
+      "epss": 0.03103,
+      "percentile": 0.88436,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2022-25857",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2022-25857",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "snakeyaml",
+    "version": "1.30",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.yaml/snakeyaml@1.30",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/snakeyaml-1.30.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-98wm-3w3q-mw94",
+    "dataSource": "https://github.com/advisories/GHSA-98wm-3w3q-mw94",
+    "namespace": "github:language:java",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2022-38751"
+    ],
+    "description": "snakeYAML before 1.31 vulnerable to Denial of Service due to Out-of-bounds Write",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "metrics": {
+       "baseScore": 6.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "1.31"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2022-38751",
+      "epss": 0.02151,
+      "percentile": 0.83107,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2022-38751",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2022-38751",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "snakeyaml",
+    "version": "1.30",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.yaml/snakeyaml@1.30",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/snakeyaml-1.30.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-9w3m-gqgf-c4p9",
+    "dataSource": "https://github.com/advisories/GHSA-9w3m-gqgf-c4p9",
+    "namespace": "github:language:java",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2022-38752"
+    ],
+    "description": "snakeYAML before 1.32 vulnerable to Denial of Service due to Out-of-bounds Write",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "metrics": {
+       "baseScore": 6.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "1.32"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2022-38752",
+      "epss": 0.02852,
+      "percentile": 0.87443,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2022-38752",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2022-38752",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "snakeyaml",
+    "version": "1.30",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.yaml/snakeyaml@1.30",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/snakeyaml-1.30.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-c4r9-r8fh-9vj2",
+    "dataSource": "https://github.com/advisories/GHSA-c4r9-r8fh-9vj2",
+    "namespace": "github:language:java",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2022-38749"
+    ],
+    "description": "snakeYAML before 1.31 vulnerable to Denial of Service due to Out-of-bounds Write",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "metrics": {
+       "baseScore": 6.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "1.31"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2022-38749",
+      "epss": 0.02327,
+      "percentile": 0.84398,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2022-38749",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2022-38749",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "snakeyaml",
+    "version": "1.30",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.yaml/snakeyaml@1.30",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/snakeyaml-1.30.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-hhhw-99gj-p3c3",
+    "dataSource": "https://github.com/advisories/GHSA-hhhw-99gj-p3c3",
+    "namespace": "github:language:java",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2022-38750"
+    ],
+    "description": "snakeYAML before 1.31 vulnerable to Denial of Service due to Out-of-bounds Write",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "metrics": {
+       "baseScore": 5.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "1.31"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2022-38750",
+      "epss": 0.01342,
+      "percentile": 0.72827,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2022-38750",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2022-38750",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "snakeyaml",
+    "version": "1.30",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.yaml/snakeyaml@1.30",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/snakeyaml-1.30.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-mjmj-j48q-9wg2",
+    "dataSource": "https://github.com/advisories/GHSA-mjmj-j48q-9wg2",
+    "namespace": "github:language:java",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2022-1471"
+    ],
+    "description": "SnakeYaml Constructor Deserialization Remote Code Execution",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+      "metrics": {
+       "baseScore": 8.3
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.0"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2022-1471",
+      "epss": 0.99498,
+      "percentile": 0.99945,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2022-1471",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2022-1471",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "snakeyaml",
+    "version": "1.30",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.yaml/snakeyaml@1.30",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/snakeyaml-1.30.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-w37g-rhq8-7m4j",
+    "dataSource": "https://github.com/advisories/GHSA-w37g-rhq8-7m4j",
+    "namespace": "github:language:java",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2022-41854"
+    ],
+    "description": "Snakeyaml vulnerable to Stack overflow leading to denial of service",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "metrics": {
+       "baseScore": 6.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "1.32"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2022-41854",
+      "epss": 0.01884,
+      "percentile": 0.80609,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2022-41854",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2022-41854",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "snakeyaml",
+    "version": "1.30",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:maven/org.yaml/snakeyaml@1.30",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/snakeyaml-1.30.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-m6vm-37g8-gqvh",
+    "dataSource": "https://github.com/advisories/GHSA-m6vm-37g8-gqvh",
+    "namespace": "github:language:java",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2023-22102"
+    ],
+    "description": "MySQL Connectors takeover vulnerability",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "metrics": {
+       "baseScore": 8.3
+      }
+     }
+    ],
+    "fix": {
+     "versions": [],
+     "state": "not-fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2023-22102",
+      "epss": 0.00988,
+      "percentile": 0.64213,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2023-22102",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2023-22102",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "mysql-connector-java",
+    "version": "8.0.28",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "GPL-2.0-only"
+    ],
+    "purl": "pkg:maven/mysql/mysql-connector-java@8.0.28",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/mysql-connector-java-8.0.28.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-gv87-q66h-4277",
+    "dataSource": "https://github.com/advisories/GHSA-gv87-q66h-4277",
+    "namespace": "github:language:java",
+    "severity": "Critical",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2021-43113"
+    ],
+    "description": "Command injection in itext7-core",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "metrics": {
+       "baseScore": 9.8
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "5.5.13.3"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2021-43113",
+      "epss": 0.05425,
+      "percentile": 0.9309,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2021-43113",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2021-43113",
+     "namespace": "nvd:cpe",
+     "severity": "Critical"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "java-archive-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "itextpdf",
+    "version": "5.5.13.2",
+    "type": "java-archive",
+    "language": "java",
+    "licenses": [
+     "AGPL-3.0-only"
+    ],
+    "purl": "pkg:maven/com.itextpdf/itextpdf@5.5.13.2",
+    "locations": [
+     {
+      "path": "/WEB-INF/lib/itextpdf-5.5.13.2.jar"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-29mw-wpgm-hmr9",
+    "dataSource": "https://github.com/advisories/GHSA-29mw-wpgm-hmr9",
+    "namespace": "github:language:javascript",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2020-28500"
+    ],
+    "description": "Regular Expression Denial of Service (ReDoS) in lodash",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "metrics": {
+       "baseScore": 5.3
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "4.17.21"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2020-28500",
+      "epss": 0.07424,
+      "percentile": 0.94711,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2020-28500",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2020-28500",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "npm-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "lodash",
+    "version": "4.17.20",
+    "type": "npm",
+    "language": "javascript",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:npm/lodash@4.17.20",
+    "locations": [
+     {
+      "path": "/frontend/package-lock.json"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-35jh-r3h4-6jhm",
+    "dataSource": "https://github.com/advisories/GHSA-35jh-r3h4-6jhm",
+    "namespace": "github:language:javascript",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2021-23337"
+    ],
+    "description": "Command Injection in lodash",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "metrics": {
+       "baseScore": 7.2
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "4.17.21"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2021-23337",
+      "epss": 0.20608,
+      "percentile": 0.97636,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2021-23337",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2021-23337",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "npm-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "lodash",
+    "version": "4.17.20",
+    "type": "npm",
+    "language": "javascript",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:npm/lodash@4.17.20",
+    "locations": [
+     {
+      "path": "/frontend/package-lock.json"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-xxjr-mmjv-4gpg",
+    "dataSource": "https://github.com/advisories/GHSA-xxjr-mmjv-4gpg",
+    "namespace": "github:language:javascript",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2025-13465"
+    ],
+    "description": "Lodash has Prototype Pollution Vulnerability in `_.unset`, `_.omit`, and `_.pullAt` functions",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
+      "metrics": {
+       "baseScore": 6.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "4.17.23"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2025-13465",
+      "epss": 0.01823,
+      "percentile": 0.79938,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2025-13465",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2025-13465",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "npm-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "lodash",
+    "version": "4.17.20",
+    "type": "npm",
+    "language": "javascript",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:npm/lodash@4.17.20",
+    "locations": [
+     {
+      "path": "/frontend/package-lock.json"
+     }
+    ]
+   }
+  }
+ ],
+ "source": {
+  "type": "directory",
+  "target": "/apps/helpdesk-portal"
+ },
+ "descriptor": {
+  "name": "grype",
+  "version": "sample"
+ }
+}

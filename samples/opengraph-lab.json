@@ -1,0 +1,222 @@
+{
+ "metadata": {
+  "source_kind": "GitHub"
+ },
+ "graph": {
+  "nodes": [
+   {
+    "id": "lab-gh-org",
+    "kinds": [
+     "GH_Organization"
+    ],
+    "properties": {
+     "name": "lab-org",
+     "two_factor_required": false
+    }
+   },
+   {
+    "id": "lab-gh-team-platform",
+    "kinds": [
+     "GH_Team"
+    ],
+    "properties": {
+     "name": "platform"
+    }
+   },
+   {
+    "id": "lab-gh-u-bob",
+    "kinds": [
+     "GH_User"
+    ],
+    "properties": {
+     "name": "bob-lab",
+     "two_factor_enabled": false
+    }
+   },
+   {
+    "id": "lab-gh-u-dave",
+    "kinds": [
+     "GH_User"
+    ],
+    "properties": {
+     "name": "dave-lab",
+     "two_factor_enabled": true
+    }
+   },
+   {
+    "id": "lab-gh-u-ext",
+    "kinds": [
+     "GH_User"
+    ],
+    "properties": {
+     "name": "ext-consultant",
+     "two_factor_enabled": true,
+     "outside_collaborator": true
+    }
+   },
+   {
+    "id": "lab-gh-r-portal",
+    "kinds": [
+     "GH_Repository"
+    ],
+    "properties": {
+     "name": "lab-org/helpdesk-portal",
+     "visibility": "private",
+     "default_branch_protected": true
+    }
+   },
+   {
+    "id": "lab-gh-r-shop",
+    "kinds": [
+     "GH_Repository"
+    ],
+    "properties": {
+     "name": "lab-org/shop-api",
+     "visibility": "private",
+     "default_branch_protected": false
+    }
+   },
+   {
+    "id": "lab-gh-r-infra",
+    "kinds": [
+     "GH_Repository"
+    ],
+    "properties": {
+     "name": "lab-org/infrastructure",
+     "visibility": "internal",
+     "default_branch_protected": false
+    }
+   },
+   {
+    "id": "lab-gh-s-aws",
+    "kinds": [
+     "GH_Secret"
+    ],
+    "properties": {
+     "name": "AWS_DEPLOY_KEY",
+     "scope": "repository",
+     "updated_at": "2024-06-01T00:00:00Z"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "kind": "GH_MemberOf",
+    "start": {
+     "value": "lab-gh-u-bob"
+    },
+    "end": {
+     "value": "lab-gh-team-platform"
+    }
+   },
+   {
+    "kind": "GH_MemberOf",
+    "start": {
+     "value": "lab-gh-u-dave"
+    },
+    "end": {
+     "value": "lab-gh-team-platform"
+    }
+   },
+   {
+    "kind": "GH_OrgOwner",
+    "start": {
+     "value": "lab-gh-u-bob"
+    },
+    "end": {
+     "value": "lab-gh-org"
+    }
+   },
+   {
+    "kind": "GH_Owns",
+    "start": {
+     "value": "lab-gh-org"
+    },
+    "end": {
+     "value": "lab-gh-r-portal"
+    }
+   },
+   {
+    "kind": "GH_Owns",
+    "start": {
+     "value": "lab-gh-org"
+    },
+    "end": {
+     "value": "lab-gh-r-shop"
+    }
+   },
+   {
+    "kind": "GH_Owns",
+    "start": {
+     "value": "lab-gh-org"
+    },
+    "end": {
+     "value": "lab-gh-r-infra"
+    }
+   },
+   {
+    "kind": "GH_AdminOf",
+    "start": {
+     "value": "lab-gh-team-platform"
+    },
+    "end": {
+     "value": "lab-gh-r-infra"
+    }
+   },
+   {
+    "kind": "GH_WriteTo",
+    "start": {
+     "value": "lab-gh-team-platform"
+    },
+    "end": {
+     "value": "lab-gh-r-portal"
+    }
+   },
+   {
+    "kind": "GH_WriteTo",
+    "start": {
+     "value": "lab-gh-u-ext"
+    },
+    "end": {
+     "value": "lab-gh-r-shop"
+    },
+    "properties": {
+     "via": "outside collaborator"
+    }
+   },
+   {
+    "kind": "GH_HasSecret",
+    "start": {
+     "value": "lab-gh-r-infra"
+    },
+    "end": {
+     "value": "lab-gh-s-aws"
+    }
+   },
+   {
+    "kind": "GH_MapsToADUser",
+    "start": {
+     "value": "lab-gh-u-bob"
+    },
+    "end": {
+     "value": "S-1-5-21-1000-1102"
+    },
+    "properties": {
+     "method": "saml"
+    }
+   },
+   {
+    "kind": "GH_MapsToADUser",
+    "start": {
+     "value": "lab-gh-u-dave"
+    },
+    "end": {
+     "value": "S-1-5-21-1000-1104"
+    },
+    "properties": {
+     "method": "saml"
+    }
+   }
+  ]
+ }
+}

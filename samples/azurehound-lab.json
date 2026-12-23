@@ -1,0 +1,360 @@
+{
+ "data": [
+  {
+   "kind": "AZTenant",
+   "data": {
+    "id": "5f0c1a52-7d1e-4c0b-9a53-1ab0c0de0001",
+    "tenantId": "5f0c1a52-7d1e-4c0b-9a53-1ab0c0de0001",
+    "defaultDomain": "lab.example",
+    "displayName": "LAB",
+    "collected": true
+   }
+  },
+  {
+   "kind": "AZUser",
+   "data": {
+    "id": "a11ce000-0000-4000-8000-000000000001",
+    "displayName": "Alice",
+    "userPrincipalName": "alice@lab.example",
+    "userType": "Member",
+    "accountEnabled": true,
+    "createdDateTime": "2024-02-01T08:00:00Z",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB",
+    "onPremisesSyncEnabled": true,
+    "onPremisesSecurityIdentifier": "S-1-5-21-1000-1101",
+    "onPremisesSamAccountName": "alice"
+   }
+  },
+  {
+   "kind": "AZUser",
+   "data": {
+    "id": "a11ce000-0000-4000-8000-000000000002",
+    "displayName": "Bob",
+    "userPrincipalName": "bob@lab.example",
+    "userType": "Member",
+    "accountEnabled": true,
+    "createdDateTime": "2024-02-01T08:00:00Z",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB",
+    "onPremisesSyncEnabled": true,
+    "onPremisesSecurityIdentifier": "S-1-5-21-1000-1102",
+    "onPremisesSamAccountName": "bob"
+   }
+  },
+  {
+   "kind": "AZUser",
+   "data": {
+    "id": "a11ce000-0000-4000-8000-000000000003",
+    "displayName": "Carol",
+    "userPrincipalName": "carol@lab.example",
+    "userType": "Member",
+    "accountEnabled": false,
+    "createdDateTime": "2024-02-01T08:00:00Z",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB",
+    "onPremisesSyncEnabled": true,
+    "onPremisesSecurityIdentifier": "S-1-5-21-1000-1103",
+    "onPremisesSamAccountName": "carol"
+   }
+  },
+  {
+   "kind": "AZUser",
+   "data": {
+    "id": "a11ce000-0000-4000-8000-000000000004",
+    "displayName": "Dave",
+    "userPrincipalName": "dave@lab.example",
+    "userType": "Member",
+    "accountEnabled": true,
+    "createdDateTime": "2024-02-01T08:00:00Z",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB",
+    "onPremisesSyncEnabled": true,
+    "onPremisesSecurityIdentifier": "S-1-5-21-1000-1104",
+    "onPremisesSamAccountName": "dave"
+   }
+  },
+  {
+   "kind": "AZUser",
+   "data": {
+    "id": "a11ce000-0000-4000-8000-000000000005",
+    "displayName": "Break Glass",
+    "userPrincipalName": "breakglass@lab.example",
+    "userType": "Member",
+    "accountEnabled": true,
+    "createdDateTime": "2024-02-01T08:00:00Z",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB"
+   }
+  },
+  {
+   "kind": "AZUser",
+   "data": {
+    "id": "a11ce000-0000-4000-8000-000000000006",
+    "displayName": "External Consultant",
+    "userPrincipalName": "consultant_partner.example#EXT#@lab.example",
+    "userType": "Guest",
+    "accountEnabled": true,
+    "createdDateTime": "2024-02-01T08:00:00Z",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB"
+   }
+  },
+  {
+   "kind": "AZGroup",
+   "data": {
+    "id": "a11ce000-0000-4000-8000-000000000201",
+    "displayName": "Cloud Admins",
+    "securityEnabled": true,
+    "isAssignableToRole": true,
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB"
+   }
+  },
+  {
+   "kind": "AZGroup",
+   "data": {
+    "id": "a11ce000-0000-4000-8000-000000000202",
+    "displayName": "Shop Developers",
+    "securityEnabled": true,
+    "isAssignableToRole": false,
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB"
+   }
+  },
+  {
+   "kind": "AZGroupMember",
+   "data": {
+    "groupId": "a11ce000-0000-4000-8000-000000000201",
+    "members": [
+     {
+      "groupId": "a11ce000-0000-4000-8000-000000000201",
+      "member": {
+       "id": "a11ce000-0000-4000-8000-000000000002"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "AZGroupMember",
+   "data": {
+    "groupId": "a11ce000-0000-4000-8000-000000000202",
+    "members": [
+     {
+      "groupId": "a11ce000-0000-4000-8000-000000000202",
+      "member": {
+       "id": "a11ce000-0000-4000-8000-000000000004"
+      }
+     },
+     {
+      "groupId": "a11ce000-0000-4000-8000-000000000202",
+      "member": {
+       "id": "a11ce000-0000-4000-8000-000000000006"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "AZDevice",
+   "data": {
+    "id": "a11ce000-0000-4000-8000-000000000301",
+    "displayName": "WS01",
+    "deviceId": "a11ce000-0000-4000-8000-000000000302",
+    "operatingSystem": "Windows",
+    "operatingSystemVersion": "10.0.19045",
+    "trustType": "ServerAd",
+    "accountEnabled": true,
+    "isCompliant": false,
+    "isManaged": true,
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB"
+   }
+  },
+  {
+   "kind": "AZApp",
+   "data": {
+    "id": "a11ce000-0000-4000-8000-000000000101",
+    "appId": "a11ce000-0000-4000-8000-000000000102",
+    "displayName": "Deploy Bot",
+    "signInAudience": "AzureADMyOrg",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB"
+   }
+  },
+  {
+   "kind": "AZServicePrincipal",
+   "data": {
+    "id": "a11ce000-0000-4000-8000-000000000103",
+    "appId": "a11ce000-0000-4000-8000-000000000102",
+    "displayName": "Deploy Bot",
+    "servicePrincipalType": "Application",
+    "accountEnabled": true,
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB"
+   }
+  },
+  {
+   "kind": "AZServicePrincipal",
+   "data": {
+    "id": "a11ce000-0000-4000-8000-000000000104",
+    "appId": "a11ce000-0000-4000-8000-000000000105",
+    "displayName": "erp-app-01",
+    "servicePrincipalType": "ManagedIdentity",
+    "accountEnabled": true,
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB"
+   }
+  },
+  {
+   "kind": "AZAppOwner",
+   "data": {
+    "appId": "a11ce000-0000-4000-8000-000000000102",
+    "owners": [
+     {
+      "appId": "a11ce000-0000-4000-8000-000000000102",
+      "owner": {
+       "id": "a11ce000-0000-4000-8000-000000000006"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "AZRole",
+   "data": {
+    "id": "62e90394-69f5-4237-9190-012177145e10",
+    "displayName": "Global Administrator",
+    "isBuiltIn": true,
+    "templateId": "62e90394-69f5-4237-9190-012177145e10",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB"
+   }
+  },
+  {
+   "kind": "AZRole",
+   "data": {
+    "id": "e8611ab8-c189-46e8-94e1-60213ab1f814",
+    "displayName": "Privileged Role Administrator",
+    "isBuiltIn": true,
+    "templateId": "e8611ab8-c189-46e8-94e1-60213ab1f814",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB"
+   }
+  },
+  {
+   "kind": "AZRole",
+   "data": {
+    "id": "9b895d92-2cd3-44c7-9d02-a6ac2d5ea5c3",
+    "displayName": "Application Administrator",
+    "isBuiltIn": true,
+    "templateId": "9b895d92-2cd3-44c7-9d02-a6ac2d5ea5c3",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB"
+   }
+  },
+  {
+   "kind": "AZRole",
+   "data": {
+    "id": "fe930be7-5e62-47db-91af-98c3a49a38b1",
+    "displayName": "User Administrator",
+    "isBuiltIn": true,
+    "templateId": "fe930be7-5e62-47db-91af-98c3a49a38b1",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB"
+   }
+  },
+  {
+   "kind": "AZRole",
+   "data": {
+    "id": "f2ef992c-3afb-46b9-b7cf-a126ee74c451",
+    "displayName": "Global Reader",
+    "isBuiltIn": true,
+    "templateId": "f2ef992c-3afb-46b9-b7cf-a126ee74c451",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "tenantName": "LAB"
+   }
+  },
+  {
+   "kind": "AZRoleAssignment",
+   "data": {
+    "roleDefinitionId": "62e90394-69f5-4237-9190-012177145e10",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "roleAssignments": [
+     {
+      "roleDefinitionId": "62e90394-69f5-4237-9190-012177145e10",
+      "principalId": "a11ce000-0000-4000-8000-000000000001",
+      "directoryScopeId": "/"
+     },
+     {
+      "roleDefinitionId": "62e90394-69f5-4237-9190-012177145e10",
+      "principalId": "a11ce000-0000-4000-8000-000000000005",
+      "directoryScopeId": "/"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "AZRoleAssignment",
+   "data": {
+    "roleDefinitionId": "e8611ab8-c189-46e8-94e1-60213ab1f814",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "roleAssignments": [
+     {
+      "roleDefinitionId": "e8611ab8-c189-46e8-94e1-60213ab1f814",
+      "principalId": "a11ce000-0000-4000-8000-000000000201",
+      "directoryScopeId": "/"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "AZRoleAssignment",
+   "data": {
+    "roleDefinitionId": "9b895d92-2cd3-44c7-9d02-a6ac2d5ea5c3",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "roleAssignments": [
+     {
+      "roleDefinitionId": "9b895d92-2cd3-44c7-9d02-a6ac2d5ea5c3",
+      "principalId": "a11ce000-0000-4000-8000-000000000103",
+      "directoryScopeId": "/"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "AZRoleAssignment",
+   "data": {
+    "roleDefinitionId": "fe930be7-5e62-47db-91af-98c3a49a38b1",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "roleAssignments": [
+     {
+      "roleDefinitionId": "fe930be7-5e62-47db-91af-98c3a49a38b1",
+      "principalId": "a11ce000-0000-4000-8000-000000000003",
+      "directoryScopeId": "/"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "AZRoleAssignment",
+   "data": {
+    "roleDefinitionId": "f2ef992c-3afb-46b9-b7cf-a126ee74c451",
+    "tenantId": "5F0C1A52-7D1E-4C0B-9A53-1AB0C0DE0001",
+    "roleAssignments": [
+     {
+      "roleDefinitionId": "f2ef992c-3afb-46b9-b7cf-a126ee74c451",
+      "principalId": "a11ce000-0000-4000-8000-000000000006",
+      "directoryScopeId": "/"
+     }
+    ]
+   }
+  }
+ ],
+ "meta": {
+  "type": "azure",
+  "version": 5,
+  "count": 26
+ }
+}

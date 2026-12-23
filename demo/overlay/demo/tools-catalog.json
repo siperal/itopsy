@@ -1,0 +1,165 @@
+[
+  {
+    "name": "syft",
+    "title": "Syft",
+    "description": "Generates a software bill of materials (SBOM) from the agent's file system.",
+    "homepage": "https://github.com/anchore/syft",
+    "license": "Apache-2.0",
+    "kind": "binary",
+    "checksum": "list",
+    "collect": "syft",
+    "repo": "anchore/syft",
+    "platforms": [
+      "linux/amd64",
+      "linux/arm64",
+      "windows/amd64",
+      "darwin/amd64",
+      "darwin/arm64"
+    ],
+    "files": {
+      "darwin/amd64": "syft_{v}_darwin_amd64.tar.gz",
+      "darwin/arm64": "syft_{v}_darwin_arm64.tar.gz",
+      "linux/amd64": "syft_{v}_linux_amd64.tar.gz",
+      "linux/arm64": "syft_{v}_linux_arm64.tar.gz",
+      "windows/amd64": "syft_{v}_windows_amd64.zip"
+    },
+    "releases": "https://github.com/anchore/syft/releases"
+  },
+  {
+    "name": "grype",
+    "title": "Grype",
+    "description": "Matches the SBOM against known vulnerabilities (with KEV and EPSS data).",
+    "homepage": "https://github.com/anchore/grype",
+    "license": "Apache-2.0",
+    "kind": "binary",
+    "checksum": "list",
+    "collect": "grype",
+    "repo": "anchore/grype",
+    "platforms": [
+      "linux/amd64",
+      "linux/arm64",
+      "windows/amd64",
+      "darwin/amd64",
+      "darwin/arm64"
+    ],
+    "files": {
+      "darwin/amd64": "grype_{v}_darwin_amd64.tar.gz",
+      "darwin/arm64": "grype_{v}_darwin_arm64.tar.gz",
+      "linux/amd64": "grype_{v}_linux_amd64.tar.gz",
+      "linux/arm64": "grype_{v}_linux_arm64.tar.gz",
+      "windows/amd64": "grype_{v}_windows_amd64.zip"
+    },
+    "releases": "https://github.com/anchore/grype/releases"
+  },
+  {
+    "name": "grype-db",
+    "title": "Grype vulnerability database",
+    "description": "The offline vulnerability database grype matches against. Agents import it, so they need no internet access.",
+    "homepage": "https://github.com/anchore/grype#grypes-database",
+    "license": "Advisory data, vendor terms",
+    "kind": "data",
+    "checksum": "index",
+    "collect": "grype",
+    "note": "About 250 MB. Refresh it regularly: findings are only as current as this database.",
+    "platforms": [
+      "any"
+    ],
+    "files": {
+      "any": "vulnerability-db_v6.*.tar.zst (the file named in latest.json)"
+    },
+    "releases": "https://grype.anchore.io/databases/v6/latest.json"
+  },
+  {
+    "name": "rusthound",
+    "title": "RustHound-CE",
+    "description": "Collects Active Directory objects, ACLs and sessions over LDAP (BloodHound CE format).",
+    "homepage": "https://github.com/g0h4n/RustHound-CE",
+    "license": "MIT",
+    "kind": "binary",
+    "checksum": "sidecar",
+    "collect": "rusthound",
+    "note": "Needs domain credentials in the agent's rusthound settings.",
+    "repo": "g0h4n/RustHound-CE",
+    "platforms": [
+      "linux/amd64",
+      "linux/arm64",
+      "windows/amd64",
+      "darwin/amd64",
+      "darwin/arm64"
+    ],
+    "files": {
+      "darwin/amd64": "rusthound-ce-macOS-x86_64.tar.gz",
+      "darwin/arm64": "rusthound-ce-macOS-arm64.tar.gz",
+      "linux/amd64": "rusthound-ce-Linux-gnu-x86_64.tar.gz",
+      "linux/arm64": "rusthound-ce-Linux-gnu-arm64.tar.gz",
+      "windows/amd64": "rusthound-ce-Windows-msvc-x86_64.zip"
+    },
+    "releases": "https://github.com/g0h4n/RustHound-CE/releases"
+  },
+  {
+    "name": "azurehound",
+    "title": "AzureHound",
+    "description": "Collects Entra ID (Azure AD) users, groups, devices, applications, service principals and role assignments over Microsoft Graph.",
+    "homepage": "https://github.com/SpecterOps/AzureHound",
+    "license": "GPL-3.0",
+    "kind": "binary",
+    "checksum": "sidecar",
+    "collect": "azurehound",
+    "note": "Needs an app registration with read access to the directory (Directory.Read.All). Reaches graph.microsoft.com, so the machine that runs it needs internet access.",
+    "repo": "SpecterOps/AzureHound",
+    "platforms": [
+      "linux/amd64",
+      "linux/arm64",
+      "windows/amd64",
+      "darwin/amd64",
+      "darwin/arm64"
+    ],
+    "files": {
+      "darwin/amd64": "AzureHound_{tag}_darwin_amd64.zip",
+      "darwin/arm64": "AzureHound_{tag}_darwin_arm64.zip",
+      "linux/amd64": "AzureHound_{tag}_linux_amd64.zip",
+      "linux/arm64": "AzureHound_{tag}_linux_arm64.zip",
+      "windows/amd64": "AzureHound_{tag}_windows_amd64.zip"
+    },
+    "releases": "https://github.com/SpecterOps/AzureHound/releases"
+  },
+  {
+    "name": "peass",
+    "title": "PEASS-ng (linPEAS / winPEAS)",
+    "description": "Audits the local system for privilege-escalation paths, weak permissions and exposed credentials.",
+    "homepage": "https://github.com/peass-ng/PEASS-ng",
+    "license": "MIT",
+    "kind": "binary",
+    "checksum": "none",
+    "collect": "peass",
+    "note": "Endpoint protection often flags these scripts: allow them on the agents, or leave peass out of collect.",
+    "repo": "peass-ng/PEASS-ng",
+    "platforms": [
+      "linux/amd64",
+      "linux/arm64",
+      "darwin/amd64",
+      "darwin/arm64",
+      "windows/amd64"
+    ],
+    "files": {
+      "darwin/amd64": "linpeas.sh",
+      "darwin/arm64": "linpeas.sh",
+      "linux/amd64": "linpeas.sh",
+      "linux/arm64": "linpeas.sh",
+      "windows/amd64": "winPEAS.bat"
+    },
+    "releases": "https://github.com/peass-ng/PEASS-ng/releases"
+  },
+  {
+    "name": "nmap",
+    "title": "Nmap",
+    "description": "Discovers hosts, open ports, service versions and operating systems on the agent's networks.",
+    "homepage": "https://nmap.org",
+    "license": "Nmap Public Source License",
+    "kind": "system",
+    "checksum": "",
+    "collect": "nmap",
+    "note": "Installed by each agent from its own OS package repository (dnf, apt, zypper, apk, pacman or brew), which also works with an internal mirror. On Windows install Nmap with Npcap from nmap.org.",
+    "platforms": null
+  }
+]

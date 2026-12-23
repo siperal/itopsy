@@ -1,0 +1,506 @@
+{
+ "spdxVersion": "SPDX-2.3",
+ "dataLicense": "CC0-1.0",
+ "SPDXID": "SPDXRef-DOCUMENT",
+ "name": "helpdesk-portal",
+ "documentNamespace": "https://lab.example/spdx/helpdesk-portal-2.4.1",
+ "creationInfo": {
+  "licenseListVersion": "3.25",
+  "creators": [
+   "Organization: LAB",
+   "Tool: itopsy-sample-data"
+  ],
+  "created": "2026-12-01T09:00:00Z"
+ },
+ "packages": [
+  {
+   "name": "helpdesk-portal",
+   "SPDXID": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "versionInfo": "2.4.1",
+   "supplier": "Organization: LAB",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "LicenseRef-LAB-Proprietary",
+   "copyrightText": "NOASSERTION",
+   "primaryPackagePurpose": "APPLICATION"
+  },
+  {
+   "name": "spring-beans",
+   "SPDXID": "SPDXRef-Package-ws01-spring-beans",
+   "versionInfo": "5.3.17",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from /WEB-INF/lib/spring-beans-5.3.17.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "Apache-2.0",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.springframework/spring-beans@5.3.17"
+    }
+   ]
+  },
+  {
+   "name": "spring-core",
+   "SPDXID": "SPDXRef-Package-ws01-spring-core",
+   "versionInfo": "5.3.17",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from /WEB-INF/lib/spring-core-5.3.17.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "Apache-2.0",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.springframework/spring-core@5.3.17"
+    }
+   ]
+  },
+  {
+   "name": "log4j-core",
+   "SPDXID": "SPDXRef-Package-ws01-log4j-core",
+   "versionInfo": "2.14.1",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from /WEB-INF/lib/log4j-core-2.14.1.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "Apache-2.0",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1"
+    }
+   ]
+  },
+  {
+   "name": "log4j-api",
+   "SPDXID": "SPDXRef-Package-ws01-log4j-api",
+   "versionInfo": "2.14.1",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from /WEB-INF/lib/log4j-api-2.14.1.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "Apache-2.0",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1"
+    }
+   ]
+  },
+  {
+   "name": "jackson-databind",
+   "SPDXID": "SPDXRef-Package-ws01-jackson-databind",
+   "versionInfo": "2.13.0",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from /WEB-INF/lib/jackson-databind-2.13.0.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "Apache-2.0",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.0"
+    }
+   ]
+  },
+  {
+   "name": "jackson-core",
+   "SPDXID": "SPDXRef-Package-ws01-jackson-core",
+   "versionInfo": "2.13.0",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from /WEB-INF/lib/jackson-core-2.13.0.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "Apache-2.0",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.0"
+    }
+   ]
+  },
+  {
+   "name": "jackson-annotations",
+   "SPDXID": "SPDXRef-Package-ws01-jackson-annotations",
+   "versionInfo": "2.13.0",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from /WEB-INF/lib/jackson-annotations-2.13.0.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "Apache-2.0",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.0"
+    }
+   ]
+  },
+  {
+   "name": "commons-text",
+   "SPDXID": "SPDXRef-Package-ws01-commons-text",
+   "versionInfo": "1.9",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from /WEB-INF/lib/commons-text-1.9.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "Apache-2.0",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.apache.commons/commons-text@1.9"
+    }
+   ]
+  },
+  {
+   "name": "commons-lang3",
+   "SPDXID": "SPDXRef-Package-ws01-commons-lang3",
+   "versionInfo": "3.12.0",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from /WEB-INF/lib/commons-lang3-3.12.0.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "Apache-2.0",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.apache.commons/commons-lang3@3.12.0"
+    }
+   ]
+  },
+  {
+   "name": "snakeyaml",
+   "SPDXID": "SPDXRef-Package-ws01-snakeyaml",
+   "versionInfo": "1.30",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from /WEB-INF/lib/snakeyaml-1.30.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "Apache-2.0",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.yaml/snakeyaml@1.30"
+    }
+   ]
+  },
+  {
+   "name": "hibernate-core",
+   "SPDXID": "SPDXRef-Package-ws01-hibernate-core",
+   "versionInfo": "5.6.15.Final",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from /WEB-INF/lib/hibernate-core-5.6.15.Final.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "LGPL-2.1-or-later",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.hibernate/hibernate-core@5.6.15.Final"
+    }
+   ]
+  },
+  {
+   "name": "mysql-connector-java",
+   "SPDXID": "SPDXRef-Package-ws01-mysql-connector-java",
+   "versionInfo": "8.0.28",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from /WEB-INF/lib/mysql-connector-java-8.0.28.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "GPL-2.0-only",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/mysql/mysql-connector-java@8.0.28"
+    }
+   ]
+  },
+  {
+   "name": "itextpdf",
+   "SPDXID": "SPDXRef-Package-ws01-itextpdf",
+   "versionInfo": "5.5.13.2",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from /WEB-INF/lib/itextpdf-5.5.13.2.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "AGPL-3.0-only",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.itextpdf/itextpdf@5.5.13.2"
+    }
+   ]
+  },
+  {
+   "name": "react-dom",
+   "SPDXID": "SPDXRef-Package-ws01-react-dom",
+   "versionInfo": "18.2.0",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from /frontend/package-lock.json",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "MIT",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:npm/react-dom@18.2.0"
+    }
+   ]
+  },
+  {
+   "name": "react",
+   "SPDXID": "SPDXRef-Package-ws01-react",
+   "versionInfo": "18.2.0",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from /frontend/package-lock.json",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "MIT",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:npm/react@18.2.0"
+    }
+   ]
+  },
+  {
+   "name": "lodash",
+   "SPDXID": "SPDXRef-Package-ws01-lodash",
+   "versionInfo": "4.17.20",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from /frontend/package-lock.json",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "MIT",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:npm/lodash@4.17.20"
+    }
+   ]
+  }
+ ],
+ "hasExtractedLicensingInfos": [
+  {
+   "licenseId": "LicenseRef-LAB-Proprietary",
+   "extractedText": "Internal LAB software."
+  }
+ ],
+ "relationships": [
+  {
+   "spdxElementId": "SPDXRef-DOCUMENT",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relationshipType": "DESCRIBES"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-spring-beans",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-spring-core",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-log4j-core",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-log4j-api",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-jackson-databind",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-jackson-core",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-jackson-annotations",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-commons-text",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-commons-lang3",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-snakeyaml",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-hibernate-core",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-mysql-connector-java",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-itextpdf",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-react-dom",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-react",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-lodash",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-ws01-spring-core",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-spring-beans",
+   "relationshipType": "DEPENDENCY_OF"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-ws01-log4j-api",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-log4j-core",
+   "relationshipType": "DEPENDENCY_OF"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-ws01-jackson-core",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-jackson-databind",
+   "relationshipType": "DEPENDENCY_OF"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-ws01-jackson-annotations",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-jackson-databind",
+   "relationshipType": "DEPENDENCY_OF"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-ws01-commons-lang3",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-commons-text",
+   "relationshipType": "DEPENDENCY_OF"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-ws01-react",
+   "relatedSpdxElement": "SPDXRef-Package-ws01-react-dom",
+   "relationshipType": "DEPENDENCY_OF"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-ws01-spring-beans",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relationshipType": "DEPENDENCY_OF"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-ws01-log4j-core",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relationshipType": "DEPENDENCY_OF"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-ws01-jackson-databind",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relationshipType": "DEPENDENCY_OF"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-ws01-commons-text",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relationshipType": "DEPENDENCY_OF"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-ws01-snakeyaml",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relationshipType": "DEPENDENCY_OF"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-ws01-hibernate-core",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relationshipType": "DEPENDENCY_OF"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-ws01-mysql-connector-java",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relationshipType": "DEPENDENCY_OF"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-ws01-itextpdf",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relationshipType": "DEPENDENCY_OF"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-ws01-react-dom",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relationshipType": "DEPENDENCY_OF"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-ws01-lodash",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-ws01-helpdesk-portal",
+   "relationshipType": "DEPENDENCY_OF"
+  }
+ ]
+}

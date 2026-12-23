@@ -1,0 +1,354 @@
+{
+ "format": "itopsy-gcp",
+ "version": 1,
+ "collected": "2026-12-01T10:00:00Z",
+ "identity": "itopsy@audit-proj-1.iam.gserviceaccount.com",
+ "organizations": [
+  {
+   "name": "organizations/9",
+   "domain": "example.com"
+  }
+ ],
+ "folders": [
+  {
+   "name": "folders/22",
+   "displayName": "Production",
+   "parent": "organizations/9"
+  }
+ ],
+ "projects": [
+  {
+   "id": "prod-app-1",
+   "number": "111",
+   "name": "Prod app",
+   "parent": "folders/22",
+   "state": "ACTIVE"
+  },
+  {
+   "id": "data-lake-2",
+   "number": "333",
+   "name": "Data lake",
+   "parent": "organizations/9",
+   "state": "ACTIVE"
+  }
+ ],
+ "policies": [
+  {
+   "resource": "organizations/9",
+   "bindings": [
+    {
+     "role": "roles/owner",
+     "members": [
+      "user:admin@example.com"
+     ]
+    },
+    {
+     "role": "roles/resourcemanager.organizationAdmin",
+     "members": [
+      "group:cloud-admins@example.com"
+     ]
+    }
+   ]
+  },
+  {
+   "resource": "folders/22",
+   "bindings": [
+    {
+     "role": "roles/editor",
+     "members": [
+      "group:devs@example.com",
+      "serviceAccount:deploy@prod-app-1.iam.gserviceaccount.com"
+     ]
+    }
+   ]
+  },
+  {
+   "resource": "projects/prod-app-1",
+   "bindings": [
+    {
+     "role": "roles/editor",
+     "members": [
+      "serviceAccount:111-compute@developer.gserviceaccount.com"
+     ]
+    },
+    {
+     "role": "roles/owner",
+     "members": [
+      "user:contractor@gmail.com",
+      "user:admin@example.com"
+     ]
+    },
+    {
+     "role": "roles/iam.serviceAccountTokenCreator",
+     "members": [
+      "user:dev@example.com"
+     ]
+    },
+    {
+     "role": "roles/viewer",
+     "members": [
+      "allAuthenticatedUsers"
+     ]
+    },
+    {
+     "role": "roles/compute.viewer",
+     "members": [
+      "deleted:user:old@example.com?uid=1"
+     ]
+    }
+   ]
+  },
+  {
+   "resource": "projects/data-lake-2",
+   "bindings": [
+    {
+     "role": "roles/storage.admin",
+     "members": [
+      "serviceAccount:etl@data-lake-2.iam.gserviceaccount.com"
+     ]
+    },
+    {
+     "role": "roles/editor",
+     "members": [
+      "user:bob@example.com"
+     ],
+     "conditional": true
+    }
+   ]
+  }
+ ],
+ "serviceAccounts": [
+  {
+   "email": "111-compute@developer.gserviceaccount.com",
+   "project": "prod-app-1",
+   "name": "Compute Engine default service account",
+   "keys": [
+    {
+     "id": "abc123",
+     "created": "2024-01-01T00:00:00Z",
+     "expires": "9999-12-31T23:59:59Z"
+    }
+   ]
+  },
+  {
+   "email": "deploy@prod-app-1.iam.gserviceaccount.com",
+   "project": "prod-app-1",
+   "name": "Deploy",
+   "keys": []
+  },
+  {
+   "email": "etl@data-lake-2.iam.gserviceaccount.com",
+   "project": "data-lake-2",
+   "name": "ETL",
+   "keys": [],
+   "bindings": [
+    {
+     "role": "roles/iam.serviceAccountTokenCreator",
+     "members": [
+      "group:devs@example.com"
+     ]
+    }
+   ]
+  }
+ ],
+ "instances": [
+  {
+   "id": "123",
+   "name": "web-1",
+   "project": "prod-app-1",
+   "zone": "europe-west1-b",
+   "status": "RUNNING",
+   "machineType": "e2-small",
+   "internalIps": [
+    "10.132.0.2"
+   ],
+   "externalIps": [
+    "34.76.1.2"
+   ],
+   "networks": [
+    "default"
+   ],
+   "tags": [
+    "http-server"
+   ],
+   "serviceAccounts": [
+    {
+     "email": "111-compute@developer.gserviceaccount.com",
+     "scopes": [
+      "https://www.googleapis.com/auth/cloud-platform"
+     ]
+    }
+   ],
+   "osLogin": false,
+   "serialPort": true
+  },
+  {
+   "id": "124",
+   "name": "db-1",
+   "project": "prod-app-1",
+   "zone": "europe-west1-b",
+   "status": "RUNNING",
+   "machineType": "n2-standard-4",
+   "internalIps": [
+    "10.132.0.3"
+   ],
+   "networks": [
+    "default"
+   ],
+   "serviceAccounts": [
+    {
+     "email": "deploy@prod-app-1.iam.gserviceaccount.com",
+     "scopes": [
+      "https://www.googleapis.com/auth/cloud-platform"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "125",
+   "name": "batch-1",
+   "project": "data-lake-2",
+   "zone": "us-central1-a",
+   "status": "TERMINATED",
+   "internalIps": [
+    "10.128.0.9"
+   ],
+   "networks": [
+    "default"
+   ],
+   "serviceAccounts": [
+    {
+     "email": "etl@data-lake-2.iam.gserviceaccount.com",
+     "scopes": [
+      "https://www.googleapis.com/auth/devstorage.read_only"
+     ]
+    }
+   ]
+  }
+ ],
+ "firewalls": [
+  {
+   "name": "default-allow-ssh",
+   "project": "prod-app-1",
+   "network": "default",
+   "direction": "INGRESS",
+   "priority": 65534,
+   "allowed": [
+    {
+     "protocol": "tcp",
+     "ports": [
+      "22"
+     ]
+    }
+   ],
+   "sourceRanges": [
+    "0.0.0.0/0"
+   ]
+  },
+  {
+   "name": "allow-http",
+   "project": "prod-app-1",
+   "network": "default",
+   "direction": "INGRESS",
+   "priority": 1000,
+   "allowed": [
+    {
+     "protocol": "tcp",
+     "ports": [
+      "80",
+      "443"
+     ]
+    }
+   ],
+   "sourceRanges": [
+    "0.0.0.0/0"
+   ],
+   "targetTags": [
+    "http-server"
+   ]
+  },
+  {
+   "name": "deny-telnet",
+   "project": "prod-app-1",
+   "network": "default",
+   "direction": "INGRESS",
+   "priority": 100,
+   "denied": [
+    {
+     "protocol": "tcp",
+     "ports": [
+      "23"
+     ]
+    }
+   ],
+   "sourceRanges": [
+    "0.0.0.0/0"
+   ]
+  },
+  {
+   "name": "allow-telnet",
+   "project": "prod-app-1",
+   "network": "default",
+   "direction": "INGRESS",
+   "priority": 1000,
+   "allowed": [
+    {
+     "protocol": "tcp",
+     "ports": [
+      "23"
+     ]
+    }
+   ],
+   "sourceRanges": [
+    "0.0.0.0/0"
+   ]
+  },
+  {
+   "name": "default-allow-internal",
+   "project": "prod-app-1",
+   "network": "default",
+   "direction": "INGRESS",
+   "priority": 65534,
+   "allowed": [
+    {
+     "protocol": "all"
+    }
+   ],
+   "sourceRanges": [
+    "10.128.0.0/9"
+   ]
+  }
+ ],
+ "buckets": [
+  {
+   "name": "app-assets-111",
+   "project": "prod-app-1",
+   "location": "EU",
+   "publicAccessPrevention": "enforced",
+   "uniformAccess": true,
+   "publicRoles": [],
+   "policyRead": true
+  },
+  {
+   "name": "lake-raw",
+   "project": "data-lake-2",
+   "location": "EU",
+   "publicAccessPrevention": "inherited",
+   "uniformAccess": true,
+   "publicRoles": [
+    "roles/storage.objectViewer (allUsers)"
+   ],
+   "policyRead": true
+  },
+  {
+   "name": "lake-secret",
+   "project": "data-lake-2",
+   "location": "EU",
+   "publicRoles": null,
+   "policyRead": false
+  }
+ ],
+ "errors": [
+  "bucketPolicy projects/data-lake-2: lake-secret: PERMISSION_DENIED: denied"
+ ]
+}

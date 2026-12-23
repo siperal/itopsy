@@ -1,0 +1,86 @@
+# SIPERAL
+# #########################################################
+
+bin
+intel
+data
+
+# GOLANG
+# #########################################################
+
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Code coverage profiles and other test artifacts
+*.out
+coverage.*
+*.coverprofile
+profile.cov
+
+# Go workspace file
+go.work
+go.work.sum
+
+# env file
+.env
+
+
+# NEXTJS / REACT
+# #########################################################
+
+
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/ui/node_modules
+/ui/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/ui/coverage
+
+# next.js
+/ui/.next/
+/ui/out/
+
+# production
+/ui/build
+
+# written by ui/scripts/third-party-licenses.mjs
+/ui/public/licenses/third-party.txt
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Machine-specific compose settings (e.g. a link to compose.gpu.yml)
+compose.override.yml

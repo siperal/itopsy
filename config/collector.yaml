@@ -1,0 +1,187 @@
+# ========================================================
+# Collection Switch
+# ========================================================
+# Collects information from the host and subnets.
+# Options (comma separated list allowed, e.g. "syft,grype,nmap"):
+#   - (empty)     => all
+#   - !           => skip
+#   - syft        => SBOM (CycloneDX + SPDX)
+#   - grype       => vulnerabilities of the SBOM (needs syft)
+#   - peass
+#   - rusthound
+#   - azurehound  => Entra ID (needs internet access to Microsoft Graph)
+#   - aws         => AWS account, read-only (needs AWS credentials and API access)
+#   - azure       => Azure subscriptions, read-only (needs the Reader role and API access)
+#   - gcp         => Google Cloud projects, read-only (needs Viewer and Security Reviewer, and API access)
+#   - nmap
+
+collect: "syft,grype,nmap"
+
+# ========================================================
+# Serialization Switch
+# ========================================================
+# Serialize the collected data locally into CQL files and/or the graph DB.
+# Agents that upload to a hub usually skip this ("!") — the hub ingests.
+# Options (comma separated list allowed):
+#   - (empty)     => all
+#   - !           => skip
+#   - nmap, cyclonedx, spdx (or "syft" for both), grype, ad, azure, azurerm, aws, gcp
+
+serialize: "!"
+
+# ========================================================
+# GraphDB (direct mode)
+# The agent can write to Memgraph itself instead of uploading to a hub. This
+# is mainly for development: in production agents upload to the hub, which
+# serialises all writes.
+#   - active      => enable/disable switch
+# ========================================================
+
+# ========================================================
+# Hub (central server)
+# The agent uploads its intel bundle to the hub after each round.
+# Options:
+#   - url         => e.g. "http://itopsy-hub.internal:8090" (empty = no upload)
+#   - token       => agent token (ITOPSY_AGENT_TOKEN on the hub)
+#   - insecure    => skip TLS verification (self-signed lab setups only)
+# ========================================================
+
+server:
+  url: ""
+  token: ""
+  insecure: false
+
+# ========================================================
+# Agent loop
+#   - interval    => time between collection rounds, e.g. "6h". Empty = run once.
+# ========================================================
+
+agent:
+  interval: ""
+
+# ========================================================
+# Tools
+# The agent never ships scanners. Before each round it prepares them:
+#   - sync        => download the tools installed on the hub's Tools page
+#                    (only those the "collect" switch needs). Files are
+#                    checked against the hub's SHA-256 before use.
+#   - system      => install OS packages (nmap) with the package manager
+#                    when missing. Needs root or password-less sudo; works
+#                    with internal package mirrors.
+# Without a hub, run: itopsy-collector tools install syft grype nmap
+# ========================================================
+
+tools:
+  sync: true
+  system: true
+
+graphdb:
+  active: false
+  uri: "bolt://localhost:7687"
+  username: "itopsy"
+  password: ""
+  realm: ""
+
+# ========================================================
+# Nmap
+# Discovers active devices, open ports, and running services on a computer network.
+# Options:
+#   - subnet      => initial target subnet
+#   - depth       => how deep you want to travel into the rabbit hole. Itopsy collector never tries to search public internet. The scans are limited inside intranet: 172.x.x.x, 192.x.x.x, 10.x.x.x.
+# ========================================================
+
+nmap:
+  subnet: "" # empty = detect the active subnet
+  depth: 1
+
+# ========================================================
+# Syft
+# Generates a Software Bill of Materials (SBOM) from container images and filesystems.
+# Options:
+#   - dir     => "dir" is the root folder to scan. "/" searches the whole operating system so be selective with your choice. It is usually set to the entrypoint of the node/server/container.
+#             => it defaults to user folder if left empty
+# ========================================================
+
+syft:
+  dir: "" # empty = home folder of the agent user
+
+# ========================================================
+# PEASS
+# Scans Linux and Windows systems for security misconfigurations, hidden credentials, vulnerable software, and weak file permissions.
+# Options:
+#   - stealth     => passes -s to linPEAS (its "stealth & faster" mode): skips
+#                    the slowest checks. It does not hide the scan from
+#                    endpoint protection, which may flag PEASS; whitelist it
+#                    or leave peass out of "collect".
+# ========================================================
+
+peass:
+  stealth: true
+
+# ========================================================
+# RustHound
+# A cross-platform Active Directory collector (BloodHound CE format). Use a
+# least-privileged domain account: read access is all it needs.
+# Edit command line arguments below for the target domain.
+# The configuration almost never changes.
+# ========================================================
+
+# Entra ID collection with AzureHound. Register an app with the Microsoft
+# Graph application permission Directory.Read.All (admin consent), then give
+# its client secret here or, better, in ITOPSY_AZUREHOUND_SECRET. The secret
+# reaches AzureHound through its environment, never its command line.
+azurehound:
+  tenant: "" # e.g. contoso.onmicrosoft.com or the tenant id
+  app: "" # application (client) id
+  secret: ""
+  cert: "" # PEM certificate instead of a secret (use with key)
+  key: ""
+  proxy: ""
+
+# AWS account collection, read-only. Credentials come from the usual AWS
+# chain: AWS_* environment variables, the shared config (profile below),
+# SSO, or the instance / task role. Attach AWS's SecurityAudit policy (or
+# ReadOnlyAccess) to the identity or to the role below.
+aws:
+  regions: "" # e.g. "eu-west-1,us-east-1"; empty = every enabled region
+  profile: ""
+  rolearn: "" # role to assume in the target account, e.g. arn:aws:iam::123456789012:role/itopsy-audit
+  externalid: ""
+
+# Azure resource collection, read-only: subscriptions, VMs, network security
+# groups, storage accounts, key vaults and RBAC role assignments. Give the
+# app registration (or the VM's managed identity) the Reader role on the
+# subscriptions, or on a management group above them. The secret can come
+# from ITOPSY_AZURE_SECRET instead.
+azure:
+  tenant: "" # directory (tenant) id
+  app: "" # application (client) id
+  secret: ""
+  managedidentity: false # use the managed identity of the Azure VM the agent runs on
+  subscriptions: "" # comma separated ids; empty = every subscription the identity sees
+
+# Google Cloud collection, read-only: projects and the folders and
+# organization above them, IAM policies, service accounts and their keys,
+# Compute Engine instances, firewall rules and Cloud Storage buckets. Give the
+# service account the Viewer and Security Reviewer roles on the organization
+# (or on each project).
+gcp:
+  keyfile: "" # service account JSON key; empty = GOOGLE_APPLICATION_CREDENTIALS
+  metadata: false # use the service account of the GCE VM the agent runs on
+  projects: "" # comma separated project ids; empty = every project the identity sees
+
+rusthound:
+  domain: "localhost"
+  ldapusername: "user"
+  ldappassword: ""
+  hashes: "" # NT hash for pass-the-hash authentication (NTLM), accept [NTHASH, :NTHASH, LMHASH:NTHASH]
+  ldapfqdn: "DC01"
+  ldapip: ""
+  ldapport: 0
+  pfx: "" # PFX/PKCS#12 client certificate for certificate authentication (Pass-the-Certificate). Uses StartTLS by default, or LDAPS with --ldaps
+  pfxpass: ""
+  crt: "" # PEM client certificate for certificate authentication (use with --key)
+  key: "" # PEM private key for certificate authentication (use with --crt)
+  kerberos: false # Use Kerberos authentication. Grabs credentials from ccache file (KRB5CCNAME) based on target parameters for Linux.
+  dnstcp: false # Use TCP instead of UDP for DNS queries
+  resume: false # Resume the collection from the last saved state

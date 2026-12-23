@@ -1,0 +1,13 @@
+Itopsy collector
+Copyright 2026 Siperal Bilisim LTD
+
+This directory is licensed under the Apache License, Version 2.0 (see
+LICENSE in this directory), with one exception: the Itopsy hub in
+internal/hub/ and cmd/server/ is licensed under the GNU Affero General
+Public License, version 3 or later, with an additional attribution term
+(see LICENSE and NOTICE in internal/hub/). Every source file
+states its license in an SPDX-License-Identifier header.
+
+The collector downloads and runs third-party programs (syft, grype,
+RustHound-CE, PEASS-ng, nmap). They are not part of this software, are
+not distributed with it, and are covered by their own licenses.

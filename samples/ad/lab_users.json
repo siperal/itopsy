@@ -1,0 +1,135 @@
+{
+ "data": [
+  {
+   "ObjectIdentifier": "S-1-5-21-1000-1101",
+   "Properties": {
+    "name": "ALICE@LAB.LOCAL",
+    "domain": "LAB.LOCAL",
+    "domainsid": "S-1-5-21-1000",
+    "samaccountname": "alice",
+    "distinguishedname": "CN=alice,CN=Users,DC=LAB,DC=LOCAL",
+    "enabled": true,
+    "hasspn": false,
+    "dontreqpreauth": false,
+    "pwdneverexpires": false,
+    "admincount": true,
+    "unconstraineddelegation": false,
+    "serviceprincipalnames": [],
+    "description": "Domain administrator"
+   },
+   "Aces": [],
+   "AllowedToDelegate": [],
+   "PrimaryGroupSID": "S-1-5-21-1000-513",
+   "HasSIDHistory": [],
+   "SPNTargets": [],
+   "IsACLProtected": false,
+   "IsDeleted": false
+  },
+  {
+   "ObjectIdentifier": "S-1-5-21-1000-1102",
+   "Properties": {
+    "name": "BOB@LAB.LOCAL",
+    "domain": "LAB.LOCAL",
+    "domainsid": "S-1-5-21-1000",
+    "samaccountname": "bob",
+    "distinguishedname": "CN=bob,CN=Users,DC=LAB,DC=LOCAL",
+    "enabled": true,
+    "hasspn": true,
+    "dontreqpreauth": false,
+    "pwdneverexpires": false,
+    "admincount": false,
+    "unconstraineddelegation": false,
+    "serviceprincipalnames": [
+     "MSSQLSvc/sql01.lab.local:1433"
+    ],
+    "description": "SQL service account"
+   },
+   "Aces": [],
+   "AllowedToDelegate": [],
+   "PrimaryGroupSID": "S-1-5-21-1000-513",
+   "HasSIDHistory": [],
+   "SPNTargets": [],
+   "IsACLProtected": false,
+   "IsDeleted": false
+  },
+  {
+   "ObjectIdentifier": "S-1-5-21-1000-1103",
+   "Properties": {
+    "name": "CAROL@LAB.LOCAL",
+    "domain": "LAB.LOCAL",
+    "domainsid": "S-1-5-21-1000",
+    "samaccountname": "carol",
+    "distinguishedname": "CN=carol,CN=Users,DC=LAB,DC=LOCAL",
+    "enabled": true,
+    "hasspn": false,
+    "dontreqpreauth": true,
+    "pwdneverexpires": true,
+    "admincount": false,
+    "unconstraineddelegation": false,
+    "serviceprincipalnames": []
+   },
+   "Aces": [],
+   "AllowedToDelegate": [],
+   "PrimaryGroupSID": "S-1-5-21-1000-513",
+   "HasSIDHistory": [],
+   "SPNTargets": [],
+   "IsACLProtected": false,
+   "IsDeleted": false
+  },
+  {
+   "ObjectIdentifier": "S-1-5-21-1000-1104",
+   "Properties": {
+    "name": "DAVE@LAB.LOCAL",
+    "domain": "LAB.LOCAL",
+    "domainsid": "S-1-5-21-1000",
+    "samaccountname": "dave",
+    "distinguishedname": "CN=dave,CN=Users,DC=LAB,DC=LOCAL",
+    "enabled": true,
+    "hasspn": false,
+    "dontreqpreauth": false,
+    "pwdneverexpires": false,
+    "admincount": false,
+    "unconstraineddelegation": false,
+    "serviceprincipalnames": []
+   },
+   "Aces": [],
+   "AllowedToDelegate": [],
+   "PrimaryGroupSID": "S-1-5-21-1000-513",
+   "HasSIDHistory": [],
+   "SPNTargets": [],
+   "IsACLProtected": false,
+   "IsDeleted": false
+  },
+  {
+   "ObjectIdentifier": "S-1-5-21-1000-1105",
+   "Properties": {
+    "name": "SVC_SYNC@LAB.LOCAL",
+    "domain": "LAB.LOCAL",
+    "domainsid": "S-1-5-21-1000",
+    "samaccountname": "svc_sync",
+    "distinguishedname": "CN=svc_sync,CN=Users,DC=LAB,DC=LOCAL",
+    "enabled": true,
+    "hasspn": false,
+    "dontreqpreauth": false,
+    "pwdneverexpires": true,
+    "admincount": false,
+    "unconstraineddelegation": false,
+    "serviceprincipalnames": [],
+    "description": "Directory sync"
+   },
+   "Aces": [],
+   "AllowedToDelegate": [],
+   "PrimaryGroupSID": "S-1-5-21-1000-513",
+   "HasSIDHistory": [],
+   "SPNTargets": [],
+   "IsACLProtected": false,
+   "IsDeleted": false
+  }
+ ],
+ "meta": {
+  "methods": 0,
+  "type": "users",
+  "count": 5,
+  "version": 6
+ }
+}

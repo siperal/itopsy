@@ -1,0 +1,161 @@
+[
+    {
+        "args": "/usr/local/bin/nmap --traceroute -F -O -sS -sV --privileged -sS -oX - 192.168.0.109/24",
+        "start": 1790275334,
+        "run_stats": {
+            "finished": {
+                "time": 1790275388
+            },
+            "hosts": {
+                "up": 2,
+                "down": 254,
+                "total": 256
+            }
+        },
+        "scan_info": {
+            "protocol": "tcp",
+            "services": "7,9,13,21-23,25-26,37,53,79-81,88,106,110-111,113,119,135,139,143-144,179,199,389,427,443-445,465,513-515,543-544,548,554,587,631,646,873,990,993,995,1025-1029,1110,1433,1720,1723,1755,1900,2000-2001,2049,2121,2717,3000,3128,3306,3389,3986,4899,5000,5009,5051,5060,5101,5190,5357,5432,5631,5666,5800,5900,6000-6001,6646,7070,8000,8008-8009,8080-8081,8443,8888,9100,9999-10000,32768,49152-49157",
+            "type": "syn"
+        },
+        "hosts": [
+            {
+                "distance": {
+                    "value": 1
+                },
+                "end_time": 1790275365,
+                "os": {
+                    "os_matches": [
+                        {
+                            "name": "Linux 2.6.23 - 2.6.38",
+                            "accuracy": 100,
+                            "line": 55869,
+                            "os_classes": [
+                                {
+                                    "vendor": "Linux",
+                                    "os_generation": "2.6.X",
+                                    "type": "general purpose",
+                                    "accuracy": 100,
+                                    "os_family": "Linux",
+                                    "cpes": [
+                                        "cpe:/o:linux:linux_kernel:2.6"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "status": {
+                    "state": "up",
+                    "reason": "arp-response",
+                    "reason_ttl": 0
+                },
+                "trace": {
+                    "hops": [
+                        {
+                            "ttl": 1,
+                            "rtt": "58.00",
+                            "ip_addr": "192.168.0.1",
+                            "host": ""
+                        }
+                    ]
+                },
+                "uptime": {
+                    "seconds": 42574,
+                    "last_boot": "Thu Sep 24 09:53:11 2026"
+                },
+                "addresses": [
+                    {
+                        "addr": "192.168.0.1",
+                        "addr_type": "ipv4",
+                        "vendor": ""
+                    },
+                    {
+                        "addr": "34:E8:94:44:B4:C4",
+                        "addr_type": "mac",
+                        "vendor": "TP-Link Technologies"
+                    }
+                ],
+                "hostnames": null,
+                "ports": [
+                    {
+                        "id": 22,
+                        "protocol": "tcp",
+                        "service": {
+                            "device_type": "",
+                            "extra_info": "protocol 2.0",
+                            "method": "probed",
+                            "name": "ssh",
+                            "os_type": "Linux",
+                            "product": "Dropbear sshd",
+                            "version": "2020.80",
+                            "confidence": 10,
+                            "cpes": [
+                                "cpe:/a:matt_johnston:dropbear_ssh_server:2020.80",
+                                "cpe:/o:linux:linux_kernel"
+                            ]
+                        },
+                        "state": {
+                            "state": "open",
+                            "reason": "syn-ack",
+                            "reason_ttl": 64
+                        }
+                    },
+                    {
+                        "id": 53,
+                        "protocol": "tcp",
+                        "service": {
+                            "extra_info": "unknown banner: .",
+                            "method": "probed",
+                            "name": "domain",
+                            "confidence": 10,
+                            "cpes": null
+                        },
+                        "state": {
+                            "state": "open",
+                            "reason": "syn-ack",
+                            "reason_ttl": 63
+                        }
+                    },
+                    {
+                        "id": 80,
+                        "protocol": "tcp",
+                        "service": {
+                            "device_type": "WAP",
+                            "method": "probed",
+                            "name": "http",
+                            "product": "TP-LINK WAP http config",
+                            "confidence": 10,
+                            "cpes": null
+                        },
+                        "state": {
+                            "state": "open",
+                            "reason": "syn-ack",
+                            "reason_ttl": 64
+                        }
+                    },
+                    {
+                        "id": 1900,
+                        "protocol": "tcp",
+                        "service": {
+                            "extra_info": "Linux 2.6.36; UPnP 1.0",
+                            "method": "probed",
+                            "name": "upnp",
+                            "os_type": "Linux",
+                            "product": "Portable SDK for UPnP devices",
+                            "version": "1.6.19",
+                            "confidence": 10,
+                            "cpes": [
+                                "cpe:/o:linux:linux_kernel:2.6.36"
+                            ]
+                        },
+                        "state": {
+                            "state": "open",
+                            "reason": "syn-ack",
+                            "reason_ttl": 64
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+]

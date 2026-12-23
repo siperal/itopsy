@@ -1,0 +1,300 @@
+{
+ "format": "itopsy-aws",
+ "version": 1,
+ "collected": "2026-12-01T09:00:00Z",
+ "account": {
+  "id": "123456789012",
+  "alias": "lab-shop",
+  "rootMfa": false,
+  "rootAccessKeys": true,
+  "rootLastUsed": "2026-11-01T10:00:00Z",
+  "passwordPolicyKnown": true
+ },
+ "regions": [
+  "eu-west-1"
+ ],
+ "vpcs": [
+  {
+   "id": "vpc-0lab00000000001",
+   "region": "eu-west-1",
+   "cidr": "10.0.0.0/16",
+   "name": "shop"
+  }
+ ],
+ "subnets": [
+  {
+   "id": "subnet-0lab0000000pub1",
+   "vpcId": "vpc-0lab00000000001",
+   "region": "eu-west-1",
+   "cidr": "10.0.1.0/24",
+   "az": "eu-west-1a",
+   "mapPublicIp": true,
+   "name": "shop-public"
+  },
+  {
+   "id": "subnet-0lab0000000prv1",
+   "vpcId": "vpc-0lab00000000001",
+   "region": "eu-west-1",
+   "cidr": "10.0.2.0/24",
+   "az": "eu-west-1a",
+   "name": "shop-private"
+  }
+ ],
+ "securityGroups": [
+  {
+   "id": "sg-0lab0000000web1",
+   "name": "shop-web",
+   "vpcId": "vpc-0lab00000000001",
+   "region": "eu-west-1",
+   "ingress": [
+    {
+     "protocol": "tcp",
+     "fromPort": 22,
+     "toPort": 22,
+     "cidrs": [
+      "0.0.0.0/0"
+     ]
+    },
+    {
+     "protocol": "tcp",
+     "fromPort": 443,
+     "toPort": 443,
+     "ipv6Cidrs": [
+      "::/0"
+     ],
+     "cidrs": [
+      "0.0.0.0/0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sg-0lab0000000ml01",
+   "name": "shop-ml",
+   "vpcId": "vpc-0lab00000000001",
+   "region": "eu-west-1",
+   "ingress": [
+    {
+     "protocol": "tcp",
+     "fromPort": 8888,
+     "toPort": 8888,
+     "cidrs": [
+      "10.0.0.0/16"
+     ]
+    },
+    {
+     "protocol": "tcp",
+     "fromPort": 11434,
+     "toPort": 11434,
+     "cidrs": [
+      "10.0.0.0/16"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sg-0lab0000000db01",
+   "name": "shop-db",
+   "vpcId": "vpc-0lab00000000001",
+   "region": "eu-west-1",
+   "ingress": [
+    {
+     "protocol": "tcp",
+     "fromPort": 5432,
+     "toPort": 5432,
+     "groups": [
+      "sg-0lab0000000web1"
+     ]
+    }
+   ]
+  }
+ ],
+ "instances": [
+  {
+   "id": "i-0lab0000000web001",
+   "region": "eu-west-1",
+   "name": "shop-web-01",
+   "state": "running",
+   "platform": "Linux/UNIX",
+   "privateIps": [
+    "10.0.1.5"
+   ],
+   "privateDns": "ip-10-0-1-5.eu-west-1.compute.internal",
+   "subnetId": "subnet-0lab0000000pub1",
+   "vpcId": "vpc-0lab00000000001",
+   "securityGroups": [
+    "sg-0lab0000000web1"
+   ],
+   "type": "t3.medium",
+   "publicIp": "203.0.113.10",
+   "instanceProfileArn": "arn:aws:iam::123456789012:instance-profile/shop-web",
+   "imdsTokens": "optional"
+  },
+  {
+   "id": "i-0lab0000000ml0001",
+   "region": "eu-west-1",
+   "name": "shop-ml-01",
+   "state": "running",
+   "platform": "Linux/UNIX",
+   "privateIps": [
+    "10.0.1.20"
+   ],
+   "privateDns": "ip-10-0-1-20.eu-west-1.compute.internal",
+   "subnetId": "subnet-0lab0000000pub1",
+   "vpcId": "vpc-0lab00000000001",
+   "securityGroups": [
+    "sg-0lab0000000ml01"
+   ],
+   "type": "g5.xlarge",
+   "imdsTokens": "required"
+  },
+  {
+   "id": "i-0lab0000000db0001",
+   "region": "eu-west-1",
+   "name": "shop-db-01",
+   "state": "running",
+   "platform": "Linux/UNIX",
+   "privateIps": [
+    "10.0.2.7"
+   ],
+   "privateDns": "ip-10-0-2-7.eu-west-1.compute.internal",
+   "subnetId": "subnet-0lab0000000prv1",
+   "vpcId": "vpc-0lab00000000001",
+   "securityGroups": [
+    "sg-0lab0000000db01"
+   ],
+   "type": "r6g.large",
+   "imdsTokens": "required"
+  }
+ ],
+ "iam": {
+  "credentialReport": true,
+  "users": [
+   {
+    "arn": "arn:aws:iam::123456789012:user/alice",
+    "name": "alice",
+    "groups": [
+     "admins"
+    ],
+    "password": true,
+    "mfa": false,
+    "passwordLastUsed": "2026-11-28T08:00:00Z",
+    "accessKeys": [
+     {
+      "active": true,
+      "rotated": "2023-03-04T05:06:07Z",
+      "lastUsed": "2026-11-30T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "arn": "arn:aws:iam::123456789012:user/ci-deploy",
+    "name": "ci-deploy",
+    "inlinePolicies": [
+     {
+      "name": "deploy",
+      "document": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Action\": [\"iam:CreatePolicyVersion\", \"s3:*\"], \"Resource\": \"*\"}]}"
+     }
+    ],
+    "accessKeys": [
+     {
+      "active": true,
+      "rotated": "2024-06-01T00:00:00Z",
+      "lastUsed": "2026-11-30T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "arn": "arn:aws:iam::123456789012:user/former-contractor",
+    "name": "former-contractor",
+    "password": true,
+    "mfa": true,
+    "passwordLastUsed": "2025-04-17T08:00:00Z"
+   }
+  ],
+  "groups": [
+   {
+    "arn": "arn:aws:iam::123456789012:group/admins",
+    "name": "admins",
+    "attachedPolicies": [
+     "arn:aws:iam::aws:policy/AdministratorAccess"
+    ]
+   }
+  ],
+  "roles": [
+   {
+    "arn": "arn:aws:iam::123456789012:role/shop-web",
+    "name": "shop-web",
+    "path": "/",
+    "trustPolicy": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Principal\": {\"Service\": \"ec2.amazonaws.com\"}, \"Action\": \"sts:AssumeRole\"}]}",
+    "inlinePolicies": [
+     {
+      "name": "orders",
+      "document": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Action\": [\"s3:GetObject\", \"s3:PutObject\"], \"Resource\": \"arn:aws:s3:::lab-shop-orders/*\"}]}"
+     }
+    ],
+    "instanceProfiles": [
+     "arn:aws:iam::123456789012:instance-profile/shop-web"
+    ]
+   },
+   {
+    "arn": "arn:aws:iam::123456789012:role/vendor-audit",
+    "name": "vendor-audit",
+    "path": "/",
+    "trustPolicy": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Principal\": {\"AWS\": \"arn:aws:iam::999988887777:root\"}, \"Action\": \"sts:AssumeRole\"}]}",
+    "attachedPolicies": [
+     "arn:aws:iam::aws:policy/AdministratorAccess"
+    ]
+   },
+   {
+    "arn": "arn:aws:iam::123456789012:role/legacy-upload",
+    "name": "legacy-upload",
+    "path": "/",
+    "trustPolicy": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Principal\": {\"AWS\": \"*\"}, \"Action\": \"sts:AssumeRole\"}]}",
+    "inlinePolicies": [
+     {
+      "name": "upload",
+      "document": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Action\": \"s3:PutObject\", \"Resource\": \"arn:aws:s3:::lab-shop-uploads/*\"}]}"
+     }
+    ]
+   },
+   {
+    "arn": "arn:aws:iam::123456789012:role/deployer",
+    "name": "deployer",
+    "path": "/",
+    "trustPolicy": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Principal\": {\"AWS\": [\"arn:aws:iam::123456789012:user/ci-deploy\"]}, \"Action\": \"sts:AssumeRole\"}]}",
+    "inlinePolicies": [
+     {
+      "name": "ec2",
+      "document": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Action\": \"ec2:*\", \"Resource\": \"*\"}]}"
+     }
+    ]
+   }
+  ],
+  "policies": [
+   {
+    "arn": "arn:aws:iam::aws:policy/AdministratorAccess",
+    "name": "AdministratorAccess",
+    "awsManaged": true,
+    "document": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Action\": \"*\", \"Resource\": \"*\"}]}",
+    "attachments": 2
+   }
+  ]
+ },
+ "buckets": [
+  {
+   "name": "lab-shop-orders",
+   "region": "eu-west-1",
+   "blockPublic": true,
+   "policyPublic": false,
+   "aclPublic": false
+  },
+  {
+   "name": "lab-shop-uploads",
+   "region": "eu-west-1",
+   "blockPublic": false,
+   "policyPublic": true,
+   "aclPublic": false
+  }
+ ]
+}

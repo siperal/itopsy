@@ -1,0 +1,164 @@
+{
+  "realm": "itopsy",
+  "displayName": "Itopsy",
+  "loginTheme": "itopsy",
+  "internationalizationEnabled": true,
+  "supportedLocales": ["en", "tr"],
+  "defaultLocale": "en",
+  "enabled": true,
+  "sslRequired": "external",
+  "registrationAllowed": false,
+  "resetPasswordAllowed": false,
+  "rememberMe": false,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "editUsernameAllowed": false,
+  "bruteForceProtected": true,
+  "failureFactor": 10,
+  "waitIncrementSeconds": 60,
+  "maxFailureWaitSeconds": 900,
+  "maxDeltaTimeSeconds": 43200,
+  "permanentLockout": false,
+  "passwordPolicy": "length(12) and notUsername and notEmail and passwordHistory(3)",
+  "accessTokenLifespan": 300,
+  "ssoSessionIdleTimeout": 1800,
+  "ssoSessionMaxLifespan": 36000,
+  "revokeRefreshToken": false,
+  "roles": {
+    "client": {
+      "itopsy-ui": [
+        {
+          "name": "viewer",
+          "description": "Read access to every Itopsy page and the assistant"
+        },
+        {
+          "name": "admin",
+          "description": "Viewer, plus file imports and tool management",
+          "composite": true,
+          "composites": { "client": { "itopsy-ui": ["viewer"] } }
+        }
+      ]
+    }
+  },
+  "groups": [
+    { "name": "itopsy-admins", "clientRoles": { "itopsy-ui": ["admin"] } },
+    { "name": "itopsy-viewers", "clientRoles": { "itopsy-ui": ["viewer"] } }
+  ],
+  "clients": [
+    {
+      "clientId": "itopsy-ui",
+      "name": "Itopsy",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": false,
+      "clientAuthenticatorType": "client-secret",
+      "secret": "${ITOPSY_AUTH_CLIENT_SECRET}",
+      "standardFlowEnabled": true,
+      "implicitFlowEnabled": false,
+      "directAccessGrantsEnabled": false,
+      "serviceAccountsEnabled": false,
+      "frontchannelLogout": false,
+      "consentRequired": false,
+      "fullScopeAllowed": false,
+      "rootUrl": "${ITOPSY_PUBLIC_URL}",
+      "baseUrl": "/",
+      "redirectUris": ["${ITOPSY_PUBLIC_URL}/api/auth/callback"],
+      "webOrigins": ["${ITOPSY_PUBLIC_URL}"],
+      "attributes": {
+        "pkce.code.challenge.method": "S256",
+        "post.logout.redirect.uris": "${ITOPSY_PUBLIC_URL}/*"
+      },
+      "protocolMappers": [
+        {
+          "name": "itopsy roles",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-usermodel-client-role-mapper",
+          "consentRequired": false,
+          "config": {
+            "usermodel.clientRoleMapping.clientId": "itopsy-ui",
+            "claim.name": "roles",
+            "jsonType.label": "String",
+            "multivalued": "true",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "userinfo.token.claim": "true",
+            "introspection.token.claim": "true"
+          }
+        }
+      ]
+    },
+    {
+      "clientId": "itopsy-mcp",
+      "name": "Itopsy MCP clients",
+      "description": "AI agents and IDEs that call the MCP endpoint (/api/mcp) with OAuth. Public client with PKCE; replace the loopback redirect URIs with the exact URIs of your MCP clients where you know them (docs/mcp.md).",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": true,
+      "standardFlowEnabled": true,
+      "implicitFlowEnabled": false,
+      "directAccessGrantsEnabled": false,
+      "serviceAccountsEnabled": false,
+      "frontchannelLogout": false,
+      "consentRequired": false,
+      "fullScopeAllowed": false,
+      "redirectUris": ["http://127.0.0.1:*", "http://localhost:*"],
+      "webOrigins": [],
+      "attributes": {
+        "pkce.code.challenge.method": "S256",
+        "oauth2.device.authorization.grant.enabled": "false"
+      },
+      "protocolMappers": [
+        {
+          "name": "itopsy roles",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-usermodel-client-role-mapper",
+          "consentRequired": false,
+          "config": {
+            "usermodel.clientRoleMapping.clientId": "itopsy-ui",
+            "claim.name": "roles",
+            "jsonType.label": "String",
+            "multivalued": "true",
+            "id.token.claim": "false",
+            "access.token.claim": "true",
+            "userinfo.token.claim": "false",
+            "introspection.token.claim": "true"
+          }
+        },
+        {
+          "name": "itopsy-mcp audience",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-audience-mapper",
+          "consentRequired": false,
+          "config": {
+            "included.custom.audience": "itopsy-mcp",
+            "id.token.claim": "false",
+            "access.token.claim": "true",
+            "introspection.token.claim": "true"
+          }
+        }
+      ]
+    }
+  ],
+  "clientScopeMappings": {
+    "itopsy-ui": [{ "client": "itopsy-mcp", "roles": ["viewer", "admin"] }]
+  },
+  "users": [
+    {
+      "username": "${ITOPSY_INITIAL_ADMIN_USER}",
+      "enabled": true,
+      "firstName": "Itopsy",
+      "lastName": "Administrator",
+      "email": "${ITOPSY_INITIAL_ADMIN_EMAIL}",
+      "emailVerified": true,
+      "groups": ["itopsy-admins"],
+      "requiredActions": ["UPDATE_PASSWORD"],
+      "credentials": [
+        {
+          "type": "password",
+          "value": "${ITOPSY_INITIAL_ADMIN_PASSWORD}",
+          "temporary": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+ "format": "itopsy-azure",
+ "version": 1,
+ "collected": "2026-12-01T10:00:00Z",
+ "tenantId": "6c12b0b0-b2cc-4a73-8252-3b5a5ec4e3d1",
+ "subscriptions": [
+  {
+   "id": "0b1f6471-1bf0-4dda-aec3-111122223333",
+   "name": "Production",
+   "state": "Enabled"
+  }
+ ],
+ "resourceGroups": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg",
+   "name": "prod-rg",
+   "location": "westeurope"
+  }
+ ],
+ "vms": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Compute/virtualMachines/web01",
+   "name": "web01",
+   "location": "westeurope",
+   "size": "Standard_B2s",
+   "osType": "Linux",
+   "powerState": "running",
+   "nics": [
+    "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/networkInterfaces/web01-nic"
+   ],
+   "identity": {
+    "systemAssigned": "a1b2c3d4-0000-4000-8000-000000000001"
+   }
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Compute/virtualMachines/db01",
+   "name": "db01",
+   "location": "westeurope",
+   "size": "Standard_D4s_v5",
+   "osType": "Windows",
+   "powerState": "running",
+   "nics": [
+    "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/networkInterfaces/db01-nic"
+   ]
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Compute/virtualMachines/old01",
+   "name": "old01",
+   "location": "westeurope",
+   "osType": "Windows",
+   "powerState": "deallocated",
+   "nics": [
+    "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/networkInterfaces/old01-nic"
+   ]
+  }
+ ],
+ "nics": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/networkInterfaces/web01-nic",
+   "vm": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Compute/virtualMachines/web01",
+   "nsg": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/networkSecurityGroups/web-nsg",
+   "ipConfigs": [
+    {
+     "privateIp": "10.20.1.4",
+     "publicIp": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/publicIPAddresses/web01-ip",
+     "subnet": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/virtualNetworks/prod-vnet/subnets/web"
+    }
+   ]
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/networkInterfaces/db01-nic",
+   "vm": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Compute/virtualMachines/db01",
+   "ipConfigs": [
+    {
+     "privateIp": "10.20.2.4",
+     "subnet": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/virtualNetworks/prod-vnet/subnets/data"
+    }
+   ]
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/networkInterfaces/old01-nic",
+   "vm": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Compute/virtualMachines/old01",
+   "ipConfigs": [
+    {
+     "privateIp": "10.20.2.9",
+     "publicIp": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/publicIPAddresses/old01-ip",
+     "subnet": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/virtualNetworks/prod-vnet/subnets/data"
+    }
+   ]
+  }
+ ],
+ "publicIps": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/publicIPAddresses/web01-ip",
+   "address": "20.31.0.10",
+   "sku": "Standard"
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/publicIPAddresses/old01-ip",
+   "address": "20.31.0.11",
+   "sku": "Basic"
+  }
+ ],
+ "nsgs": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/networkSecurityGroups/web-nsg",
+   "name": "web-nsg",
+   "location": "westeurope",
+   "rules": [
+    {
+     "name": "allow-ssh",
+     "priority": 100,
+     "direction": "Inbound",
+     "access": "Allow",
+     "protocol": "Tcp",
+     "sources": [
+      "*"
+     ],
+     "ports": [
+      "22"
+     ]
+    },
+    {
+     "name": "allow-https",
+     "priority": 110,
+     "direction": "Inbound",
+     "access": "Allow",
+     "protocol": "Tcp",
+     "sources": [
+      "Internet"
+     ],
+     "ports": [
+      "443"
+     ]
+    },
+    {
+     "name": "allow-rdp-office",
+     "priority": 120,
+     "direction": "Inbound",
+     "access": "Allow",
+     "protocol": "Tcp",
+     "sources": [
+      "198.51.100.0/24"
+     ],
+     "ports": [
+      "3389"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/networkSecurityGroups/data-nsg",
+   "name": "data-nsg",
+   "location": "westeurope",
+   "rules": [
+    {
+     "name": "allow-sql-vnet",
+     "priority": 100,
+     "direction": "Inbound",
+     "access": "Allow",
+     "protocol": "Tcp",
+     "sources": [
+      "VirtualNetwork"
+     ],
+     "ports": [
+      "1433"
+     ]
+    }
+   ]
+  }
+ ],
+ "vnets": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/virtualNetworks/prod-vnet",
+   "name": "prod-vnet",
+   "location": "westeurope",
+   "addressSpace": [
+    "10.20.0.0/16"
+   ],
+   "subnets": [
+    {
+     "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/virtualNetworks/prod-vnet/subnets/web",
+     "name": "web",
+     "prefix": "10.20.1.0/24"
+    },
+    {
+     "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/virtualNetworks/prod-vnet/subnets/data",
+     "name": "data",
+     "prefix": "10.20.2.0/24",
+     "nsg": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Network/networkSecurityGroups/data-nsg"
+    }
+   ]
+  }
+ ],
+ "storageAccounts": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Storage/storageAccounts/prodpublicsa",
+   "name": "prodpublicsa",
+   "location": "westeurope",
+   "allowBlobPublicAccess": true,
+   "publicNetworkAccess": "Enabled",
+   "defaultAction": "Allow",
+   "httpsOnly": false,
+   "minTls": "TLS1_0",
+   "sharedKeyAccess": true
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.Storage/storageAccounts/prodlogs",
+   "name": "prodlogs",
+   "location": "westeurope",
+   "allowBlobPublicAccess": false,
+   "publicNetworkAccess": "Disabled",
+   "defaultAction": "Deny",
+   "httpsOnly": true,
+   "minTls": "TLS1_2",
+   "sharedKeyAccess": false
+  }
+ ],
+ "keyVaults": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.KeyVault/vaults/prod-kv",
+   "name": "prod-kv",
+   "location": "westeurope",
+   "rbac": true,
+   "softDelete": true,
+   "purgeProtection": false,
+   "publicNetworkAccess": "Enabled",
+   "defaultAction": "Allow"
+  }
+ ],
+ "roleDefinitions": [
+  {
+   "id": "8e3af657-a8ff-443c-a75c-2fe8c4bcb635",
+   "name": "Owner",
+   "actions": [
+    "*"
+   ]
+  },
+  {
+   "id": "b24988ac-6180-42a0-ab88-20f7382dd24c",
+   "name": "Contributor",
+   "actions": [
+    "*"
+   ],
+   "notActions": [
+    "Microsoft.Authorization/*/Delete",
+    "Microsoft.Authorization/*/Write"
+   ]
+  },
+  {
+   "id": "18d7d88d-d35e-4fb5-a5c3-7773c20a72d9",
+   "name": "User Access Administrator",
+   "actions": [
+    "*/read",
+    "Microsoft.Authorization/*"
+   ]
+  },
+  {
+   "id": "acdd72a7-3385-48ef-bd42-f606fba81ae7",
+   "name": "Reader",
+   "actions": [
+    "*/read"
+   ]
+  },
+  {
+   "id": "7d1a5c2e-0000-4000-8000-00000000c0de",
+   "name": "Ops Everything",
+   "custom": true,
+   "actions": [
+    "*"
+   ]
+  }
+ ],
+ "roleAssignments": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/providers/Microsoft.Authorization/roleAssignments/r1",
+   "scope": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333",
+   "principalId": "a1b2c3d4-0000-4000-8000-000000000002",
+   "principalType": "ServicePrincipal",
+   "roleId": "8e3af657-a8ff-443c-a75c-2fe8c4bcb635"
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/providers/Microsoft.Authorization/roleAssignments/r2",
+   "scope": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333",
+   "principalId": "a1b2c3d4-0000-4000-8000-000000000003",
+   "principalType": "User",
+   "roleId": "b24988ac-6180-42a0-ab88-20f7382dd24c"
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/providers/Microsoft.Authorization/roleAssignments/r3",
+   "scope": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg",
+   "principalId": "a1b2c3d4-0000-4000-8000-000000000004",
+   "principalType": "Group",
+   "roleId": "7d1a5c2e-0000-4000-8000-00000000c0de"
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/providers/Microsoft.Authorization/roleAssignments/r4",
+   "scope": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333",
+   "principalId": "a1b2c3d4-0000-4000-8000-000000000001",
+   "principalType": "ServicePrincipal",
+   "roleId": "b24988ac-6180-42a0-ab88-20f7382dd24c"
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/providers/Microsoft.Authorization/roleAssignments/r5",
+   "scope": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333",
+   "principalId": "a1b2c3d4-0000-4000-8000-000000000005",
+   "principalType": "User",
+   "roleId": "8e3af657-a8ff-443c-a75c-2fe8c4bcb635"
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/providers/Microsoft.Authorization/roleAssignments/r6",
+   "scope": "/providers/Microsoft.Management/managementGroups/corp-root",
+   "principalId": "a1b2c3d4-0000-4000-8000-000000000005",
+   "principalType": "User",
+   "roleId": "18d7d88d-d35e-4fb5-a5c3-7773c20a72d9"
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/providers/Microsoft.Authorization/roleAssignments/r7",
+   "scope": "/subscriptions/0b1f6471-1bf0-4dda-aec3-111122223333/resourceGroups/prod-rg/providers/Microsoft.KeyVault/vaults/prod-kv",
+   "principalId": "a1b2c3d4-0000-4000-8000-000000000003",
+   "principalType": "User",
+   "roleId": "acdd72a7-3385-48ef-bd42-f606fba81ae7"
+  }
+ ]
+}

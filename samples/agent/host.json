@@ -1,0 +1,9 @@
+{
+ "id": "shop-web-01",
+ "hostname": "shop-web-01",
+ "os": "linux",
+ "platform": "debian",
+ "kernel": "6.1.0-28-cloud-amd64",
+ "ram": 3896.5,
+ "interfaces": "ens5:0a:1b:2c:3d:4e:5f:10.0.1.5"
+}

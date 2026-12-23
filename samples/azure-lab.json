@@ -1,0 +1,285 @@
+{
+ "format": "itopsy-azure",
+ "version": 1,
+ "collected": "2026-12-01T09:00:00Z",
+ "tenantId": "5f0c1a52-7d1e-4c0b-9a53-1ab0c0de0001",
+ "subscriptions": [
+  {
+   "id": "0b1f6471-1bf0-4dda-aec3-1ab0c0de0002",
+   "name": "LAB Production",
+   "state": "Enabled"
+  }
+ ],
+ "resourceGroups": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg",
+   "name": "erp-rg",
+   "location": "westeurope"
+  }
+ ],
+ "vms": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Compute/virtualMachines/erp-app-01",
+   "name": "erp-app-01",
+   "location": "westeurope",
+   "size": "Standard_D2s_v5",
+   "osType": "Linux",
+   "powerState": "running",
+   "nics": [
+    "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Network/networkInterfaces/erp-app-01-nic"
+   ],
+   "identity": {
+    "systemAssigned": "a11ce000-0000-4000-8000-000000000104"
+   }
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Compute/virtualMachines/erp-db-01",
+   "name": "erp-db-01",
+   "location": "westeurope",
+   "size": "Standard_E4s_v5",
+   "osType": "Windows",
+   "powerState": "running",
+   "nics": [
+    "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Network/networkInterfaces/erp-db-01-nic"
+   ]
+  }
+ ],
+ "nics": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Network/networkInterfaces/erp-app-01-nic",
+   "vm": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Compute/virtualMachines/erp-app-01",
+   "nsg": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Network/networkSecurityGroups/app-nsg",
+   "ipConfigs": [
+    {
+     "privateIp": "10.30.1.4",
+     "publicIp": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Network/publicIPAddresses/erp-app-01-ip",
+     "subnet": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Network/virtualNetworks/erp-vnet/subnets/app"
+    }
+   ]
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Network/networkInterfaces/erp-db-01-nic",
+   "vm": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Compute/virtualMachines/erp-db-01",
+   "ipConfigs": [
+    {
+     "privateIp": "10.30.2.4",
+     "subnet": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Network/virtualNetworks/erp-vnet/subnets/data"
+    }
+   ]
+  }
+ ],
+ "publicIps": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Network/publicIPAddresses/erp-app-01-ip",
+   "address": "198.51.100.24",
+   "sku": "Standard"
+  }
+ ],
+ "nsgs": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Network/networkSecurityGroups/app-nsg",
+   "name": "app-nsg",
+   "location": "westeurope",
+   "rules": [
+    {
+     "name": "allow-ssh-any",
+     "priority": 100,
+     "direction": "Inbound",
+     "access": "Allow",
+     "protocol": "Tcp",
+     "sources": [
+      "*"
+     ],
+     "ports": [
+      "22"
+     ]
+    },
+    {
+     "name": "allow-https",
+     "priority": 110,
+     "direction": "Inbound",
+     "access": "Allow",
+     "protocol": "Tcp",
+     "sources": [
+      "Internet"
+     ],
+     "ports": [
+      "443"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Network/networkSecurityGroups/data-nsg",
+   "name": "data-nsg",
+   "location": "westeurope",
+   "rules": [
+    {
+     "name": "allow-sql-vnet",
+     "priority": 100,
+     "direction": "Inbound",
+     "access": "Allow",
+     "protocol": "Tcp",
+     "sources": [
+      "VirtualNetwork"
+     ],
+     "ports": [
+      "1433"
+     ]
+    }
+   ]
+  }
+ ],
+ "vnets": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Network/virtualNetworks/erp-vnet",
+   "name": "erp-vnet",
+   "location": "westeurope",
+   "addressSpace": [
+    "10.30.0.0/16"
+   ],
+   "subnets": [
+    {
+     "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Network/virtualNetworks/erp-vnet/subnets/app",
+     "name": "app",
+     "prefix": "10.30.1.0/24"
+    },
+    {
+     "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Network/virtualNetworks/erp-vnet/subnets/data",
+     "name": "data",
+     "prefix": "10.30.2.0/24",
+     "nsg": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Network/networkSecurityGroups/data-nsg"
+    }
+   ]
+  }
+ ],
+ "storageAccounts": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Storage/storageAccounts/laberpexports",
+   "name": "laberpexports",
+   "location": "westeurope",
+   "allowBlobPublicAccess": true,
+   "publicNetworkAccess": "Enabled",
+   "defaultAction": "Allow",
+   "httpsOnly": false,
+   "minTls": "TLS1_0",
+   "sharedKeyAccess": true
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.Storage/storageAccounts/laberpbackup",
+   "name": "laberpbackup",
+   "location": "westeurope",
+   "allowBlobPublicAccess": false,
+   "publicNetworkAccess": "Disabled",
+   "defaultAction": "Deny",
+   "httpsOnly": true,
+   "minTls": "TLS1_2",
+   "sharedKeyAccess": false
+  }
+ ],
+ "keyVaults": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.KeyVault/vaults/lab-erp-kv",
+   "name": "lab-erp-kv",
+   "location": "westeurope",
+   "rbac": true,
+   "softDelete": true,
+   "purgeProtection": false,
+   "publicNetworkAccess": "Enabled",
+   "defaultAction": "Allow"
+  }
+ ],
+ "roleDefinitions": [
+  {
+   "id": "8e3af657-a8ff-443c-a75c-2fe8c4bcb635",
+   "name": "Owner",
+   "actions": [
+    "*"
+   ]
+  },
+  {
+   "id": "b24988ac-6180-42a0-ab88-20f7382dd24c",
+   "name": "Contributor",
+   "actions": [
+    "*"
+   ],
+   "notActions": [
+    "Microsoft.Authorization/*/Delete",
+    "Microsoft.Authorization/*/Write"
+   ]
+  },
+  {
+   "id": "18d7d88d-d35e-4fb5-a5c3-7773c20a72d9",
+   "name": "User Access Administrator",
+   "actions": [
+    "*/read",
+    "Microsoft.Authorization/*"
+   ]
+  },
+  {
+   "id": "acdd72a7-3385-48ef-bd42-f606fba81ae7",
+   "name": "Reader",
+   "actions": [
+    "*/read"
+   ]
+  }
+ ],
+ "roleAssignments": [
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/providers/Microsoft.Authorization/roleAssignments/a11ce000-0000-4000-8000-000000000901",
+   "scope": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002",
+   "principalId": "a11ce000-0000-4000-8000-000000000001",
+   "principalType": "User",
+   "roleId": "8e3af657-a8ff-443c-a75c-2fe8c4bcb635"
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/providers/Microsoft.Authorization/roleAssignments/a11ce000-0000-4000-8000-000000000902",
+   "scope": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002",
+   "principalId": "a11ce000-0000-4000-8000-000000000002",
+   "principalType": "User",
+   "roleId": "8e3af657-a8ff-443c-a75c-2fe8c4bcb635"
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/providers/Microsoft.Authorization/roleAssignments/a11ce000-0000-4000-8000-000000000903",
+   "scope": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002",
+   "principalId": "a11ce000-0000-4000-8000-000000000005",
+   "principalType": "User",
+   "roleId": "8e3af657-a8ff-443c-a75c-2fe8c4bcb635"
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/providers/Microsoft.Authorization/roleAssignments/a11ce000-0000-4000-8000-000000000904",
+   "scope": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002",
+   "principalId": "a11ce000-0000-4000-8000-000000000103",
+   "principalType": "ServicePrincipal",
+   "roleId": "8e3af657-a8ff-443c-a75c-2fe8c4bcb635"
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/providers/Microsoft.Authorization/roleAssignments/a11ce000-0000-4000-8000-000000000905",
+   "scope": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002",
+   "principalId": "a11ce000-0000-4000-8000-000000000006",
+   "principalType": "User",
+   "roleId": "b24988ac-6180-42a0-ab88-20f7382dd24c"
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/providers/Microsoft.Authorization/roleAssignments/a11ce000-0000-4000-8000-000000000906",
+   "scope": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002",
+   "principalId": "a11ce000-0000-4000-8000-000000000104",
+   "principalType": "ServicePrincipal",
+   "roleId": "b24988ac-6180-42a0-ab88-20f7382dd24c"
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/providers/Microsoft.Authorization/roleAssignments/a11ce000-0000-4000-8000-000000000907",
+   "scope": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg",
+   "principalId": "a11ce000-0000-4000-8000-000000000202",
+   "principalType": "Group",
+   "roleId": "b24988ac-6180-42a0-ab88-20f7382dd24c"
+  },
+  {
+   "id": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/providers/Microsoft.Authorization/roleAssignments/a11ce000-0000-4000-8000-000000000908",
+   "scope": "/subscriptions/0b1f6471-1bf0-4dda-aec3-1ab0c0de0002/resourceGroups/erp-rg/providers/Microsoft.KeyVault/vaults/lab-erp-kv",
+   "principalId": "a11ce000-0000-4000-8000-000000000004",
+   "principalType": "User",
+   "roleId": "acdd72a7-3385-48ef-bd42-f606fba81ae7"
+  }
+ ]
+}

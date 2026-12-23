@@ -1,0 +1,58 @@
+/* SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright 2026 Siperal Bilisim LTD */
+/* Additional terms under AGPL section 7(b) apply: see NOTICE. */
+@import "tailwindcss";
+
+/* Itopsy brand palette (www.itopsy.com). The UI is light only. */
+@theme {
+  /* Accent: links, primary buttons, focus, active states. */
+  --color-cta: #08797b;
+  --color-cta-hover: #056466;
+  --color-tint: #e6f8f7;
+
+  /* Neutrals: Tailwind's "mist" scale, moved onto the brand's navy ink. */
+  --color-mist-50: #f5f7fa;
+  --color-mist-100: #eef2f7;
+  --color-mist-200: #e1e8ef;
+  --color-mist-300: #cad5e2;
+  --color-mist-400: #90a1b9;
+  --color-mist-500: #5b6c86;
+  --color-mist-600: #4a5872;
+  --color-mist-700: #2c3c57;
+  --color-mist-800: #182942;
+  --color-mist-900: #0b1b33;
+  --color-mist-950: #071225;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: var(--color-mist-900);
+  color-scheme: only light;
+  accent-color: var(--color-cta);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), monospace;
+  --font-display: var(--font-display);
+  --default-font-family: var(--font-sans);
+  --default-mono-font-family: var(--font-mono);
+}
+
+@layer base {
+  body {
+    background: var(--background);
+    color: var(--foreground);
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-cta) 22%, transparent);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-cta);
+    outline-offset: 2px;
+  }
+}

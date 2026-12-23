@@ -1,0 +1,535 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:3e671687-395b-41f5-a30f-a58921a69b71",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-01T09:00:00Z",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "name": "itopsy-sample-data"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "helpdesk-portal",
+   "type": "application",
+   "name": "helpdesk-portal",
+   "version": "2.4.1"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:maven/org.springframework/spring-beans@5.3.17",
+   "type": "library",
+   "group": "org.springframework",
+   "name": "spring-beans",
+   "version": "5.3.17",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework/spring-beans@5.3.17",
+   "properties": [
+    {
+     "name": "syft:package:language",
+     "value": "java"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "java-archive"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/WEB-INF/lib/spring-beans-5.3.17.jar"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:maven/org.springframework/spring-core@5.3.17",
+   "type": "library",
+   "group": "org.springframework",
+   "name": "spring-core",
+   "version": "5.3.17",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework/spring-core@5.3.17",
+   "properties": [
+    {
+     "name": "syft:package:language",
+     "value": "java"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "java-archive"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/WEB-INF/lib/spring-core-5.3.17.jar"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+   "type": "library",
+   "group": "org.apache.logging.log4j",
+   "name": "log4j-core",
+   "version": "2.14.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+   "properties": [
+    {
+     "name": "syft:package:language",
+     "value": "java"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "java-archive"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/WEB-INF/lib/log4j-core-2.14.1.jar"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1",
+   "type": "library",
+   "group": "org.apache.logging.log4j",
+   "name": "log4j-api",
+   "version": "2.14.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1",
+   "properties": [
+    {
+     "name": "syft:package:language",
+     "value": "java"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "java-archive"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/WEB-INF/lib/log4j-api-2.14.1.jar"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.0",
+   "type": "library",
+   "group": "com.fasterxml.jackson.core",
+   "name": "jackson-databind",
+   "version": "2.13.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.0",
+   "properties": [
+    {
+     "name": "syft:package:language",
+     "value": "java"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "java-archive"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/WEB-INF/lib/jackson-databind-2.13.0.jar"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.0",
+   "type": "library",
+   "group": "com.fasterxml.jackson.core",
+   "name": "jackson-core",
+   "version": "2.13.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.0",
+   "properties": [
+    {
+     "name": "syft:package:language",
+     "value": "java"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "java-archive"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/WEB-INF/lib/jackson-core-2.13.0.jar"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.0",
+   "type": "library",
+   "group": "com.fasterxml.jackson.core",
+   "name": "jackson-annotations",
+   "version": "2.13.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.0",
+   "properties": [
+    {
+     "name": "syft:package:language",
+     "value": "java"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "java-archive"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/WEB-INF/lib/jackson-annotations-2.13.0.jar"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:maven/org.apache.commons/commons-text@1.9",
+   "type": "library",
+   "group": "org.apache.commons",
+   "name": "commons-text",
+   "version": "1.9",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.apache.commons/commons-text@1.9",
+   "properties": [
+    {
+     "name": "syft:package:language",
+     "value": "java"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "java-archive"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/WEB-INF/lib/commons-text-1.9.jar"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.12.0",
+   "type": "library",
+   "group": "org.apache.commons",
+   "name": "commons-lang3",
+   "version": "3.12.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.apache.commons/commons-lang3@3.12.0",
+   "properties": [
+    {
+     "name": "syft:package:language",
+     "value": "java"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "java-archive"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/WEB-INF/lib/commons-lang3-3.12.0.jar"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:maven/org.yaml/snakeyaml@1.30",
+   "type": "library",
+   "group": "org.yaml",
+   "name": "snakeyaml",
+   "version": "1.30",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.yaml/snakeyaml@1.30",
+   "properties": [
+    {
+     "name": "syft:package:language",
+     "value": "java"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "java-archive"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/WEB-INF/lib/snakeyaml-1.30.jar"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:maven/org.hibernate/hibernate-core@5.6.15.Final",
+   "type": "library",
+   "group": "org.hibernate",
+   "name": "hibernate-core",
+   "version": "5.6.15.Final",
+   "licenses": [
+    {
+     "license": {
+      "id": "LGPL-2.1-or-later"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.hibernate/hibernate-core@5.6.15.Final",
+   "properties": [
+    {
+     "name": "syft:package:language",
+     "value": "java"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "java-archive"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/WEB-INF/lib/hibernate-core-5.6.15.Final.jar"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:maven/mysql/mysql-connector-java@8.0.28",
+   "type": "library",
+   "group": "mysql",
+   "name": "mysql-connector-java",
+   "version": "8.0.28",
+   "licenses": [
+    {
+     "license": {
+      "id": "GPL-2.0-only"
+     }
+    }
+   ],
+   "purl": "pkg:maven/mysql/mysql-connector-java@8.0.28",
+   "properties": [
+    {
+     "name": "syft:package:language",
+     "value": "java"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "java-archive"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/WEB-INF/lib/mysql-connector-java-8.0.28.jar"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:maven/com.itextpdf/itextpdf@5.5.13.2",
+   "type": "library",
+   "group": "com.itextpdf",
+   "name": "itextpdf",
+   "version": "5.5.13.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "AGPL-3.0-only"
+     }
+    }
+   ],
+   "purl": "pkg:maven/com.itextpdf/itextpdf@5.5.13.2",
+   "properties": [
+    {
+     "name": "syft:package:language",
+     "value": "java"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "java-archive"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/WEB-INF/lib/itextpdf-5.5.13.2.jar"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/react-dom@18.2.0",
+   "type": "library",
+   "name": "react-dom",
+   "version": "18.2.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "purl": "pkg:npm/react-dom@18.2.0",
+   "properties": [
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/frontend/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/react@18.2.0",
+   "type": "library",
+   "name": "react",
+   "version": "18.2.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "purl": "pkg:npm/react@18.2.0",
+   "properties": [
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/frontend/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/lodash@4.17.20",
+   "type": "library",
+   "name": "lodash",
+   "version": "4.17.20",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "purl": "pkg:npm/lodash@4.17.20",
+   "properties": [
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/frontend/package-lock.json"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "helpdesk-portal",
+   "dependsOn": [
+    "pkg:maven/org.springframework/spring-beans@5.3.17",
+    "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+    "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.0",
+    "pkg:maven/org.apache.commons/commons-text@1.9",
+    "pkg:maven/org.yaml/snakeyaml@1.30",
+    "pkg:maven/org.hibernate/hibernate-core@5.6.15.Final",
+    "pkg:maven/mysql/mysql-connector-java@8.0.28",
+    "pkg:maven/com.itextpdf/itextpdf@5.5.13.2",
+    "pkg:npm/react-dom@18.2.0",
+    "pkg:npm/lodash@4.17.20"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework/spring-beans@5.3.17",
+   "dependsOn": [
+    "pkg:maven/org.springframework/spring-core@5.3.17"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+   "dependsOn": [
+    "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1"
+   ]
+  },
+  {
+   "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.0",
+   "dependsOn": [
+    "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.0",
+    "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.0"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.apache.commons/commons-text@1.9",
+   "dependsOn": [
+    "pkg:maven/org.apache.commons/commons-lang3@3.12.0"
+   ]
+  },
+  {
+   "ref": "pkg:npm/react-dom@18.2.0",
+   "dependsOn": [
+    "pkg:npm/react@18.2.0"
+   ]
+  }
+ ]
+}

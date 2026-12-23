@@ -1,0 +1,32 @@
+Itopsy
+Copyright 2026 Siperal Bilisim LTD and contributors
+https://www.siperal.com
+
+Itopsy is free software. Except for the parts listed below, you can
+redistribute it and/or modify it under the terms of the GNU Affero General
+Public License as published by the Free Software Foundation, either version 3
+of the License, or (at your option) any later version, with the additional
+term below. It is distributed WITHOUT ANY WARRANTY; without even the implied
+warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+LICENSE file for details.
+
+Additional term under section 7(b) of the GNU AGPL, version 3
+-------------------------------------------------------------
+Modified versions of this material, and works containing it, must preserve
+the following author attribution, in the source code and in the Appropriate
+Legal Notices displayed by their interactive user interfaces:
+
+    Based on Itopsy by Siperal Bilisim LTD, https://www.siperal.com
+
+The attribution must stay legible. No logo is required, and this term grants
+no right to use the Itopsy or Siperal names or logos in any other way.
+
+Parts under another license
+---------------------------
+The collector/ directory, except collector/internal/hub/ and
+collector/cmd/server/, is licensed under the Apache License, Version 2.0. The
+additional term above does not apply to it. See LICENSING.md, or
+https://www.apache.org/licenses/LICENSE-2.0.
+
+The fonts in ui/public/fonts/ are licensed under the SIL Open Font License,
+Version 1.1. Their copyright notices and license texts are next to them.

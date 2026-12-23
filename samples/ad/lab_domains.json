@@ -1,0 +1,47 @@
+{
+ "data": [
+  {
+   "ObjectIdentifier": "S-1-5-21-1000",
+   "Properties": {
+    "name": "LAB.LOCAL",
+    "domain": "LAB.LOCAL",
+    "domainsid": "S-1-5-21-1000",
+    "distinguishedname": "DC=LAB,DC=LOCAL",
+    "functionallevel": "2016",
+    "collected": true
+   },
+   "Aces": [
+    {
+     "PrincipalSID": "S-1-5-21-1000-1105",
+     "PrincipalType": "User",
+     "RightName": "GetChanges",
+     "IsInherited": false
+    },
+    {
+     "PrincipalSID": "S-1-5-21-1000-1105",
+     "PrincipalType": "User",
+     "RightName": "GetChangesAll",
+     "IsInherited": false
+    }
+   ],
+   "Links": [],
+   "Trusts": [],
+   "ChildObjects": [],
+   "GPOChanges": {
+    "LocalAdmins": [],
+    "RemoteDesktopUsers": [],
+    "DcomUsers": [],
+    "PSRemoteUsers": [],
+    "AffectedComputers": []
+   },
+   "IsACLProtected": false,
+   "IsDeleted": false
+  }
+ ],
+ "meta": {
+  "methods": 0,
+  "type": "domains",
+  "count": 1,
+  "version": 6
+ }
+}

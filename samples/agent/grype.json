@@ -1,0 +1,2392 @@
+{
+ "matches": [
+  {
+   "vulnerability": {
+    "id": "GHSA-m2qf-hxjv-5gpq",
+    "dataSource": "https://github.com/advisories/GHSA-m2qf-hxjv-5gpq",
+    "namespace": "github:language:python",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2023-30861"
+    ],
+    "description": "Flask vulnerable to possible disclosure of permanent session cookie due to missing Vary: Cookie header",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "metrics": {
+       "baseScore": 7.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.2.5"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2023-30861",
+      "epss": 0.0125,
+      "percentile": 0.70957,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2023-30861",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2023-30861",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "flask",
+    "version": "2.2.2",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "BSD-3-Clause"
+    ],
+    "purl": "pkg:pypi/flask@2.2.2",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/flask-2.2.2.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-2g68-c3qc-8985",
+    "dataSource": "https://github.com/advisories/GHSA-2g68-c3qc-8985",
+    "namespace": "github:language:python",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-34069"
+    ],
+    "description": "Werkzeug debugger vulnerable to remote execution when interacting with attacker controlled domain",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "metrics": {
+       "baseScore": 7.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "3.0.3"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-34069",
+      "epss": 0.03397,
+      "percentile": 0.89448,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-34069",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-34069",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "werkzeug",
+    "version": "2.2.2",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "BSD-3-Clause"
+    ],
+    "purl": "pkg:pypi/werkzeug@2.2.2",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/werkzeug-2.2.2.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-f9vj-2wh5-fj8j",
+    "dataSource": "https://github.com/advisories/GHSA-f9vj-2wh5-fj8j",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-49766"
+    ],
+    "description": "Werkzeug safe_join not safe on Windows",
+    "cvss": [],
+    "fix": {
+     "versions": [
+      "3.0.6"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-49766",
+      "epss": 0.00776,
+      "percentile": 0.57653,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-49766",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-49766",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "werkzeug",
+    "version": "2.2.2",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "BSD-3-Clause"
+    ],
+    "purl": "pkg:pypi/werkzeug@2.2.2",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/werkzeug-2.2.2.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-hgf8-39gv-g3f2",
+    "dataSource": "https://github.com/advisories/GHSA-hgf8-39gv-g3f2",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2025-66221"
+    ],
+    "description": "Werkzeug safe_join() allows Windows special device names",
+    "cvss": [],
+    "fix": {
+     "versions": [
+      "3.1.4"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2025-66221",
+      "epss": 0.00547,
+      "percentile": 0.47444,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2025-66221",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2025-66221",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "werkzeug",
+    "version": "2.2.2",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "BSD-3-Clause"
+    ],
+    "purl": "pkg:pypi/werkzeug@2.2.2",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/werkzeug-2.2.2.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-hrfv-mqp8-q5rw",
+    "dataSource": "https://github.com/advisories/GHSA-hrfv-mqp8-q5rw",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2023-46136"
+    ],
+    "description": "Werkzeug DoS: High resource usage when parsing multipart/form-data containing a large part with CR/LF character at the beginning",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "metrics": {
+       "baseScore": 5.7
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.3.8"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2023-46136",
+      "epss": 0.01288,
+      "percentile": 0.7175,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2023-46136",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2023-46136",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "werkzeug",
+    "version": "2.2.2",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "BSD-3-Clause"
+    ],
+    "purl": "pkg:pypi/werkzeug@2.2.2",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/werkzeug-2.2.2.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-px8h-6qxv-m22q",
+    "dataSource": "https://github.com/advisories/GHSA-px8h-6qxv-m22q",
+    "namespace": "github:language:python",
+    "severity": "Low",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2023-23934"
+    ],
+    "description": "Incorrect parsing of nameless cookies leads to __Host- cookies bypass",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N",
+      "metrics": {
+       "baseScore": 2.6
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.2.3"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2023-23934",
+      "epss": 0.00521,
+      "percentile": 0.45826,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2023-23934",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2023-23934",
+     "namespace": "nvd:cpe",
+     "severity": "Low"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "werkzeug",
+    "version": "2.2.2",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "BSD-3-Clause"
+    ],
+    "purl": "pkg:pypi/werkzeug@2.2.2",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/werkzeug-2.2.2.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-q34m-jh98-gwm2",
+    "dataSource": "https://github.com/advisories/GHSA-q34m-jh98-gwm2",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-49767"
+    ],
+    "description": "Werkzeug possible resource exhaustion when parsing file data in forms",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "metrics": {
+       "baseScore": 7.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "3.0.6"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-49767",
+      "epss": 0.01095,
+      "percentile": 0.67236,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-49767",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-49767",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "werkzeug",
+    "version": "2.2.2",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "BSD-3-Clause"
+    ],
+    "purl": "pkg:pypi/werkzeug@2.2.2",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/werkzeug-2.2.2.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-xg9f-g7g7-2323",
+    "dataSource": "https://github.com/advisories/GHSA-xg9f-g7g7-2323",
+    "namespace": "github:language:python",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2023-25577"
+    ],
+    "description": "High resource usage when parsing multipart form data with many fields",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "metrics": {
+       "baseScore": 7.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.2.3"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2023-25577",
+      "epss": 0.01488,
+      "percentile": 0.75435,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2023-25577",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2023-25577",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "werkzeug",
+    "version": "2.2.2",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "BSD-3-Clause"
+    ],
+    "purl": "pkg:pypi/werkzeug@2.2.2",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/werkzeug-2.2.2.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-cpwx-vrp4-4pq7",
+    "dataSource": "https://github.com/advisories/GHSA-cpwx-vrp4-4pq7",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2025-27516"
+    ],
+    "description": "Jinja2 vulnerable to sandbox breakout through attr filter selecting format method",
+    "cvss": [],
+    "fix": {
+     "versions": [
+      "3.1.6"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2025-27516",
+      "epss": 0.00508,
+      "percentile": 0.44929,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2025-27516",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2025-27516",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "jinja2",
+    "version": "3.1.2",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "BSD-3-Clause"
+    ],
+    "purl": "pkg:pypi/jinja2@3.1.2",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/jinja2-3.1.2.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-gmj6-6f8f-6699",
+    "dataSource": "https://github.com/advisories/GHSA-gmj6-6f8f-6699",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-56201"
+    ],
+    "description": "Jinja has a sandbox breakout through malicious filenames",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "metrics": {
+       "baseScore": 8.8
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "3.1.5"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-56201",
+      "epss": 0.00307,
+      "percentile": 0.25009,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-56201",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-56201",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "jinja2",
+    "version": "3.1.2",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "BSD-3-Clause"
+    ],
+    "purl": "pkg:pypi/jinja2@3.1.2",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/jinja2-3.1.2.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-h5c8-rqwp-cp95",
+    "dataSource": "https://github.com/advisories/GHSA-h5c8-rqwp-cp95",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-22195"
+    ],
+    "description": "Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N",
+      "metrics": {
+       "baseScore": 5.4
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "3.1.3"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-22195",
+      "epss": 0.00892,
+      "percentile": 0.61249,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-22195",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-22195",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "jinja2",
+    "version": "3.1.2",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "BSD-3-Clause"
+    ],
+    "purl": "pkg:pypi/jinja2@3.1.2",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/jinja2-3.1.2.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-h75v-3vvj-5mfj",
+    "dataSource": "https://github.com/advisories/GHSA-h75v-3vvj-5mfj",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-34064"
+    ],
+    "description": "Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N",
+      "metrics": {
+       "baseScore": 5.4
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "3.1.4"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-34064",
+      "epss": 0.00979,
+      "percentile": 0.63954,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-34064",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-34064",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "jinja2",
+    "version": "3.1.2",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "BSD-3-Clause"
+    ],
+    "purl": "pkg:pypi/jinja2@3.1.2",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/jinja2-3.1.2.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-q2x7-8rv6-6q7h",
+    "dataSource": "https://github.com/advisories/GHSA-q2x7-8rv6-6q7h",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-56326"
+    ],
+    "description": "Jinja has a sandbox breakout through indirect reference to format method",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "metrics": {
+       "baseScore": 7.8
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "3.1.5"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-56326",
+      "epss": 0.00522,
+      "percentile": 0.45864,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-56326",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-56326",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "jinja2",
+    "version": "3.1.2",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "BSD-3-Clause"
+    ],
+    "purl": "pkg:pypi/jinja2@3.1.2",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/jinja2-3.1.2.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-hc5x-x2vx-497g",
+    "dataSource": "https://github.com/advisories/GHSA-hc5x-x2vx-497g",
+    "namespace": "github:language:python",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-6827"
+    ],
+    "description": "Gunicorn HTTP Request/Response Smuggling vulnerability",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.0",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "metrics": {
+       "baseScore": 7.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "22.0.0"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-6827",
+      "epss": 0.00806,
+      "percentile": 0.58634,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-6827",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-6827",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "gunicorn",
+    "version": "20.1.0",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/gunicorn@20.1.0",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/gunicorn-20.1.0.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-w3h3-4rj7-4ph4",
+    "dataSource": "https://github.com/advisories/GHSA-w3h3-4rj7-4ph4",
+    "namespace": "github:language:python",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-1135"
+    ],
+    "description": "Request smuggling leading to endpoint restriction bypass in Gunicorn",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
+      "metrics": {
+       "baseScore": 8.2
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "22.0.0"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-1135",
+      "epss": 0.02996,
+      "percentile": 0.8804,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-1135",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-1135",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "gunicorn",
+    "version": "20.1.0",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/gunicorn@20.1.0",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/gunicorn-20.1.0.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-9hjg-9r4m-mvj7",
+    "dataSource": "https://github.com/advisories/GHSA-9hjg-9r4m-mvj7",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-47081"
+    ],
+    "description": "Requests vulnerable to .netrc credentials leak via malicious URLs",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N",
+      "metrics": {
+       "baseScore": 5.3
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.32.4"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-47081",
+      "epss": 0.0104,
+      "percentile": 0.65698,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-47081",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-47081",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "requests",
+    "version": "2.30.0",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:pypi/requests@2.30.0",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/requests-2.30.0.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-9wx4-h78v-vm56",
+    "dataSource": "https://github.com/advisories/GHSA-9wx4-h78v-vm56",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-35195"
+    ],
+    "description": "Requests `Session` object does not verify requests after making first request with verify=False",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:R/S:U/C:H/I:H/A:N",
+      "metrics": {
+       "baseScore": 5.6
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.32.0"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-35195",
+      "epss": 0.0034,
+      "percentile": 0.29176,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-35195",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-35195",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "requests",
+    "version": "2.30.0",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:pypi/requests@2.30.0",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/requests-2.30.0.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-j8r2-6x86-q33q",
+    "dataSource": "https://github.com/advisories/GHSA-j8r2-6x86-q33q",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2023-32681"
+    ],
+    "description": "Unintended leak of Proxy-Authorization header in requests",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:N/A:N",
+      "metrics": {
+       "baseScore": 6.1
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.31.0"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2023-32681",
+      "epss": 0.02974,
+      "percentile": 0.87954,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2023-32681",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2023-32681",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "requests",
+    "version": "2.30.0",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "Apache-2.0"
+    ],
+    "purl": "pkg:pypi/requests@2.30.0",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/requests-2.30.0.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-2xpw-w6gg-jr37",
+    "dataSource": "https://github.com/advisories/GHSA-2xpw-w6gg-jr37",
+    "namespace": "github:language:python",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2025-66471"
+    ],
+    "description": "urllib3 streaming API improperly handles highly compressed data",
+    "cvss": [],
+    "fix": {
+     "versions": [
+      "2.6.0"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2025-66471",
+      "epss": 0.00731,
+      "percentile": 0.56098,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2025-66471",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2025-66471",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "urllib3",
+    "version": "2.0.4",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/urllib3@2.0.4",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/urllib3-2.0.4.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-34jh-p97f-mpxf",
+    "dataSource": "https://github.com/advisories/GHSA-34jh-p97f-mpxf",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-37891"
+    ],
+    "description": "urllib3's Proxy-Authorization request header isn't stripped during cross-origin redirects",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N",
+      "metrics": {
+       "baseScore": 4.4
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.2.2"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-37891",
+      "epss": 0.01141,
+      "percentile": 0.68319,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-37891",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-37891",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "urllib3",
+    "version": "2.0.4",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/urllib3@2.0.4",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/urllib3-2.0.4.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-g4mx-q9vg-27p4",
+    "dataSource": "https://github.com/advisories/GHSA-g4mx-q9vg-27p4",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2023-45803"
+    ],
+    "description": "urllib3's request body not stripped after redirect from 303 status changes request method to GET",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:A/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N",
+      "metrics": {
+       "baseScore": 4.2
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.0.7"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2023-45803",
+      "epss": 0.00593,
+      "percentile": 0.49984,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2023-45803",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2023-45803",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "urllib3",
+    "version": "2.0.4",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/urllib3@2.0.4",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/urllib3-2.0.4.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-gm62-xv2j-4w53",
+    "dataSource": "https://github.com/advisories/GHSA-gm62-xv2j-4w53",
+    "namespace": "github:language:python",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2025-66418"
+    ],
+    "description": "urllib3 allows an unbounded number of links in the decompression chain",
+    "cvss": [],
+    "fix": {
+     "versions": [
+      "2.6.0"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2025-66418",
+      "epss": 0.00731,
+      "percentile": 0.56098,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2025-66418",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2025-66418",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "urllib3",
+    "version": "2.0.4",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/urllib3@2.0.4",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/urllib3-2.0.4.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-pq67-6m6q-mj2v",
+    "dataSource": "https://github.com/advisories/GHSA-pq67-6m6q-mj2v",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2025-50181"
+    ],
+    "description": "urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "metrics": {
+       "baseScore": 5.3
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.5.0"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2025-50181",
+      "epss": 0.00494,
+      "percentile": 0.44036,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2025-50181",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2025-50181",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "urllib3",
+    "version": "2.0.4",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/urllib3@2.0.4",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/urllib3-2.0.4.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-v845-jxx5-vc9f",
+    "dataSource": "https://github.com/advisories/GHSA-v845-jxx5-vc9f",
+    "namespace": "github:language:python",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2023-43804"
+    ],
+    "description": "`Cookie` HTTP header isn't stripped on cross-origin redirects",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:N",
+      "metrics": {
+       "baseScore": 5.9
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "2.0.6"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2023-43804",
+      "epss": 0.0136,
+      "percentile": 0.73224,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2023-43804",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2023-43804",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "urllib3",
+    "version": "2.0.4",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/urllib3@2.0.4",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/urllib3-2.0.4.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-248v-346w-9cwc",
+    "dataSource": "https://github.com/advisories/GHSA-248v-346w-9cwc",
+    "namespace": "github:language:python",
+    "severity": "Low",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-39689"
+    ],
+    "description": "Certifi removes GLOBALTRUST root certificate",
+    "cvss": [],
+    "fix": {
+     "versions": [
+      "2024.7.4"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-39689",
+      "epss": 0.01049,
+      "percentile": 0.6595,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-39689",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-39689",
+     "namespace": "nvd:cpe",
+     "severity": "Low"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "certifi",
+    "version": "2023.7.22",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MPL-2.0"
+    ],
+    "purl": "pkg:pypi/certifi@2023.7.22",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/certifi-2023.7.22.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-3hjh-jh2h-vrg6",
+    "dataSource": "https://github.com/advisories/GHSA-3hjh-jh2h-vrg6",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-2965"
+    ],
+    "description": "Denial of service in langchain-community",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.0",
+      "vector": "CVSS:3.0/AV:P/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "metrics": {
+       "baseScore": 4.2
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "0.2.5"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-2965",
+      "epss": 0.00301,
+      "percentile": 0.24255,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-2965",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-2965",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "langchain",
+    "version": "0.0.300",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/langchain@0.0.300",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/langchain-0.0.300.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-45pg-36p6-83v9",
+    "dataSource": "https://github.com/advisories/GHSA-45pg-36p6-83v9",
+    "namespace": "github:language:python",
+    "severity": "Low",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-8309"
+    ],
+    "description": "Langchain SQL Injection vulnerability",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.0",
+      "vector": "CVSS:3.0/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "metrics": {
+       "baseScore": 4.9
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "0.2.0"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-8309",
+      "epss": 0.13629,
+      "percentile": 0.96655,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-8309",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-8309",
+     "namespace": "nvd:cpe",
+     "severity": "Low"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "langchain",
+    "version": "0.0.300",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/langchain@0.0.300",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/langchain-0.0.300.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-655w-fm8m-m478",
+    "dataSource": "https://github.com/advisories/GHSA-655w-fm8m-m478",
+    "namespace": "github:language:python",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2023-46229"
+    ],
+    "description": "LangChain Server Side Request Forgery vulnerability",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "metrics": {
+       "baseScore": 8.8
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "0.0.317"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2023-46229",
+      "epss": 0.43109,
+      "percentile": 0.98782,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2023-46229",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2023-46229",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "langchain",
+    "version": "0.0.300",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/langchain@0.0.300",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/langchain-0.0.300.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-6h8p-4hx9-w66c",
+    "dataSource": "https://github.com/advisories/GHSA-6h8p-4hx9-w66c",
+    "namespace": "github:language:python",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2023-32786"
+    ],
+    "description": "Langchain Server-Side Request Forgery vulnerability",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "metrics": {
+       "baseScore": 7.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "0.0.329"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2023-32786",
+      "epss": 0.00709,
+      "percentile": 0.55278,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2023-32786",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2023-32786",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "langchain",
+    "version": "0.0.300",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/langchain@0.0.300",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/langchain-0.0.300.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-7gfq-f96f-g85j",
+    "dataSource": "https://github.com/advisories/GHSA-7gfq-f96f-g85j",
+    "namespace": "github:language:python",
+    "severity": "Critical",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2023-36281"
+    ],
+    "description": "langchain vulnerable to arbitrary code execution",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "metrics": {
+       "baseScore": 9.8
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "0.0.312"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2023-36281",
+      "epss": 0.03412,
+      "percentile": 0.89494,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2023-36281",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2023-36281",
+     "namespace": "nvd:cpe",
+     "severity": "Critical"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "langchain",
+    "version": "0.0.300",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/langchain@0.0.300",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/langchain-0.0.300.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-f73w-4m7g-ch9x",
+    "dataSource": "https://github.com/advisories/GHSA-f73w-4m7g-ch9x",
+    "namespace": "github:language:python",
+    "severity": "Critical",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2023-39631"
+    ],
+    "description": "Langchain vulnerable to arbitrary code execution via the evaluate function in the numexpr library",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "metrics": {
+       "baseScore": 9.8
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "0.0.308"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2023-39631",
+      "epss": 0.016,
+      "percentile": 0.77104,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2023-39631",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2023-39631",
+     "namespace": "nvd:cpe",
+     "severity": "Critical"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "langchain",
+    "version": "0.0.300",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/langchain@0.0.300",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/langchain-0.0.300.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-h59x-p739-982c",
+    "dataSource": "https://github.com/advisories/GHSA-h59x-p739-982c",
+    "namespace": "github:language:python",
+    "severity": "Low",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-28088"
+    ],
+    "description": "LangChain directory traversal vulnerability",
+    "cvss": [],
+    "fix": {
+     "versions": [
+      "0.0.339"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-28088",
+      "epss": 0.01726,
+      "percentile": 0.78779,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-28088",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-28088",
+     "namespace": "nvd:cpe",
+     "severity": "Low"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "langchain",
+    "version": "0.0.300",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/langchain@0.0.300",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/langchain-0.0.300.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-h9j7-5xvc-qhg5",
+    "dataSource": "https://github.com/advisories/GHSA-h9j7-5xvc-qhg5",
+    "namespace": "github:language:python",
+    "severity": "Low",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-0243"
+    ],
+    "description": "langchain Server-Side Request Forgery vulnerability",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.0",
+      "vector": "CVSS:3.0/AV:L/AC:H/PR:H/UI:R/S:C/C:L/I:L/A:N",
+      "metrics": {
+       "baseScore": 3.7
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "0.1.0"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-0243",
+      "epss": 0.00517,
+      "percentile": 0.45545,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-0243",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-0243",
+     "namespace": "nvd:cpe",
+     "severity": "Low"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "langchain",
+    "version": "0.0.300",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/langchain@0.0.300",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/langchain-0.0.300.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-prgp-w7vf-ch62",
+    "dataSource": "https://github.com/advisories/GHSA-prgp-w7vf-ch62",
+    "namespace": "github:language:python",
+    "severity": "Critical",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2023-39659"
+    ],
+    "description": "LangChain vulnerable to arbitrary code execution",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.1",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "metrics": {
+       "baseScore": 9.8
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "0.0.325"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2023-39659",
+      "epss": 0.01521,
+      "percentile": 0.75958,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2023-39659",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2023-39659",
+     "namespace": "nvd:cpe",
+     "severity": "Critical"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "langchain",
+    "version": "0.0.300",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/langchain@0.0.300",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/langchain-0.0.300.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-rgp8-pm28-3759",
+    "dataSource": "https://github.com/advisories/GHSA-rgp8-pm28-3759",
+    "namespace": "github:language:python",
+    "severity": "Medium",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2024-3571"
+    ],
+    "description": "langchain vulnerable to path traversal",
+    "cvss": [
+     {
+      "type": "Secondary",
+      "version": "3.0",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "metrics": {
+       "baseScore": 6.5
+      }
+     }
+    ],
+    "fix": {
+     "versions": [
+      "0.0.353"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2024-3571",
+      "epss": 0.01856,
+      "percentile": 0.80317,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2024-3571",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-3571",
+     "namespace": "nvd:cpe",
+     "severity": "Medium"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "langchain",
+    "version": "0.0.300",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/langchain@0.0.300",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/langchain-0.0.300.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-3qhf-m339-9g5v",
+    "dataSource": "https://github.com/advisories/GHSA-3qhf-m339-9g5v",
+    "namespace": "github:language:python",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2025-53366"
+    ],
+    "description": "MCP Python SDK vulnerability in the FastMCP Server causes validation error, leading to DoS",
+    "cvss": [],
+    "fix": {
+     "versions": [
+      "1.9.4"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2025-53366",
+      "epss": 0.10679,
+      "percentile": 0.96025,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2025-53366",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2025-53366",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "mcp",
+    "version": "1.2.0",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/mcp@1.2.0",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/mcp-1.2.0.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-9h52-p55h-vw2f",
+    "dataSource": "https://github.com/advisories/GHSA-9h52-p55h-vw2f",
+    "namespace": "github:language:python",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2025-66416"
+    ],
+    "description": "Model Context Protocol (MCP) Python SDK does not enable DNS rebinding protection by default",
+    "cvss": [],
+    "fix": {
+     "versions": [
+      "1.23.0"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2025-66416",
+      "epss": 0.00544,
+      "percentile": 0.4724,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2025-66416",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2025-66416",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "mcp",
+    "version": "1.2.0",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/mcp@1.2.0",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/mcp-1.2.0.dist-info/METADATA"
+     }
+    ]
+   }
+  },
+  {
+   "vulnerability": {
+    "id": "GHSA-j975-95f5-7wqh",
+    "dataSource": "https://github.com/advisories/GHSA-j975-95f5-7wqh",
+    "namespace": "github:language:python",
+    "severity": "High",
+    "urls": [
+     "https://nvd.nist.gov/vuln/detail/CVE-2025-53365"
+    ],
+    "description": "MCP Python SDK has Unhandled Exception in Streamable HTTP Transport, Leading to Denial of Service",
+    "cvss": [],
+    "fix": {
+     "versions": [
+      "1.10.0"
+     ],
+     "state": "fixed"
+    },
+    "epss": [
+     {
+      "cve": "CVE-2025-53365",
+      "epss": 0.00462,
+      "percentile": 0.41658,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "relatedVulnerabilities": [
+    {
+     "id": "CVE-2025-53365",
+     "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2025-53365",
+     "namespace": "nvd:cpe",
+     "severity": "High"
+    }
+   ],
+   "matchDetails": [
+    {
+     "type": "exact-direct-match",
+     "matcher": "python-matcher"
+    }
+   ],
+   "artifact": {
+    "name": "mcp",
+    "version": "1.2.0",
+    "type": "python",
+    "language": "python",
+    "licenses": [
+     "MIT"
+    ],
+    "purl": "pkg:pypi/mcp@1.2.0",
+    "locations": [
+     {
+      "path": "/venv/lib/python3.11/site-packages/mcp-1.2.0.dist-info/METADATA"
+     }
+    ]
+   }
+  }
+ ],
+ "source": {
+  "type": "directory",
+  "target": "/srv/shop-api"
+ },
+ "descriptor": {
+  "name": "grype",
+  "version": "sample"
+ }
+}

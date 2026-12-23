@@ -1,0 +1,113 @@
+{
+    "nodes": [
+        {
+            "id": 533,
+            "label": "ADMINISTRATOR@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-500",
+            "distinguishedname": "CN=ADMINISTRATOR,CN=USERS,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "ADMINISTRATOR@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-500",
+            "admincount": true,
+            "description": "Built-in account for administering the computer/domain",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "true",
+            "lastlogon": 1708330440,
+            "lastlogontimestamp": 1708258690,
+            "passwordnotreqd": false,
+            "pwdlastset": 1653386139,
+            "pwdneverexpires": true,
+            "samaccountname": "Administrator",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                [
+                    "test/test"
+                ]
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1653361617,
+            "displayname": "undefined"
+        },
+        {
+            "id": 530,
+            "label": "KRBTGT@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-502",
+            "distinguishedname": "CN=KRBTGT,CN=USERS,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "KRBTGT@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-502",
+            "admincount": true,
+            "description": "Key Distribution Center Service Account",
+            "dontreqpreauth": false,
+            "enabled": false,
+            "hasspn": "true",
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "passwordnotreqd": false,
+            "pwdlastset": 1692274242,
+            "pwdneverexpires": false,
+            "samaccountname": "krbtgt",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                [
+                    "kadmin/changepw"
+                ]
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1653361641,
+            "displayname": "undefined"
+        },
+        {
+            "id": 552,
+            "label": "SVC_KERB_DEL@PHANTOM.CORP",
+            "kind": "wuser",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2170",
+            "distinguishedname": "CN=SVC_KERB_DEL,OU=USERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": true,
+            "name": "SVC_KERB_DEL@PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2170",
+            "admincount": true,
+            "description": "undefined",
+            "dontreqpreauth": false,
+            "enabled": true,
+            "hasspn": "true",
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "passwordnotreqd": false,
+            "pwdlastset": 1680592074,
+            "pwdneverexpires": true,
+            "samaccountname": "svc_kerb_del",
+            "sensitive": false,
+            "serviceprincipalnames": [
+                [
+                    "test/test2"
+                ]
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraintdelegation": false,
+            "whencreated": 1680566874,
+            "displayname": "svc_kerb_del"
+        }
+    ],
+    "edges": []
+}

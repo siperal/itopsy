@@ -1,0 +1,116 @@
+{
+ "data": [
+  {
+   "ObjectIdentifier": "S-1-5-21-1000-1001",
+   "Properties": {
+    "name": "DC01.LAB.LOCAL",
+    "domain": "LAB.LOCAL",
+    "domainsid": "S-1-5-21-1000",
+    "enabled": true,
+    "operatingsystem": "Windows Server 2019",
+    "unconstraineddelegation": true,
+    "haslaps": false
+   },
+   "Aces": [],
+   "PrimaryGroupSID": "S-1-5-21-1000-515",
+   "AllowedToDelegate": [],
+   "AllowedToAct": [],
+   "HasSIDHistory": [],
+   "DumpSMSAPassword": [],
+   "Sessions": {
+    "Results": [],
+    "Collected": true
+   },
+   "PrivilegedSessions": {
+    "Results": []
+   },
+   "RegistrySessions": {
+    "Results": []
+   },
+   "LocalGroups": [],
+   "UserRights": [],
+   "IsACLProtected": false,
+   "IsDeleted": false
+  },
+  {
+   "ObjectIdentifier": "S-1-5-21-1000-1002",
+   "Properties": {
+    "name": "WS01.LAB.LOCAL",
+    "domain": "LAB.LOCAL",
+    "domainsid": "S-1-5-21-1000",
+    "enabled": true,
+    "operatingsystem": "Windows 10 Pro",
+    "unconstraineddelegation": false,
+    "haslaps": false
+   },
+   "Aces": [],
+   "PrimaryGroupSID": "S-1-5-21-1000-515",
+   "AllowedToDelegate": [],
+   "AllowedToAct": [],
+   "HasSIDHistory": [],
+   "DumpSMSAPassword": [],
+   "Sessions": {
+    "Results": [
+     {
+      "UserSID": "S-1-5-21-1000-1101",
+      "ComputerSID": "S-1-5-21-1000-1002"
+     }
+    ],
+    "Collected": true
+   },
+   "PrivilegedSessions": {
+    "Results": []
+   },
+   "RegistrySessions": {
+    "Results": []
+   },
+   "LocalGroups": [],
+   "UserRights": [],
+   "IsACLProtected": false,
+   "IsDeleted": false
+  },
+  {
+   "ObjectIdentifier": "S-1-5-21-1000-1003",
+   "Properties": {
+    "name": "SQL01.LAB.LOCAL",
+    "domain": "LAB.LOCAL",
+    "domainsid": "S-1-5-21-1000",
+    "enabled": true,
+    "operatingsystem": "Windows Server 2016",
+    "unconstraineddelegation": false,
+    "haslaps": false
+   },
+   "Aces": [],
+   "PrimaryGroupSID": "S-1-5-21-1000-515",
+   "AllowedToDelegate": [],
+   "AllowedToAct": [],
+   "HasSIDHistory": [],
+   "DumpSMSAPassword": [],
+   "Sessions": {
+    "Results": [
+     {
+      "UserSID": "S-1-5-21-1000-1102",
+      "ComputerSID": "S-1-5-21-1000-1003"
+     }
+    ],
+    "Collected": true
+   },
+   "PrivilegedSessions": {
+    "Results": []
+   },
+   "RegistrySessions": {
+    "Results": []
+   },
+   "LocalGroups": [],
+   "UserRights": [],
+   "IsACLProtected": false,
+   "IsDeleted": false
+  }
+ ],
+ "meta": {
+  "methods": 0,
+  "type": "computers",
+  "count": 3,
+  "version": 6
+ }
+}

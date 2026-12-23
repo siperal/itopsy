@@ -1,0 +1,659 @@
+{
+    "nodes": [
+        {
+            "id": 63,
+            "label": "ws-demo01",
+            "kind": "device",
+            "sublabel": "analyst",
+            "os": "linux",
+            "platform": "fedora",
+            "kernel": "6.12.9-200.fc41.x86_64",
+            "ram": 31125.87890625,
+            "hostname": "ws-demo01",
+            "interfaces": "wlp13s0:02:00:5e:10:01:06:192.168.0.106, wlp13s0:02:00:5e:10:01:06:fe80::5eff:fe10:106",
+            "username": "analyst",
+            "home": "/home/analyst"
+        },
+        {
+            "id": 64,
+            "label": "Linux 5.0 - 5.2",
+            "kind": "host",
+            "sublabel": "ws-demo01",
+            "osAccuracy": 97,
+            "osName": "Linux 5.0 - 5.2",
+            "deviceId": "ws-demo01"
+        },
+        {
+            "id": 69,
+            "label": "cpe:/o:linux:linux_kernel:5",
+            "kind": "os",
+            "sublabel": "Linux",
+            "cpe": "cpe:/o:linux:linux_kernel:5",
+            "family": "Linux",
+            "generation": "5.X",
+            "oskind": "undefined",
+            "vendor": "Linux"
+        },
+        {
+            "id": 66,
+            "label": "ipp",
+            "kind": "service",
+            "sublabel": "CUPS",
+            "confidence": 10,
+            "name": "ipp",
+            "port": 631,
+            "product": "CUPS",
+            "protocol": "tcp",
+            "version": "2.4"
+        },
+        {
+            "id": 67,
+            "label": "ppp",
+            "kind": "service",
+            "sublabel": "undefined",
+            "confidence": 3,
+            "name": "ppp",
+            "port": 3000,
+            "product": "undefined",
+            "protocol": "tcp",
+            "version": "undefined"
+        },
+        {
+            "id": 68,
+            "label": "cups",
+            "kind": "software",
+            "sublabel": "2.4",
+            "cpe": "cpe:/a:apple:cups:2.4",
+            "product": "cups",
+            "vendor": "apple",
+            "version": "2.4"
+        },
+        {
+            "id": 88,
+            "label": "fileserver01.phantom.corp",
+            "kind": "host",
+            "sublabel": "Linux 5.3 - 5.4",
+            "osAccuracy": 93,
+            "osName": "Linux 5.3 - 5.4",
+            "deviceId": "",
+            "hostnames": [
+                "fileserver01.phantom.corp"
+            ]
+        },
+        {
+            "id": 80,
+            "label": "server01.phantom.corp",
+            "kind": "host",
+            "sublabel": "Linux 5.3 - 5.4",
+            "osAccuracy": 96,
+            "osName": "Linux 5.3 - 5.4",
+            "deviceId": "",
+            "hostnames": [
+                "server01.phantom.corp"
+            ]
+        },
+        {
+            "id": 70,
+            "label": "192.168.0.0/24",
+            "kind": "subnet",
+            "sublabel": "192.168.0.0",
+            "cidr": "192.168.0.0/24",
+            "network": "192.168.0.0",
+            "prefixLen": 24
+        },
+        {
+            "id": 72,
+            "label": "192.168.0.1",
+            "kind": "ipaddr",
+            "sublabel": "",
+            "address": "192.168.0.1"
+        },
+        {
+            "id": 81,
+            "label": "192.168.0.101",
+            "kind": "ipaddr",
+            "sublabel": "",
+            "address": "192.168.0.101"
+        },
+        {
+            "id": 89,
+            "label": "192.168.0.102",
+            "kind": "ipaddr",
+            "sublabel": "",
+            "address": "192.168.0.102"
+        },
+        {
+            "id": 96,
+            "label": "192.168.0.106",
+            "kind": "ipaddr",
+            "sublabel": "",
+            "address": "192.168.0.106"
+        },
+        {
+            "id": 71,
+            "label": "Linux 2.6.23 - 2.6.38",
+            "kind": "host",
+            "sublabel": "",
+            "osAccuracy": 100,
+            "osName": "Linux 2.6.23 - 2.6.38",
+            "deviceId": ""
+        },
+        {
+            "id": 73,
+            "label": "34:e8:94:00:00:01",
+            "kind": "mac",
+            "sublabel": "Tp-link Technologies",
+            "address": "34:e8:94:00:00:01",
+            "vendor": "Tp-link Technologies"
+        },
+        {
+            "id": 74,
+            "label": "ssh",
+            "kind": "service",
+            "sublabel": "Dropbear sshd",
+            "confidence": 10,
+            "name": "ssh",
+            "port": 22,
+            "product": "Dropbear sshd",
+            "protocol": "tcp",
+            "version": "2020.80"
+        },
+        {
+            "id": 75,
+            "label": "domain",
+            "kind": "service",
+            "sublabel": "undefined",
+            "confidence": 10,
+            "name": "domain",
+            "port": 53,
+            "product": "undefined",
+            "protocol": "tcp",
+            "version": "undefined"
+        },
+        {
+            "id": 76,
+            "label": "http",
+            "kind": "service",
+            "sublabel": "undefined",
+            "confidence": 10,
+            "name": "http",
+            "port": 80,
+            "product": "undefined",
+            "protocol": "tcp",
+            "version": "undefined"
+        },
+        {
+            "id": 77,
+            "label": "upnp",
+            "kind": "service",
+            "sublabel": "Portable SDK for UPnP devices",
+            "confidence": 10,
+            "name": "upnp",
+            "port": 1900,
+            "product": "Portable SDK for UPnP devices",
+            "protocol": "tcp",
+            "version": "1.6.19"
+        },
+        {
+            "id": 79,
+            "label": "cpe:/o:linux:linux_kernel:2.6",
+            "kind": "os",
+            "sublabel": "Linux",
+            "cpe": "cpe:/o:linux:linux_kernel:2.6",
+            "family": "Linux",
+            "generation": "2.6.X",
+            "oskind": "undefined",
+            "vendor": "Linux"
+        },
+        {
+            "id": 101,
+            "label": "192.168.0.1/32",
+            "kind": "subnet",
+            "sublabel": "192.168.0.1",
+            "cidr": "192.168.0.1/32",
+            "network": "192.168.0.1",
+            "prefixLen": 32
+        },
+        {
+            "id": 78,
+            "label": "dropbear_ssh_server",
+            "kind": "software",
+            "sublabel": "2020.80",
+            "cpe": "cpe:/a:matt_johnston:dropbear_ssh_server:2020.80",
+            "product": "dropbear_ssh_server",
+            "vendor": "matt_johnston",
+            "version": "2020.80"
+        },
+        {
+            "id": 82,
+            "label": "84:47:09:00:00:02",
+            "kind": "mac",
+            "sublabel": "Shenzhen IP3 Century Intelligent Technology",
+            "address": "84:47:09:00:00:02",
+            "vendor": "Shenzhen IP3 Century Intelligent Technology"
+        },
+        {
+            "id": 83,
+            "label": "ssh",
+            "kind": "service",
+            "sublabel": "OpenSSH",
+            "confidence": 10,
+            "name": "ssh",
+            "port": 22,
+            "product": "OpenSSH",
+            "protocol": "tcp",
+            "version": "10.0p2 Debian 7+deb13u4"
+        },
+        {
+            "id": 84,
+            "label": "rpcbind",
+            "kind": "service",
+            "sublabel": "undefined",
+            "confidence": 10,
+            "name": "rpcbind",
+            "port": 111,
+            "product": "undefined",
+            "protocol": "tcp",
+            "version": "2-4"
+        },
+        {
+            "id": 85,
+            "label": "http",
+            "kind": "service",
+            "sublabel": "Proxmox Virtual Environment REST API",
+            "confidence": 10,
+            "name": "http",
+            "port": 3128,
+            "product": "Proxmox Virtual Environment REST API",
+            "protocol": "tcp",
+            "version": "3.0"
+        },
+        {
+            "id": 99,
+            "label": "192.168.0.101/32",
+            "kind": "subnet",
+            "sublabel": "192.168.0.101",
+            "cidr": "192.168.0.101/32",
+            "network": "192.168.0.101",
+            "prefixLen": 32
+        },
+        {
+            "id": 86,
+            "label": "openssh",
+            "kind": "software",
+            "sublabel": "10.0p2",
+            "cpe": "cpe:/a:openbsd:openssh:10.0p2",
+            "product": "openssh",
+            "vendor": "openbsd",
+            "version": "10.0p2"
+        },
+        {
+            "id": 87,
+            "label": "proxmox_virtual_environment",
+            "kind": "software",
+            "sublabel": "3.0",
+            "cpe": "cpe:/a:proxmox:proxmox_virtual_environment:3.0",
+            "product": "proxmox_virtual_environment",
+            "vendor": "proxmox",
+            "version": "3.0"
+        },
+        {
+            "id": 90,
+            "label": "bc:24:11:00:00:03",
+            "kind": "mac",
+            "sublabel": "undefined",
+            "address": "bc:24:11:00:00:03",
+            "vendor": "undefined"
+        },
+        {
+            "id": 91,
+            "label": "ssh",
+            "kind": "service",
+            "sublabel": "OpenSSH",
+            "confidence": 10,
+            "name": "ssh",
+            "port": 22,
+            "product": "OpenSSH",
+            "protocol": "tcp",
+            "version": "10.2"
+        },
+        {
+            "id": 92,
+            "label": "http",
+            "kind": "service",
+            "sublabel": "Caddy httpd",
+            "confidence": 10,
+            "name": "http",
+            "port": 80,
+            "product": "Caddy httpd",
+            "protocol": "tcp",
+            "version": "undefined"
+        },
+        {
+            "id": 98,
+            "label": "192.168.0.102/32",
+            "kind": "subnet",
+            "sublabel": "192.168.0.102",
+            "cidr": "192.168.0.102/32",
+            "network": "192.168.0.102",
+            "prefixLen": 32
+        },
+        {
+            "id": 93,
+            "label": "openssh",
+            "kind": "software",
+            "sublabel": "10.2",
+            "cpe": "cpe:/a:openbsd:openssh:10.2",
+            "product": "openssh",
+            "vendor": "openbsd",
+            "version": "10.2"
+        },
+        {
+            "id": 94,
+            "label": "caddy",
+            "kind": "software",
+            "sublabel": "undefined",
+            "cpe": "cpe:/a:matt_holt:caddy",
+            "product": "caddy",
+            "vendor": "matt_holt",
+            "version": "undefined"
+        },
+        {
+            "id": 100,
+            "label": "192.168.0.106/32",
+            "kind": "subnet",
+            "sublabel": "192.168.0.106",
+            "cidr": "192.168.0.106/32",
+            "network": "192.168.0.106",
+            "prefixLen": 32
+        },
+        {
+            "id": 178,
+            "label": "SERVER01.PHANTOM.CORP",
+            "kind": "wcomputer",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2148",
+            "distinguishedname": "CN=SERVER01,OU=COMPUTERS,OU=TIER0,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "SERVER01.PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2148",
+            "samaccountname": "server01$",
+            "whencreated": 1676864193,
+            "enabled": true,
+            "haslaps": false,
+            "isdc": false,
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "operatingsystem": "undefined",
+            "pwdlastset": 1676892993,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraineddelegation": false
+        },
+        {
+            "id": 181,
+            "label": "FILESERVER01.PHANTOM.CORP",
+            "kind": "wcomputer",
+            "sublabel": "S-1-5-21-2697957641-2271029196-387917394-2177",
+            "distinguishedname": "CN=FILESERVER01,OU=COMPUTERS,OU=TIER1,DC=PHANTOM,DC=CORP",
+            "domain": "PHANTOM.CORP",
+            "domainsid": "S-1-5-21-2697957641-2271029196-387917394",
+            "isaclprotected": false,
+            "name": "FILESERVER01.PHANTOM.CORP",
+            "objectid": "S-1-5-21-2697957641-2271029196-387917394-2177",
+            "samaccountname": "FILESERVER01$",
+            "whencreated": 1681262006,
+            "enabled": true,
+            "haslaps": false,
+            "isdc": false,
+            "lastlogon": 0,
+            "lastlogontimestamp": -1,
+            "operatingsystem": "undefined",
+            "pwdlastset": 1681287206,
+            "serviceprincipalnames": [
+                []
+            ],
+            "sidhistory": [
+                []
+            ],
+            "trustedtoauth": false,
+            "unconstraineddelegation": false
+        }
+    ],
+    "edges": [
+        {
+            "id": 79,
+            "start": 64,
+            "end": 63,
+            "label": "ASSIGNED_TO"
+        },
+        {
+            "id": 84,
+            "start": 64,
+            "end": 69,
+            "label": "RUNS_OS"
+        },
+        {
+            "id": 81,
+            "start": 64,
+            "end": 66,
+            "label": "EXPOSES"
+        },
+        {
+            "id": 82,
+            "start": 64,
+            "end": 67,
+            "label": "EXPOSES"
+        },
+        {
+            "id": 83,
+            "start": 66,
+            "end": 68,
+            "label": "RUNS"
+        },
+        {
+            "id": 118,
+            "start": 88,
+            "end": 69,
+            "label": "RUNS_OS"
+        },
+        {
+            "id": 122,
+            "start": 80,
+            "end": 69,
+            "label": "RUNS_OS"
+        },
+        {
+            "id": 87,
+            "start": 72,
+            "end": 70,
+            "label": "IN_SUBNET"
+        },
+        {
+            "id": 96,
+            "start": 81,
+            "end": 70,
+            "label": "IN_SUBNET"
+        },
+        {
+            "id": 105,
+            "start": 89,
+            "end": 70,
+            "label": "IN_SUBNET"
+        },
+        {
+            "id": 112,
+            "start": 96,
+            "end": 70,
+            "label": "IN_SUBNET"
+        },
+        {
+            "id": 85,
+            "start": 71,
+            "end": 72,
+            "label": "HAS_IP"
+        },
+        {
+            "id": 86,
+            "start": 71,
+            "end": 73,
+            "label": "HAS_MAC"
+        },
+        {
+            "id": 88,
+            "start": 71,
+            "end": 74,
+            "label": "EXPOSES"
+        },
+        {
+            "id": 89,
+            "start": 71,
+            "end": 75,
+            "label": "EXPOSES"
+        },
+        {
+            "id": 90,
+            "start": 71,
+            "end": 76,
+            "label": "EXPOSES"
+        },
+        {
+            "id": 91,
+            "start": 71,
+            "end": 77,
+            "label": "EXPOSES"
+        },
+        {
+            "id": 127,
+            "start": 71,
+            "end": 79,
+            "label": "RUNS_OS"
+        },
+        {
+            "id": 125,
+            "start": 72,
+            "end": 101,
+            "label": "IN_SUBNET"
+        },
+        {
+            "id": 126,
+            "start": 74,
+            "end": 78,
+            "label": "RUNS"
+        },
+        {
+            "id": 94,
+            "start": 80,
+            "end": 81,
+            "label": "HAS_IP"
+        },
+        {
+            "id": 95,
+            "start": 80,
+            "end": 82,
+            "label": "HAS_MAC"
+        },
+        {
+            "id": 97,
+            "start": 80,
+            "end": 83,
+            "label": "EXPOSES"
+        },
+        {
+            "id": 98,
+            "start": 80,
+            "end": 84,
+            "label": "EXPOSES"
+        },
+        {
+            "id": 99,
+            "start": 80,
+            "end": 85,
+            "label": "EXPOSES"
+        },
+        {
+            "id": 119,
+            "start": 81,
+            "end": 99,
+            "label": "IN_SUBNET"
+        },
+        {
+            "id": 120,
+            "start": 83,
+            "end": 86,
+            "label": "RUNS"
+        },
+        {
+            "id": 121,
+            "start": 85,
+            "end": 87,
+            "label": "RUNS"
+        },
+        {
+            "id": 103,
+            "start": 88,
+            "end": 89,
+            "label": "HAS_IP"
+        },
+        {
+            "id": 104,
+            "start": 88,
+            "end": 90,
+            "label": "HAS_MAC"
+        },
+        {
+            "id": 106,
+            "start": 88,
+            "end": 91,
+            "label": "EXPOSES"
+        },
+        {
+            "id": 107,
+            "start": 88,
+            "end": 92,
+            "label": "EXPOSES"
+        },
+        {
+            "id": 115,
+            "start": 89,
+            "end": 98,
+            "label": "IN_SUBNET"
+        },
+        {
+            "id": 116,
+            "start": 91,
+            "end": 93,
+            "label": "RUNS"
+        },
+        {
+            "id": 117,
+            "start": 92,
+            "end": 94,
+            "label": "RUNS"
+        },
+        {
+            "id": 123,
+            "start": 96,
+            "end": 100,
+            "label": "IN_SUBNET"
+        },
+        {
+            "id": 12622,
+            "start": 178,
+            "end": 80,
+            "label": "SAME_AS"
+        },
+        {
+            "id": 12623,
+            "start": 181,
+            "end": 88,
+            "label": "SAME_AS"
+        }
+    ]
+}

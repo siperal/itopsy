@@ -1,0 +1,274 @@
+{
+ "format": "itopsy-gcp",
+ "version": 1,
+ "collected": "2026-12-01T09:00:00Z",
+ "identity": "itopsy@lab-analytics-prod.iam.gserviceaccount.com",
+ "organizations": [
+  {
+   "name": "organizations/100000000001",
+   "domain": "lab.example"
+  }
+ ],
+ "folders": [
+  {
+   "name": "folders/200000000002",
+   "displayName": "Production",
+   "parent": "organizations/100000000001"
+  }
+ ],
+ "projects": [
+  {
+   "id": "lab-analytics-prod",
+   "number": "111122223333",
+   "name": "LAB Analytics",
+   "parent": "folders/200000000002",
+   "state": "ACTIVE"
+  },
+  {
+   "id": "lab-data-lake",
+   "number": "444455556666",
+   "name": "LAB Data lake",
+   "parent": "folders/200000000002",
+   "state": "ACTIVE"
+  }
+ ],
+ "policies": [
+  {
+   "resource": "organizations/100000000001",
+   "bindings": [
+    {
+     "role": "roles/owner",
+     "members": [
+      "user:alice@lab.example"
+     ]
+    },
+    {
+     "role": "roles/resourcemanager.organizationAdmin",
+     "members": [
+      "group:cloud-admins@lab.example"
+     ]
+    }
+   ]
+  },
+  {
+   "resource": "folders/200000000002",
+   "bindings": [
+    {
+     "role": "roles/editor",
+     "members": [
+      "group:developers@lab.example"
+     ]
+    }
+   ]
+  },
+  {
+   "resource": "projects/lab-analytics-prod",
+   "bindings": [
+    {
+     "role": "roles/editor",
+     "members": [
+      "serviceAccount:111122223333-compute@developer.gserviceaccount.com",
+      "serviceAccount:deploy@lab-analytics-prod.iam.gserviceaccount.com"
+     ]
+    },
+    {
+     "role": "roles/owner",
+     "members": [
+      "user:consultant@partner.example"
+     ]
+    },
+    {
+     "role": "roles/iam.serviceAccountTokenCreator",
+     "members": [
+      "user:dave@lab.example"
+     ]
+    },
+    {
+     "role": "roles/viewer",
+     "members": [
+      "allAuthenticatedUsers"
+     ]
+    }
+   ]
+  },
+  {
+   "resource": "projects/lab-data-lake",
+   "bindings": [
+    {
+     "role": "roles/storage.admin",
+     "members": [
+      "serviceAccount:etl@lab-data-lake.iam.gserviceaccount.com"
+     ]
+    }
+   ]
+  }
+ ],
+ "serviceAccounts": [
+  {
+   "email": "111122223333-compute@developer.gserviceaccount.com",
+   "project": "lab-analytics-prod",
+   "name": "Compute Engine default service account",
+   "keys": []
+  },
+  {
+   "email": "deploy@lab-analytics-prod.iam.gserviceaccount.com",
+   "project": "lab-analytics-prod",
+   "name": "Deploy",
+   "keys": [
+    {
+     "id": "0000000000000000000000000000000000lab001",
+     "created": "2024-01-10T00:00:00Z",
+     "expires": "9999-12-31T23:59:59Z"
+    }
+   ]
+  },
+  {
+   "email": "etl@lab-data-lake.iam.gserviceaccount.com",
+   "project": "lab-data-lake",
+   "name": "ETL",
+   "keys": [],
+   "bindings": [
+    {
+     "role": "roles/iam.serviceAccountTokenCreator",
+     "members": [
+      "group:developers@lab.example"
+     ]
+    }
+   ]
+  }
+ ],
+ "instances": [
+  {
+   "id": "1000000000000000001",
+   "name": "dashboard-1",
+   "project": "lab-analytics-prod",
+   "zone": "europe-west1-b",
+   "status": "RUNNING",
+   "machineType": "e2-small",
+   "internalIps": [
+    "10.132.0.2"
+   ],
+   "externalIps": [
+    "192.0.2.44"
+   ],
+   "networks": [
+    "default"
+   ],
+   "tags": [
+    "http-server"
+   ],
+   "serviceAccounts": [
+    {
+     "email": "111122223333-compute@developer.gserviceaccount.com",
+     "scopes": [
+      "https://www.googleapis.com/auth/cloud-platform"
+     ]
+    }
+   ],
+   "osLogin": false,
+   "serialPort": true
+  },
+  {
+   "id": "1000000000000000002",
+   "name": "warehouse-1",
+   "project": "lab-analytics-prod",
+   "zone": "europe-west1-b",
+   "status": "RUNNING",
+   "machineType": "n2-standard-4",
+   "internalIps": [
+    "10.132.0.3"
+   ],
+   "networks": [
+    "default"
+   ],
+   "serviceAccounts": [
+    {
+     "email": "etl@lab-data-lake.iam.gserviceaccount.com",
+     "scopes": [
+      "https://www.googleapis.com/auth/devstorage.read_only"
+     ]
+    }
+   ],
+   "osLogin": true,
+   "serialPort": false
+  }
+ ],
+ "firewalls": [
+  {
+   "name": "default-allow-ssh",
+   "project": "lab-analytics-prod",
+   "network": "default",
+   "direction": "INGRESS",
+   "priority": 65534,
+   "allowed": [
+    {
+     "protocol": "tcp",
+     "ports": [
+      "22"
+     ]
+    }
+   ],
+   "sourceRanges": [
+    "0.0.0.0/0"
+   ]
+  },
+  {
+   "name": "allow-https",
+   "project": "lab-analytics-prod",
+   "network": "default",
+   "direction": "INGRESS",
+   "priority": 1000,
+   "allowed": [
+    {
+     "protocol": "tcp",
+     "ports": [
+      "443"
+     ]
+    }
+   ],
+   "sourceRanges": [
+    "0.0.0.0/0"
+   ],
+   "targetTags": [
+    "http-server"
+   ]
+  },
+  {
+   "name": "default-allow-internal",
+   "project": "lab-analytics-prod",
+   "network": "default",
+   "direction": "INGRESS",
+   "priority": 65534,
+   "allowed": [
+    {
+     "protocol": "all"
+    }
+   ],
+   "sourceRanges": [
+    "10.128.0.0/9"
+   ]
+  }
+ ],
+ "buckets": [
+  {
+   "name": "lab-analytics-assets",
+   "project": "lab-analytics-prod",
+   "location": "EU",
+   "publicAccessPrevention": "enforced",
+   "uniformAccess": true,
+   "publicRoles": [],
+   "policyRead": true
+  },
+  {
+   "name": "lab-data-lake-raw",
+   "project": "lab-data-lake",
+   "location": "EU",
+   "publicAccessPrevention": "inherited",
+   "uniformAccess": true,
+   "publicRoles": [
+    "roles/storage.objectViewer (allUsers)"
+   ],
+   "policyRead": true
+  }
+ ]
+}

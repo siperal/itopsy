@@ -1,0 +1,19 @@
+# =============================================================================
+# Itopsy — NVIDIA GPU for the assistant (Ollama). Use on top of compose.yml:
+#
+#   podman-compose -f compose.yml -f compose.gpu.yml --profile ai up -d
+#
+# or link it once, and every compose command in this directory includes it:
+#
+#   ln -s compose.gpu.yml compose.override.yml
+#
+# Needs the NVIDIA Container Toolkit with a CDI spec (`nvidia-ctk cdi list`).
+# =============================================================================
+
+services:
+  ollama:
+    devices:
+      - nvidia.com/gpu=all
+    # SELinux (Fedora/RHEL) otherwise denies this container access to the GPU.
+    security_opt:
+      - label=disable

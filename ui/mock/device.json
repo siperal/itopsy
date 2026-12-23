@@ -1,0 +1,19 @@
+{
+    "nodes": [
+        {
+            "id": 63,
+            "label": "ws-demo01",
+            "kind": "device",
+            "sublabel": "analyst",
+            "os": "linux",
+            "platform": "fedora",
+            "kernel": "6.12.9-200.fc41.x86_64",
+            "ram": 31125.87890625,
+            "hostname": "ws-demo01",
+            "interfaces": "wlp13s0:02:00:5e:10:01:06:192.168.0.106, wlp13s0:02:00:5e:10:01:06:fe80::5eff:fe10:106",
+            "username": "analyst",
+            "home": "/home/analyst"
+        }
+    ],
+    "edges": []
+}

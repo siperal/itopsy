@@ -1,0 +1,5 @@
+dist
+dist_keycloak
+public
+src/kc.gen.tsx
+package-lock.json

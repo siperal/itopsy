@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<nmaprun scanner="nmap" args="nmap -sV -O -p 1-12000 -oX nmap.xml 10.0.1.0/24" start="1796115600" version="7.94">
+<scaninfo type="syn" protocol="tcp" numservices="12000" services="1-12000"/>
+<host starttime="1796115601" endtime="1796115640"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.0.1.5" addrtype="ipv4"/><address addr="0A:1B:2C:3D:4E:5F" addrtype="mac"/>
+<hostnames><hostname name="shop-web-01.shop.lab.example" type="PTR"/></hostnames>
+<ports>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ssh" product="OpenSSH" version="9.2p1" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:9.2p1</cpe></service></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="nginx" version="1.22.1" method="probed" conf="10"><cpe>cpe:/a:igor_sysoev:nginx:1.22.1</cpe></service></port>
+</ports>
+<os><osmatch name="Linux 5.0 - 6.2" accuracy="97"><osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="6.X" accuracy="97"><cpe>cpe:/o:linux:linux_kernel:6</cpe></osclass></osmatch></os>
+</host>
+<host starttime="1796115601" endtime="1796115640"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.0.1.20" addrtype="ipv4"/><address addr="0A:1B:2C:3D:4E:60" addrtype="mac"/>
+<hostnames><hostname name="shop-ml-01.shop.lab.example" type="PTR"/></hostnames>
+<ports>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ssh" product="OpenSSH" version="9.2p1" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:9.2p1</cpe></service></port>
+<port protocol="tcp" portid="6333"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Qdrant vector database" version="1.7.4" method="probed" conf="10"></service></port>
+<port protocol="tcp" portid="8888"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="JupyterLab" version="4.0.9" method="probed" conf="10"></service></port>
+<port protocol="tcp" portid="11434"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Ollama API" version="0.5.4" method="probed" conf="10"></service></port>
+</ports>
+<os><osmatch name="Linux 5.0 - 6.2" accuracy="97"><osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="6.X" accuracy="97"><cpe>cpe:/o:linux:linux_kernel:6</cpe></osclass></osmatch></os>
+</host>
+<runstats><finished time="1796115650"/><hosts up="2" down="254" total="256"/></runstats>
+</nmaprun>

@@ -1,0 +1,248 @@
+{
+ "format": "itopsy-aws",
+ "version": 1,
+ "collected": "2026-12-18T09:00:00Z",
+ "account": {
+  "id": "123456789012",
+  "alias": "prod",
+  "rootMfa": false,
+  "rootAccessKeys": true,
+  "rootLastUsed": "2026-11-01T10:00:00Z",
+  "passwordPolicyKnown": true
+ },
+ "regions": [
+  "eu-west-1",
+  "us-east-1"
+ ],
+ "vpcs": [
+  {
+   "id": "vpc-1",
+   "region": "eu-west-1",
+   "cidr": "10.0.0.0/16",
+   "name": "main"
+  }
+ ],
+ "subnets": [
+  {
+   "id": "subnet-pub",
+   "vpcId": "vpc-1",
+   "region": "eu-west-1",
+   "cidr": "10.0.1.0/24",
+   "az": "eu-west-1a",
+   "mapPublicIp": true,
+   "name": "public"
+  },
+  {
+   "id": "subnet-priv",
+   "vpcId": "vpc-1",
+   "region": "eu-west-1",
+   "cidr": "10.0.2.0/24",
+   "az": "eu-west-1a",
+   "name": "private"
+  }
+ ],
+ "securityGroups": [
+  {
+   "id": "sg-web",
+   "name": "web",
+   "vpcId": "vpc-1",
+   "region": "eu-west-1",
+   "ingress": [
+    {
+     "protocol": "tcp",
+     "fromPort": 22,
+     "toPort": 22,
+     "cidrs": [
+      "0.0.0.0/0"
+     ]
+    },
+    {
+     "protocol": "tcp",
+     "fromPort": 443,
+     "toPort": 443,
+     "cidrs": [
+      "0.0.0.0/0"
+     ],
+     "ipv6Cidrs": [
+      "::/0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sg-db",
+   "name": "db",
+   "vpcId": "vpc-1",
+   "region": "eu-west-1",
+   "ingress": [
+    {
+     "protocol": "tcp",
+     "fromPort": 5432,
+     "toPort": 5432,
+     "groups": [
+      "sg-web"
+     ]
+    }
+   ]
+  }
+ ],
+ "instances": [
+  {
+   "id": "i-web",
+   "region": "eu-west-1",
+   "name": "web01",
+   "state": "running",
+   "type": "t3.small",
+   "platform": "Linux/UNIX",
+   "privateIps": [
+    "10.0.1.5"
+   ],
+   "publicIp": "203.0.113.10",
+   "privateDns": "ip-10-0-1-5.eu-west-1.compute.internal",
+   "subnetId": "subnet-pub",
+   "vpcId": "vpc-1",
+   "securityGroups": [
+    "sg-web"
+   ],
+   "instanceProfileArn": "arn:aws:iam::123456789012:instance-profile/web",
+   "imdsTokens": "optional"
+  },
+  {
+   "id": "i-db",
+   "region": "eu-west-1",
+   "name": "db01",
+   "state": "running",
+   "type": "r6g.large",
+   "privateIps": [
+    "10.0.2.7"
+   ],
+   "subnetId": "subnet-priv",
+   "vpcId": "vpc-1",
+   "securityGroups": [
+    "sg-db"
+   ],
+   "imdsTokens": "required"
+  },
+  {
+   "id": "i-old",
+   "region": "eu-west-1",
+   "state": "terminated"
+  }
+ ],
+ "iam": {
+  "credentialReport": true,
+  "users": [
+   {
+    "arn": "arn:aws:iam::123456789012:user/alice",
+    "name": "alice",
+    "groups": [
+     "admins"
+    ],
+    "password": true,
+    "mfa": false,
+    "accessKeys": [
+     {
+      "active": true,
+      "rotated": "2022-03-04T05:06:07Z",
+      "lastUsed": "2026-12-01T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "arn": "arn:aws:iam::123456789012:user/ci",
+    "name": "ci",
+    "inlinePolicies": [
+     {
+      "name": "deploy",
+      "document": "{\"Statement\":[{\"Effect\":\"Allow\",\"Action\":[\"iam:CreatePolicyVersion\",\"s3:*\"],\"Resource\":\"*\"}]}"
+     }
+    ],
+    "accessKeys": [
+     {
+      "active": true,
+      "rotated": "2026-06-01T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "arn": "arn:aws:iam::123456789012:user/bob",
+    "name": "bob",
+    "password": true,
+    "mfa": true,
+    "passwordLastUsed": "2026-12-17T08:00:00Z"
+   }
+  ],
+  "groups": [
+   {
+    "arn": "arn:aws:iam::123456789012:group/admins",
+    "name": "admins",
+    "attachedPolicies": [
+     "arn:aws:iam::aws:policy/AdministratorAccess"
+    ]
+   }
+  ],
+  "roles": [
+   {
+    "arn": "arn:aws:iam::123456789012:role/web",
+    "name": "web",
+    "path": "/",
+    "trustPolicy": "{\"Statement\":[{\"Effect\":\"Allow\",\"Principal\":{\"Service\":\"ec2.amazonaws.com\"},\"Action\":\"sts:AssumeRole\"}]}",
+    "inlinePolicies": [
+     {
+      "name": "read",
+      "document": "{\"Statement\":{\"Effect\":\"Allow\",\"Action\":\"s3:GetObject\",\"Resource\":\"*\"}}"
+     }
+    ],
+    "instanceProfiles": [
+     "arn:aws:iam::123456789012:instance-profile/web"
+    ]
+   },
+   {
+    "arn": "arn:aws:iam::123456789012:role/vendor-audit",
+    "name": "vendor-audit",
+    "path": "/",
+    "trustPolicy": "{\"Statement\":[{\"Effect\":\"Allow\",\"Principal\":{\"AWS\":\"arn:aws:iam::999988887777:root\"},\"Action\":\"sts:AssumeRole\",\"Condition\":{\"StringEquals\":{\"sts:ExternalId\":\"x\"}}}]}",
+    "attachedPolicies": [
+     "arn:aws:iam::aws:policy/AdministratorAccess"
+    ]
+   },
+   {
+    "arn": "arn:aws:iam::123456789012:role/open",
+    "name": "open",
+    "path": "/",
+    "trustPolicy": "{\"Statement\":[{\"Effect\":\"Allow\",\"Principal\":{\"AWS\":\"*\"},\"Action\":\"sts:AssumeRole\"}]}"
+   },
+   {
+    "arn": "arn:aws:iam::123456789012:role/deployer",
+    "name": "deployer",
+    "path": "/",
+    "trustPolicy": "{\"Statement\":[{\"Effect\":\"Allow\",\"Principal\":{\"AWS\":[\"arn:aws:iam::123456789012:user/alice\",\"arn:aws:iam::123456789012:root\"]},\"Action\":\"sts:AssumeRole\"}]}"
+   }
+  ],
+  "policies": [
+   {
+    "arn": "arn:aws:iam::aws:policy/AdministratorAccess",
+    "name": "AdministratorAccess",
+    "awsManaged": true,
+    "document": "{\"Version\":\"2012-10-17\",\"Statement\":[{\"Effect\":\"Allow\",\"Action\":\"*\",\"Resource\":\"*\"}]}",
+    "attachments": 2
+   }
+  ]
+ },
+ "buckets": [
+  {
+   "name": "prod-logs",
+   "region": "eu-west-1",
+   "blockPublic": true,
+   "policyPublic": false,
+   "aclPublic": false
+  },
+  {
+   "name": "public-site",
+   "region": "eu-west-1",
+   "blockPublic": false,
+   "policyPublic": true,
+   "aclPublic": false
+  }
+ ]
+}
