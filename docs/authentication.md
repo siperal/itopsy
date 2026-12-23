@@ -58,9 +58,9 @@ The UI passes its language (English or Turkish) to Keycloak, whose sign-in pages
 
 ## Sign-in theme
 
-The sign-in pages use the `itopsy` theme from [`keycloak/theme`](../keycloak/theme/README.md), which is built into the `itopsy-keycloak` image. New installations use it automatically. If your realm was created by an earlier version:
+The sign-in pages use the `itopsy` theme from [`keycloak/theme`](../keycloak/theme/README.md), which is built into the Itopsy Keycloak image. New installations use it automatically. If your realm was created by an earlier version:
 
-1. Rebuild and restart Keycloak: `podman-compose up -d --build keycloak`.
+1. Update and restart Keycloak: `podman-compose pull keycloak`, then `podman-compose up -d keycloak`.
 2. In the admin console, open the **itopsy** realm and go to **Realm settings → Themes**. Set **Login theme** to **itopsy** and save.
 
 The theme applies to the **itopsy** realm only. The admin console keeps Keycloak's own look.

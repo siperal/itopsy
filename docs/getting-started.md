@@ -35,9 +35,11 @@ All settings are described in [configuration.md](configuration.md).
 ## 2. Start the stack
 
 ```sh
-podman-compose up -d --build
+podman-compose up -d
 podman-compose ps
 ```
+
+The Itopsy images are pulled from Docker Hub (`linux/amd64`). To [build them from source](development.md#building-images) instead, for example on ARM, run `podman-compose -f compose.yml -f compose.build.yml up -d --build`.
 
 This starts five containers: `itopsy_memgraph`, `itopsy_hub`, `itopsy_ui`, `itopsy_keycloak` and `itopsy_keycloak_db`. Keycloak needs about 30 seconds on its first start.
 

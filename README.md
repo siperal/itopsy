@@ -60,8 +60,10 @@ You need Podman (or Docker) with Compose, and about 4 GB of free RAM.
 ```sh
 cp .env.example .env
 # Replace every CHANGE_ME value, for example with: openssl rand -hex 32
-podman-compose up -d --build        # Memgraph + hub + UI + Keycloak (docker compose works too)
+podman-compose up -d                # Memgraph + hub + UI + Keycloak (docker compose works too)
 ```
+
+The Itopsy images are pulled from [Docker Hub](https://hub.docker.com/r/siperal/itopsy) (`linux/amd64`). To build them from source instead, for example on ARM, run `podman-compose -f compose.yml -f compose.build.yml up -d --build`.
 
 Open <http://localhost:3000> and sign in as `itopsy-admin` with `ITOPSY_INITIAL_ADMIN_PASSWORD`; Keycloak asks you to choose a new password. Then:
 

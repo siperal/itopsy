@@ -2,7 +2,7 @@
 
 The Keycloak sign-in pages in the look of the Itopsy UI, in English and Turkish. Built with [Keycloakify](https://www.keycloakify.dev) 11 (React) and Tailwind CSS 4. Fonts and images are bundled, so the pages load nothing from the internet.
 
-`podman-compose build keycloak` builds the theme and adds it to the Keycloak image ([`../Dockerfile`](../Dockerfile)). To use it in an existing realm, see [authentication.md](../../docs/authentication.md#sign-in-theme).
+`podman-compose -f compose.yml -f compose.build.yml build keycloak` builds the theme and adds it to the Keycloak image ([`../Dockerfile`](../Dockerfile)). To use it in an existing realm, see [authentication.md](../../docs/authentication.md#sign-in-theme).
 
 ## Preview
 

@@ -27,6 +27,7 @@ samples/                   small lab dataset, one file per import type (advisori
 demo/                      builds the static public demo from ui/ (see demo/README.md)
 docs/                      this documentation
 compose.yml                the whole stack
+compose.build.yml          builds the Itopsy images from source instead of pulling them
 compose.gpu.yml            NVIDIA GPU settings for the assistant (optional)
 ```
 
@@ -103,10 +104,14 @@ curl -H 'Authorization: Bearer admin' http://127.0.0.1:8090/api/v1/jobs
 ## Building images
 
 ```sh
-podman-compose build                                   # hub, UI, agent and Keycloak
+# hub, UI, agent and Keycloak, as localhost/itopsy-*
+podman-compose -f compose.yml -f compose.build.yml --profile agent build
+# one image, with a version
 podman build --target hub   -t itopsy-hub   --build-arg VERSION=v0.2.0 collector
 podman build --target agent -t itopsy-agent --build-arg VERSION=v0.2.0 collector
 ```
+
+`compose.yml` uses the published images. To run your own builds, pass the same two `-f` options to `up`: `podman-compose -f compose.yml -f compose.build.yml up -d --build`.
 
 `VERSION` is stamped into both binaries (`pkg/buildinfo`) and reported by agents to the hub.
 

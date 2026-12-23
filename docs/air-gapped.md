@@ -6,7 +6,7 @@ Itopsy needs no internet access at runtime: no cloud services, telemetry, licens
 
 | Item                                                                           | Where it comes from              | How to bring it in                          |
 | ------------------------------------------------------------------------------ | -------------------------------- | ------------------------------------------- |
-| Container images: `itopsy-hub`, `itopsy-ui`, `itopsy-agent`, `itopsy-keycloak` | Built from this repository       | `podman save` / `podman load`               |
+| Itopsy images: `siperal/itopsy` (hub, UI, agent, Keycloak)                     | Docker Hub                       | `podman save` / `podman load`               |
 | `memgraph/memgraph-mage` image (and optionally `memgraph/lab`)                 | Docker Hub                       | `podman save` / `podman load`               |
 | `postgres:17-alpine` image                                                     | Docker Hub                       | `podman save` / `podman load`               |
 | `ollama/ollama` image and a model (optional)                                   | Docker Hub, Ollama model library | `podman save`; copy the model directory     |
@@ -19,12 +19,14 @@ Itopsy needs no internet access at runtime: no cloud services, telemetry, licens
 
 ```sh
 git clone https://github.com/siperal/itopsy.git && cd itopsy
-podman-compose build
-podman pull docker.io/memgraph/memgraph-mage:3.12.0 docker.io/ollama/ollama:0.40.23 \
+podman pull \
+  docker.io/siperal/itopsy:hub-0.1.0 docker.io/siperal/itopsy:ui-0.1.0 \
+  docker.io/siperal/itopsy:agent-0.1.0 docker.io/siperal/itopsy:keycloak-0.1.0 \
+  docker.io/memgraph/memgraph-mage:3.12.0 docker.io/ollama/ollama:0.40.23 \
   docker.io/library/postgres:17-alpine
 podman save -o itopsy-images.tar \
-  localhost/itopsy-hub:latest localhost/itopsy-ui:latest localhost/itopsy-agent:latest \
-  localhost/itopsy-keycloak:latest \
+  docker.io/siperal/itopsy:hub-0.1.0 docker.io/siperal/itopsy:ui-0.1.0 \
+  docker.io/siperal/itopsy:agent-0.1.0 docker.io/siperal/itopsy:keycloak-0.1.0 \
   docker.io/memgraph/memgraph-mage:3.12.0 docker.io/ollama/ollama:0.40.23 \
   docker.io/library/postgres:17-alpine
 
@@ -69,7 +71,7 @@ podman volume export ollama-models -o ollama-models.tar
 ```sh
 podman load -i itopsy-images.tar
 cp .env.example .env && $EDITOR .env
-podman-compose up -d                     # no --build: the images are already loaded
+podman-compose up -d                     # uses the loaded images
 # optional, for the assistant:
 #   podman volume create itopsy_ollama_models
 #   podman volume import itopsy_ollama_models ollama-models.tar
@@ -86,6 +88,6 @@ For nmap, point the agent machines at your internal package mirror (the agent in
 | -------------- | --------------------------------------- | ---------------------------------------------------- |
 | Grype database | Weekly or more often                    | Download on a connected machine, upload on **Tools** |
 | Tools          | When a release fixes something you need | Same; agents update on their next round              |
-| Itopsy         | With each release                       | Rebuild and transfer the images and agent binaries   |
+| Itopsy         | With each release                       | Pull and transfer the images, rebuild agent binaries |
 
 The Tools page flags a Grype database older than 7 days.

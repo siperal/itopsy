@@ -12,7 +12,7 @@ go build -o ../bin/itopsy-collector ./cmd                      # this platform
 GOOS=windows GOARCH=amd64 go build -o ../bin/itopsy-collector.exe ./cmd
 ```
 
-Or use the container image (`podman-compose build agent`, or `--target agent` on `collector/Dockerfile`).
+Or use the container image `docker.io/siperal/itopsy:agent-0.1.0` (`linux/amd64`), or build it with `--target agent` on `collector/Dockerfile`.
 
 ## Run it
 

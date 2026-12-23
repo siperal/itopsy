@@ -9,6 +9,9 @@
 #   podman-compose --profile tools up -d      # + Memgraph Lab
 #   podman-compose down -v                    # tear down + remove volumes
 #
+# The Itopsy images come from Docker Hub (linux/amd64). To build them from this
+# source tree instead, add compose.build.yml.
+#
 # Ports bind to 127.0.0.1 by default. Remote agents need to reach the hub:
 # set HUB_BIND=0.0.0.0 in .env (and put TLS in front of it in production).
 # Users sign in to the UI through Keycloak; see docs/authentication.md.
@@ -83,10 +86,7 @@ services:
   # the graph. Also used by the UI for manual imports and agent status.
   # ---------------------------------------------------------------------------
   hub:
-    build:
-      context: ./collector
-      target: hub
-    image: localhost/itopsy-hub:latest
+    image: docker.io/siperal/itopsy:hub-0.1.0
     container_name: itopsy_hub
     environment:
       <<: [*common-env, *graph-env]
@@ -113,9 +113,7 @@ services:
   # UI — Next.js app (graph views, insights, mitigations, assistant)
   # ---------------------------------------------------------------------------
   ui:
-    build:
-      context: ./ui
-    image: localhost/itopsy-ui:latest
+    image: docker.io/siperal/itopsy:ui-0.1.0
     container_name: itopsy_ui
     environment:
       <<: *common-env
@@ -156,9 +154,7 @@ services:
   # Admin console: ${KEYCLOAK_URL}/admin (bootstrap admin from .env).
   # ---------------------------------------------------------------------------
   keycloak:
-    build:
-      context: ./keycloak
-    image: localhost/itopsy-keycloak:latest
+    image: docker.io/siperal/itopsy:keycloak-0.1.0
     container_name: itopsy_keycloak
     entrypoint: ["/bin/bash", "-c"]
     command:
@@ -253,10 +249,7 @@ services:
   # ---------------------------------------------------------------------------
   agent:
     profiles: ["agent"]
-    build:
-      context: ./collector
-      target: agent
-    image: localhost/itopsy-agent:latest
+    image: docker.io/siperal/itopsy:agent-0.1.0
     container_name: itopsy_agent
     network_mode: host
     cap_add: [NET_RAW, NET_ADMIN]
