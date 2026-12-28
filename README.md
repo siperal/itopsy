@@ -2,6 +2,10 @@
 
 **Itopsy maps your hosts, Active Directory and software into one graph, then lets you ask questions about it in plain language. It runs entirely on your own servers, including in air-gapped networks, with the AI on your own hardware.**
 
+**[Website](https://www.itopsy.com)** · **[Live demo](https://demo.itopsy.com)** (sample data, no sign-in) · [Documentation](docs/README.md)
+
+![Insights page: open findings and vulnerabilities by severity, identity exposure, top risks and most vulnerable packages](docs/images/insights.png)
+
 Itopsy does not reinvent scanners. It runs well-known open-source collectors (nmap, Syft, Grype, RustHound-CE, AzureHound, PEASS-ng), or imports their output, and puts the results into a single [Memgraph](https://memgraph.com) graph. Because the data lives in one graph, Itopsy can link what each tool sees on its own: the AD computer `SQL01.LAB.LOCAL`, the host nmap found at `10.20.0.9`, and the software inventory the agent took on that machine become one machine. Findings can then follow an attack path across layers. For example: _a Domain Admin is logged on to a workstation that runs a library with a known, exploited vulnerability._
 
 > Status: early release (0.x). The data model, API and configuration may still change between minor versions.
@@ -26,6 +30,10 @@ Itopsy does not reinvent scanners. It runs well-known open-source collectors (nm
 - **English and Turkish.** The UI, the sign-in pages, the findings and the assistant work in both languages ([how](docs/configuration.md#language)).
 - **Self-hosted, offline-capable.** No cloud services, telemetry or license server. Everything runs from one `compose.yml`.
 - **Free and open source, with professional support available.** No paid edition or license keys. Implementation, maintenance and support contracts are available from Siperal ([how](docs/support.md)).
+
+![Identity view: the shortest attack paths from enabled users to Domain Admins](docs/images/attack-paths.png)
+
+_The Identity view, showing the shortest attack paths to Domain Admins in the demo data._
 
 ## How it compares
 

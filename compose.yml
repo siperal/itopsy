@@ -86,7 +86,7 @@ services:
   # the graph. Also used by the UI for manual imports and agent status.
   # ---------------------------------------------------------------------------
   hub:
-    image: docker.io/siperal/itopsy:hub-0.1.0
+    image: docker.io/siperal/itopsy:hub-0.2.0
     container_name: itopsy_hub
     environment:
       <<: [*common-env, *graph-env]
@@ -113,7 +113,7 @@ services:
   # UI — Next.js app (graph views, insights, mitigations, assistant)
   # ---------------------------------------------------------------------------
   ui:
-    image: docker.io/siperal/itopsy:ui-0.1.0
+    image: docker.io/siperal/itopsy:ui-0.2.0
     container_name: itopsy_ui
     environment:
       <<: *common-env
@@ -154,7 +154,7 @@ services:
   # Admin console: ${KEYCLOAK_URL}/admin (bootstrap admin from .env).
   # ---------------------------------------------------------------------------
   keycloak:
-    image: docker.io/siperal/itopsy:keycloak-0.1.0
+    image: docker.io/siperal/itopsy:keycloak-0.2.0
     container_name: itopsy_keycloak
     entrypoint: ["/bin/bash", "-c"]
     command:
@@ -249,7 +249,7 @@ services:
   # ---------------------------------------------------------------------------
   agent:
     profiles: ["agent"]
-    image: docker.io/siperal/itopsy:agent-0.1.0
+    image: docker.io/siperal/itopsy:agent-0.2.0
     container_name: itopsy_agent
     network_mode: host
     cap_add: [NET_RAW, NET_ADMIN]
