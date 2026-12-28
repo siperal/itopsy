@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // The hub of the demo: answers the hub API (collector/internal/hub/server.go)
 // with sample data and refuses every change.
 import { demoTexts } from "@/demo/texts";

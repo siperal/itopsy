@@ -2,7 +2,7 @@
   "name": "itopsy-keycloak-theme",
   "version": "0.1.0",
   "description": "Itopsy sign-in theme for Keycloak",
-  "license": "AGPL-3.0-or-later",
+  "license": "Apache-2.0",
   "private": true,
   "type": "module",
   "scripts": {

@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // Collects the license texts of the npm packages the UI ships with into
 // public/licenses/third-party.txt. Runs before "npm run build".
 import fs from "node:fs";

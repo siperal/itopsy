@@ -3,7 +3,7 @@
 ## Repository layout
 
 ```
-collector/                 Go module: agent, hub and ingestion   (Apache-2.0; hub AGPL-3.0)
+collector/                 Go module: agent, hub and ingestion   (Apache-2.0)
   cmd/                     itopsy-collector (agent) entry point
   cmd/server/              itopsy-server (hub) entry point
   internal/itopsy/         agent round: tools, collection, upload
@@ -13,7 +13,7 @@ collector/                 Go module: agent, hub and ingestion   (Apache-2.0; hu
   internal/correlate/      links machines across sources
   pkg/tools/               tool catalog, vendor downloads, verification
   pkg/...                  runners for each external tool, config, helpers
-ui/                        Next.js app                           (AGPL-3.0)
+ui/                        Next.js app                           (Apache-2.0)
   app/                     pages and API routes (api/auth: sign-in)
   components/              React components
   lib/                     graph model, queries, dataset, findings; lib/auth: OIDC and sessions;
@@ -22,7 +22,7 @@ ui/                        Next.js app                           (AGPL-3.0)
   mock/                    demo graph for ITOPSY_DATA_SOURCE=mock (advisories: GitHub Advisory Database, CC-BY-4.0)
 config/collector.yaml      annotated agent configuration
 config/keycloak/           Keycloak realm imported on first start
-keycloak/                  Keycloak image with the Itopsy sign-in theme (AGPL-3.0)
+keycloak/                  Keycloak image with the Itopsy sign-in theme (Apache-2.0)
 samples/                   small lab dataset, one file per import type (advisories: GitHub Advisory Database, CC-BY-4.0)
 demo/                      builds the static public demo from ui/ (see demo/README.md)
 docs/                      this documentation
@@ -128,19 +128,11 @@ The images contain the license texts of their dependencies in `/licenses`. If yo
 
 ## License headers
 
-Every source file starts with an SPDX header. Use `Apache-2.0` in `collector/` (except `internal/hub` and `cmd/server`) and `AGPL-3.0-or-later` everywhere else:
+Every source file starts with an SPDX header:
 
 ```go
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
 ```
 
-AGPL files have a third line, for the [attribution term](../LICENSING.md#attribution):
-
-```go
-// SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
-```
-
-`LICENSE` and `NOTICE` have copies in `collector/internal/hub/`, `keycloak/` and `ui/public/licenses/`, because each image is built from its own directory. Change them together; `npm test` in `ui/` compares them.
+`LICENSE` and `NOTICE` have copies in `keycloak/` and `ui/public/licenses/`, and `collector/` has its own, because each image is built from its own directory. Change them together; `npm test` in `ui/` compares them.

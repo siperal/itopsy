@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 import type { AuthProblem } from "../auth/config";
 import type { NodeKind } from "../graph";
 import type { FindingCategory } from "../findings";
@@ -877,11 +876,11 @@ export const en = {
     title: "Legal notices",
     license: "License",
     licenseText:
-      "Itopsy is free software. You may use, share and change it under the GNU Affero General Public License, version 3 or later, with the attribution term in the notice below. The agent is under the Apache License 2.0.",
+      "Itopsy is open source. You may use, share and change it under the Apache License 2.0.",
     warranty: "Itopsy comes with ABSOLUTELY NO WARRANTY, to the extent permitted by law.",
     notice: "Copyright and attribution notice",
     source: "Source code",
-    sourceText: "You are entitled to the source code of the version you are using:",
+    sourceText: "The source code of Itopsy is available at:",
     thirdParty: "Third-party components",
     packages: "Packages in the web interface",
     font: (name: string) => `${name} font (SIL Open Font License 1.1)`,

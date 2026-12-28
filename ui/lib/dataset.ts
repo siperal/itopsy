@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // Server-side: loads the flat, query-friendly view of the graph that the
 // findings engine, the insights dashboard and the assistant all work on.
 // Live mode runs targeted Cypher aggregations; mock mode derives the same

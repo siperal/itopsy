@@ -8,9 +8,8 @@
 #   sh licenses.sh OUTPUT_DIR
 set -eu
 out=${1:?usage: licenses.sh OUTPUT_DIR}
-mkdir -p "$out/itopsy/hub" "$out/go"
+mkdir -p "$out/itopsy" "$out/go"
 cp LICENSE NOTICE "$out/itopsy/"
-cp internal/hub/LICENSE internal/hub/NOTICE "$out/itopsy/hub/"
 
 goroot=$(go env GOROOT)
 cp "$goroot/LICENSE" "$out/go/"

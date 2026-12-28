@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // API tokens for headless clients (MCP): admins list and issue them here; the
 // hub stores them hashed (collector/internal/hub/tokens.go).
 import { NextRequest, NextResponse } from "next/server";

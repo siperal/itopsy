@@ -25,7 +25,7 @@ Questions and bug reports in the issue tracker are answered on a best-effort bas
    ```
 
 5. Update the documentation in `docs/` when behaviour, configuration or the data model changes.
-6. Start every new source file with the SPDX header of its directory (see [docs/development.md](docs/development.md#license-headers)).
+6. Start every new source file with the SPDX header (see [docs/development.md](docs/development.md#license-headers)).
 7. Open a pull request that explains the problem and the solution.
 
 ## Guidelines
@@ -37,7 +37,7 @@ Questions and bug reports in the issue tracker are answered on a best-effort bas
 
 ## Sign your commits
 
-Contributions are accepted under the license of the directory they change, including the [attribution term](LICENSING.md#attribution) of the AGPL parts (see [LICENSING.md](LICENSING.md)). To certify that you have the right to submit your work under that license, sign off every commit according to the [Developer Certificate of Origin](https://developercertificate.org/):
+Contributions are accepted under the [Apache License 2.0](LICENSE). To certify that you have the right to submit your work under that license, sign off every commit according to the [Developer Certificate of Origin](https://developercertificate.org/):
 
 ```sh
 git commit -s -m "Describe the change"

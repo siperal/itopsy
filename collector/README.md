@@ -90,4 +90,4 @@ podman build --target hub -t itopsy-hub .     # or --target agent
 
 ## License
 
-This module is licensed under the [Apache License 2.0](LICENSE), except `internal/hub/` and `cmd/server/`, which are part of the hub and licensed under the [GNU AGPL v3.0 or later](../LICENSE). See [LICENSING.md](../LICENSING.md).
+This module, including the hub, is licensed under the [Apache License 2.0](LICENSE). See [LICENSING.md](../LICENSING.md).

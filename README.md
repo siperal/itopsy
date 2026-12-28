@@ -83,6 +83,26 @@ Optional profiles:
 
 Full walk-through: [docs/getting-started.md](docs/getting-started.md).
 
+## Connect an AI agent (MCP)
+
+With Itopsy running, create an API token on the **MCP access** page and add the server to your client. For Claude Code:
+
+```sh
+claude mcp add --transport http itopsy http://localhost:3000/api/mcp \
+  --header "Authorization: Bearer itp_…"
+```
+
+The 12 tools are read-only and return JSON: findings, machines, software usage, attack paths and graph nodes. `run_cypher` is available to administrators only. OAuth sign-in and other clients are covered in [docs/mcp.md](docs/mcp.md).
+
+## Known limitations
+
+- Text planted in scanned systems can mislead an AI model. Check answers against the graph views before you act on them.
+- There are two roles, viewer and administrator. A viewer sees the whole graph.
+- Hub tokens are static shared secrets, and the hub does not terminate TLS itself.
+- Published container images are `linux/amd64` only. Build from source on other architectures.
+
+More in [docs/security.md](docs/security.md#known-limitations).
+
 ## Documentation
 
 | Guide                                       | Contents                                                       |
@@ -120,10 +140,7 @@ Bug reports, ideas and pull requests are welcome. Start with [CONTRIBUTING.md](C
 
 ## License
 
-Itopsy is open source:
-
-- the agent and ingestion code in `collector/` are under [Apache-2.0](collector/LICENSE);
-- the hub and the web UI are under [AGPL-3.0-or-later](LICENSE), with an [attribution term](LICENSING.md#attribution): modified versions must keep the line "Based on Itopsy by Siperal Bilisim LTD, https://www.siperal.com".
+Itopsy is open source under the [Apache License 2.0](LICENSE). Release v0.1.0 was published with the hub and web UI under AGPL-3.0-or-later; that release keeps its license.
 
 If you use Itopsy or write about it, we appreciate a mention of "Itopsy by [Siperal](https://www.siperal.com)".
 

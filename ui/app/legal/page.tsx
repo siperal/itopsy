@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 "use client";
 
 import Container from "@/components/Container";
@@ -31,7 +30,7 @@ function ExternalLink({
   );
 }
 
-/** The Appropriate Legal Notices of the AGPL. Modified versions must keep the attribution (see NOTICE). */
+/** Copyright, license and third-party notices. */
 export default function LegalView() {
   const t = useI18n().t.legal;
   return (
@@ -56,8 +55,8 @@ export default function LegalView() {
             <p>{t.warranty}</p>
             <ul className="list-disc pl-5">
               <li>
-                <ExternalLink href="/licenses/AGPL-3.0.txt">
-                  GNU Affero General Public License 3.0
+                <ExternalLink href="/licenses/Apache-2.0.txt">
+                  Apache License 2.0
                 </ExternalLink>
               </li>
               <li>

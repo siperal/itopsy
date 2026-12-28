@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // The assistant's model server: Ollama, or any server with an OpenAI-style API
 // (llama.cpp, vLLM, LM Studio, ...). Pure functions, no I/O.
 

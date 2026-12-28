@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // AI infrastructure: LLM servers, notebooks, ML platforms and vector stores
 // found by nmap, and AI/ML packages found in SBOMs. Pure functions, no I/O.
 

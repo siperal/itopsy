@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 import neo4j, { Driver, Record as Neo4jRecord } from "neo4j-driver";
 import { promises as fs } from "fs";
 import path from "path";

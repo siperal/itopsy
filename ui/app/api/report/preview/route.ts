@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // The scheduled report as the hub would send it now (admin).
 import { NextResponse } from "next/server";
 import { requireRole } from "@/lib/auth/guard";

@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // Server-side helpers for route handlers that pass a hub response through.
 import { NextResponse } from "next/server";
 import { serverMessages } from "./i18n/server";

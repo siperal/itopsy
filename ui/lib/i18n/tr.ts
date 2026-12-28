@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 import type { Messages } from "./index";
 
 /**
@@ -915,11 +914,11 @@ export const tr: Messages = {
     title: "Yasal bildirimler",
     license: "Lisans",
     licenseText:
-      "Itopsy özgür bir yazılımdır. GNU Affero Genel Kamu Lisansı sürüm 3 veya sonrası ile aşağıdaki bildirimde yer alan atıf koşulu kapsamında kullanabilir, paylaşabilir ve değiştirebilirsiniz. Ajan, Apache Lisansı 2.0 ile sunulur.",
+      "Itopsy açık kaynaklı bir yazılımdır. Apache Lisansı 2.0 kapsamında kullanabilir, paylaşabilir ve değiştirebilirsiniz.",
     warranty: "Itopsy, yasaların izin verdiği ölçüde HİÇBİR GARANTİ VERİLMEDEN sunulur.",
     notice: "Telif hakkı ve atıf bildirimi",
     source: "Kaynak kodu",
-    sourceText: "Kullandığınız sürümün kaynak kodunu edinme hakkınız vardır:",
+    sourceText: "Itopsy'nin kaynak koduna buradan ulaşabilirsiniz:",
     thirdParty: "Üçüncü taraf bileşenler",
     packages: "Web arayüzündeki paketler",
     font: (name) => `${name} yazı tipi (SIL Open Font License 1.1)`,

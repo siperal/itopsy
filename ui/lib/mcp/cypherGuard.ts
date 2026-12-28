@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // Checks ad-hoc Cypher from the MCP `run_cypher` tool before it reaches
 // Memgraph. The query also runs in a read session, but Memgraph does not
 // enforce the access mode, so this guard is the real barrier: it accepts one

@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // Answers the UI's /api requests in the browser, with the app's own route
 // handlers. They work on the replaced lib/db.ts, lib/hub.ts and
 // lib/auth/guard.ts, so nothing leaves the page but requests for static files.

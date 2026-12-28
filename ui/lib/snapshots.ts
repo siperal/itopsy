@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // Server-side: pushes the computed findings to the hub as snapshots, so the
 // hub can track change, verify fixes and drive ticketing without anyone
 // signed in. Started once per server process from instrumentation.ts.

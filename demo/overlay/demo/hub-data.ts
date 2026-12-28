@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // Sample hub state for the Agents, Tools, Changes, Integrations and MCP pages.
 // Times are relative to the visit, so the demo never looks abandoned. Names
 // match the sample graphs in ui/mock.

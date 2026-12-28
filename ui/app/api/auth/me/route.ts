@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 import { NextResponse } from "next/server";
 import { currentCaller } from "@/lib/auth/guard";
 import { serverMessages } from "@/lib/i18n/server";

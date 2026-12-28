@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 
 // Prints the tool catalog as the hub's /api/v1/tools shows it (listTools in
 // collector/internal/hub/tools.go), for the Tools page of the demo.

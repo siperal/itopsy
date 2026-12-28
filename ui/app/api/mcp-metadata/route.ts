@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // OAuth 2.0 Protected Resource Metadata (RFC 9728) for the MCP endpoint, served
 // at /.well-known/oauth-protected-resource[/api/mcp] (rewrites in next.config.ts).
 // MCP clients read it to find the Keycloak realm to sign in with.

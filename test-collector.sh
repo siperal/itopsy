@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 # Copyright 2026 Siperal Bilisim LTD
-# Additional terms under AGPL section 7(b) apply: see NOTICE.
 # Developer helper: build the collector and run one of the common modes.
 #   ./test-collector.sh collect     # collect only (syft + grype + nmap), no upload
 #   ./test-collector.sh upload      # collect and upload to the hub (ITOPSY_SERVER_URL / _TOKEN)

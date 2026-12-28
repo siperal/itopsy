@@ -1,0 +1,10 @@
+# False positives: Azure built-in role IDs (public), a test label, an empty
+# compose default and SHA-1 checksums in the demo data.
+5fa23925076ad9ed87e7fe0043863bf4b0508194:collector/internal/azurerm/azurerm.go:generic-api-key:61
+5fa23925076ad9ed87e7fe0043863bf4b0508194:collector/internal/azurerm/azurerm.go:generic-api-key:65
+5fa23925076ad9ed87e7fe0043863bf4b0508194:collector/internal/azurerm/azurerm.go:generic-api-key:66
+5fa23925076ad9ed87e7fe0043863bf4b0508194:collector/internal/hub/ticketing/ticketing_test.go:generic-api-key:48
+5fa23925076ad9ed87e7fe0043863bf4b0508194:compose.yml:generic-api-key:176
+5fa23925076ad9ed87e7fe0043863bf4b0508194:ui/mock/compliance.json:sourcegraph-access-token:1030
+5fa23925076ad9ed87e7fe0043863bf4b0508194:ui/mock/compliance.json:sourcegraph-access-token:166
+5fa23925076ad9ed87e7fe0043863bf4b0508194:ui/mock/compliance.json:sourcegraph-access-token:82

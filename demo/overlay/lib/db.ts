@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // The sample graphs, fetched as static files. There is no database: code that
 // reaches a live query has missed its isMock() branch.
 import { BUILD, MOCKS } from "@/demo/generated";

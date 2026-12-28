@@ -50,7 +50,7 @@ Itopsy takes SBOMs (Syft, CycloneDX, SPDX) and Grype reports per machine and pla
 
 These platforms combine many data sources (their own scanners, EDR, cloud, identity) into attack-path analysis and risk prioritisation, with broad integrations, mature reporting and vendor support. They are usually delivered from the cloud or depend on the vendor's ecosystem, and are licensed commercially.
 
-Itopsy follows the same idea (attack paths across layers, prioritised findings, ticketing with fix verification, change tracking) at a smaller scale. In exchange, it is open source (AGPL / Apache-2.0), self-hosted and works offline.
+Itopsy follows the same idea (attack paths across layers, prioritised findings, ticketing with fix verification, change tracking) at a smaller scale. In exchange, it is open source (Apache-2.0), self-hosted and works offline.
 
 **Choose a commercial platform** for enterprise coverage, supported integrations and vendor support. **Choose Itopsy** where data must stay on-premises or offline, or where a self-hosted open-source tool fits better.
 

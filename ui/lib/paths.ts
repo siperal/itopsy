@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // Attack paths from one AD principal to up to three targets (server-side).
 // Shared by the Identity path finder and the MCP shortest_paths tool.
 import { isMock, readGraph, readMock } from "./db";

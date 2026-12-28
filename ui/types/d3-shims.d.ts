@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // Minimal typings for the parts of d3 used to zoom the Orb canvas to a node.
 // (d3 ships without types; @types/d3-* would pull in a lot for 3 calls.)
 declare module "d3-zoom" {

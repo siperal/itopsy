@@ -1,6 +1,5 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
-// Additional terms under AGPL section 7(b) apply: see NOTICE.
 // "Server" code runs in the visitor's browser here; pages are built in English
 // and rendered in the visitor's language once loaded (client.tsx).
 import { messages, type Messages } from "./index";

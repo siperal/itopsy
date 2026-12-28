@@ -5,8 +5,8 @@ Itopsy has three components and one database. Each can run on its own machine; t
 | Component | Binary / image | Language | License |
 |---|---|---|---|
 | Agent | `itopsy-collector`, `itopsy-agent` image | Go | Apache-2.0 |
-| Hub | `itopsy-server`, `itopsy-hub` image | Go | AGPL-3.0-or-later |
-| UI | `itopsy-ui` image | TypeScript, Next.js | AGPL-3.0-or-later |
+| Hub | `itopsy-server`, `itopsy-hub` image | Go | Apache-2.0 |
+| UI | `itopsy-ui` image | TypeScript, Next.js | Apache-2.0 |
 | Graph database | Memgraph (official image) | | Memgraph's license |
 | Language model (optional) | Ollama (official image) | | Ollama's and the model's licenses |
 
