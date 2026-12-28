@@ -15,6 +15,7 @@ import {
   defaultStrategy,
   getNodeShape,
   NodeShape,
+  hasWebGL,
   ORB_WEBGL_THRESHOLD,
 } from "@/lib/orb";
 import {
@@ -502,7 +503,8 @@ export default function GraphView({
     if (!containerRef.current) return;
     const orb = new OrbView<BaseNode, BaseEdge>(containerRef.current, {
       render: {
-        type: big ? RendererType.WEBGL : RendererType.CANVAS,
+        // The canvas renderer is slower on large graphs but works everywhere.
+        type: big && hasWebGL() ? RendererType.WEBGL : RendererType.CANVAS,
         backgroundColor: "#ffffff",
         // eslint-disable-next-line @typescript-eslint/no-explicit-any
       } as any,

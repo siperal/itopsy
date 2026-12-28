@@ -4,6 +4,21 @@
 
 export const ORB_WEBGL_THRESHOLD = 1000;
 
+/**
+ * Whether the browser can draw with WebGL 2, which Orb's WebGL renderer needs.
+ * It throws without it: no GPU acceleration, some VMs and remote desktops.
+ */
+export function hasWebGL(): boolean {
+  try {
+    const gl = document.createElement("canvas").getContext("webgl2");
+    // Browsers limit the number of live contexts: release this one right away.
+    gl?.getExtension("WEBGL_lose_context")?.loseContext();
+    return gl !== null;
+  } catch {
+    return false;
+  }
+}
+
 // Deliberately NOT importing anything from '@memgraph/orb' here.
 //
 // GraphView.tsx (a Client Component) still gets server-rendered for its
