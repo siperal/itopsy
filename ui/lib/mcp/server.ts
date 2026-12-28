@@ -64,7 +64,7 @@ function wrap<A>(caller: McpCaller, name: string, fn: (args: A) => Promise<unkno
 }
 
 export function buildServer(caller: McpCaller): McpServer {
-  const server = new McpServer({ name: "itopsy", version: "0.2.0" }, { instructions: INSTRUCTIONS });
+  const server = new McpServer({ name: "itopsy", version: "0.2.1" }, { instructions: INSTRUCTIONS });
 
   server.registerTool(
     "inventory_summary",

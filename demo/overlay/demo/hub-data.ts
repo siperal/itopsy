@@ -26,7 +26,7 @@ export const agents = () => [
   {
     device: DEVICE,
     remote: "192.168.0.106",
-    agentVersion: "v0.2.0",
+    agentVersion: "v0.2.1",
     firstSeen: ago(21 * DAY),
     lastSeen: ago(2 * HOUR),
     lastJob: "demo-agent-1",
@@ -44,7 +44,7 @@ const agentJob = (n: number) => ({
   kind: "agent",
   device: DEVICE,
   remote: "192.168.0.106",
-  agentVersion: "v0.2.0",
+  agentVersion: "v0.2.1",
   status: "done",
   bytes: 1_843_200 + n * 7_311,
   created: ago((n - 1) * DAY + 2 * HOUR),

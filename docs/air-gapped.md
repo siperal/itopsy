@@ -20,13 +20,13 @@ Itopsy needs no internet access at runtime: no cloud services, telemetry, licens
 ```sh
 git clone https://github.com/siperal/itopsy.git && cd itopsy
 podman pull \
-  docker.io/siperal/itopsy:hub-0.2.0 docker.io/siperal/itopsy:ui-0.2.0 \
-  docker.io/siperal/itopsy:agent-0.2.0 docker.io/siperal/itopsy:keycloak-0.2.0 \
+  docker.io/siperal/itopsy:hub-0.2.1 docker.io/siperal/itopsy:ui-0.2.1 \
+  docker.io/siperal/itopsy:agent-0.2.1 docker.io/siperal/itopsy:keycloak-0.2.1 \
   docker.io/memgraph/memgraph-mage:3.12.0 docker.io/ollama/ollama:0.40.23 \
   docker.io/library/postgres:17-alpine
 podman save -o itopsy-images.tar \
-  docker.io/siperal/itopsy:hub-0.2.0 docker.io/siperal/itopsy:ui-0.2.0 \
-  docker.io/siperal/itopsy:agent-0.2.0 docker.io/siperal/itopsy:keycloak-0.2.0 \
+  docker.io/siperal/itopsy:hub-0.2.1 docker.io/siperal/itopsy:ui-0.2.1 \
+  docker.io/siperal/itopsy:agent-0.2.1 docker.io/siperal/itopsy:keycloak-0.2.1 \
   docker.io/memgraph/memgraph-mage:3.12.0 docker.io/ollama/ollama:0.40.23 \
   docker.io/library/postgres:17-alpine
 
