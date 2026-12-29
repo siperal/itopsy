@@ -1,12 +1,15 @@
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
 import assert from "node:assert/strict";
+import { createServer } from "node:http";
+import type { AddressInfo } from "node:net";
 import { test } from "node:test";
 import {
   chatRequest,
   hasModel,
   llmConfig,
   modelsRequest,
+  openChat,
   parseChunk,
 } from "./llm.ts";
 
@@ -56,6 +59,56 @@ test("requests use the API's paths, options and key", () => {
     temperature: 0.2,
     messages: question,
   });
+});
+
+test("reasoning effort and answer length are sent only when set", () => {
+  const llm = llmConfig({
+    ITOPSY_OPENAI_URL: "http://llm/v1",
+    ITOPSY_OPENAI_REASONING_EFFORT: "none",
+    ITOPSY_OPENAI_MAX_TOKENS: "3000",
+  });
+  const body = JSON.parse(chatRequest(llm, question).body);
+  assert.equal(body.reasoning_effort, "none");
+  assert.equal(body.max_tokens, 3000);
+});
+
+test("a server that refuses the temperature is asked without one", async () => {
+  const seen: boolean[] = [];
+  const server = createServer(async (req, res) => {
+    let body = "";
+    for await (const c of req) body += c;
+    const { model, temperature } = JSON.parse(body);
+    seen.push(temperature !== undefined);
+    const bad =
+      model === "broken"
+        ? "max_tokens is too large"
+        : temperature !== undefined && "temperature is not supported";
+    res
+      .writeHead(bad ? 400 : 200)
+      .end(bad ? JSON.stringify({ error: { message: bad } }) : "data: [DONE]");
+  });
+  await new Promise<void>((r) => server.listen(0, "127.0.0.1", r));
+  const url = `http://127.0.0.1:${(server.address() as AddressInfo).port}`;
+  const ask = (model: string) => openChat({ ...openai, url, model }, question);
+  try {
+    assert.equal((await ask("strict")).status, 200);
+    assert.equal((await ask("strict")).status, 200);
+    assert.deepEqual(
+      seen,
+      [true, false, false],
+      "remembered after the first time",
+    );
+    const broken = await ask("broken");
+    assert.equal(broken.status, 400);
+    assert.match(
+      await broken.text(),
+      /max_tokens/,
+      "other errors stay readable",
+    );
+    assert.equal(seen.length, 4, "and are not retried");
+  } finally {
+    server.close();
+  }
 });
 
 test("the configured model is looked up in the server's list", () => {

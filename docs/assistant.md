@@ -30,7 +30,7 @@ On systems with SELinux (Fedora, RHEL), containers cannot open the GPU devices b
 
 ### Use another model server
 
-The assistant also works with servers that offer an OpenAI-style API, such as llama.cpp (`llama-server`), vLLM and LM Studio. Set these in `.env`, then run `podman-compose up -d` without the `ai` profile:
+The assistant also works with servers that offer an OpenAI-style API, such as llama.cpp (`llama-server`), vLLM and LM Studio, and with hosted services. Which one is your choice; none is preset. Set these in `.env`, then run `podman-compose up -d` without the `ai` profile:
 
 ```sh
 ITOPSY_OPENAI_URL=http://host.containers.internal:8080/v1
@@ -38,13 +38,29 @@ ITOPSY_OPENAI_MODEL=unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF:Q4_K_M
 ITOPSY_OPENAI_API_KEY=            # only if the server requires one
 ```
 
+Hosted services, with your own account and key:
+
+| Service | `ITOPSY_OPENAI_URL` | `ITOPSY_OPENAI_MODEL`, for example |
+| --- | --- | --- |
+| [Claude](https://platform.claude.com/docs/en/cli-sdks-libraries/libraries/openai-sdk) | `https://api.anthropic.com/v1` | `claude-opus-5-6` |
+| [DeepSeek](https://api-docs.deepseek.com/) | `https://api.deepseek.com` | `deepseek-flash` |
+| EVREN | `https://evren-llmapi.ssyz.org.tr/v1` | `deepseek-v4.1-flash`, with `ITOPSY_OPENAI_REASONING_EFFORT=none` |
+
 - **URL**: the base URL, usually ending in `/v1`. Itopsy calls `/models` and `/chat/completions` below it. When it is set, `OLLAMA_HOST` and `OLLAMA_MODEL` are ignored.
 - **Model**: a name from the server's list (`curl http://localhost:8080/v1/models`).
 - **A server on the same machine**: inside the UI container, `localhost` is the container itself. With Podman, use `host.containers.internal`, and let the server listen on an address containers can reach (for `llama-server`: `--host 0.0.0.0`, with a firewall in front of the port).
 - **Context window**: this API cannot set it per request. Start the server with at least 16,384 tokens (for `llama-server`: `-c 16384`).
-- **Reasoning models**: turn reasoning off on the server. Itopsy cannot do it through this API, and answers would start late.
+- **Reasoning models**: turn reasoning off, or answers start late. Set `ITOPSY_OPENAI_REASONING_EFFORT=none` if the server supports `reasoning_effort`; otherwise do it on the server.
+- **Temperature**: Itopsy asks for a low one, and leaves it out if the server refuses it, as current Claude models do.
+- **Answer length**: `ITOPSY_OPENAI_MAX_TOKENS` limits it, which also limits the cost of a paid service.
 
 The server receives every question together with the graph context: host names, accounts, vulnerabilities. Use one you trust with that data. With a hosted service, it leaves your network.
+
+### Limit per IP address
+
+An address that asks more than 20 questions in 10 minutes gets a warning and has to wait 15 minutes. Change the number with `ITOPSY_AI_RATE_LIMIT`; `0` turns the limit off. Colleagues behind the same NAT or VPN gateway share one address, so raise it if they run into it. The counts are kept in memory: a restart of the UI clears them.
+
+The UI takes the address from the last entry of `X-Forwarded-For`, which your reverse proxy adds. Without a proxy in front, a client can send that header itself and avoid the limit. Behind two proxies, all users appear as the inner one.
 
 ## How it answers (Graph-RAG)
 

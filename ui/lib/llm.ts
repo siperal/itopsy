@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Siperal Bilisim LTD
 // The assistant's model server: Ollama, or any server with an OpenAI-style API
-// (llama.cpp, vLLM, LM Studio, ...). Pure functions, no I/O.
+// (llama.cpp, vLLM, LM Studio, or a hosted service). Only openChat does I/O.
 
 export type LlmApi = "ollama" | "openai";
 
@@ -10,6 +10,10 @@ export interface LlmConfig {
   url: string;
   model: string;
   apiKey: string;
+  /** Sent as reasoning_effort if set, e.g. "none". Not every server knows it. */
+  reasoningEffort?: string;
+  /** Longest answer in tokens; unset = the server's default. */
+  maxTokens?: number;
 }
 
 /**
@@ -18,12 +22,16 @@ export interface LlmConfig {
  */
 export function llmConfig(env: Record<string, string | undefined>): LlmConfig {
   const openai = env.ITOPSY_OPENAI_URL?.trim();
+  const maxTokens = Number(env.ITOPSY_OPENAI_MAX_TOKENS);
+  const reasoningEffort = env.ITOPSY_OPENAI_REASONING_EFFORT?.trim();
   if (openai)
     return {
       api: "openai",
       url: openai.replace(/\/+$/, ""),
       model: env.ITOPSY_OPENAI_MODEL?.trim() ?? "",
       apiKey: env.ITOPSY_OPENAI_API_KEY?.trim() ?? "",
+      ...(reasoningEffort && { reasoningEffort }),
+      ...(Number.isInteger(maxTokens) && maxTokens > 0 && { maxTokens }),
     };
   return {
     api: "ollama",
@@ -73,12 +81,20 @@ export function hasModel(llm: LlmConfig, list: unknown): boolean {
 export function chatRequest(
   llm: LlmConfig,
   messages: { role: string; content: string }[],
+  sendTemperature = true,
 ): { url: string; headers: Record<string, string>; body: string } {
-  const temperature = 0.2;
+  const temperature = sendTemperature ? 0.2 : undefined;
   const body =
     llm.api === "openai"
       ? // This API has no setting for the context window: the server decides.
-        { model: llm.model, stream: true, temperature, messages }
+        {
+          model: llm.model,
+          stream: true,
+          temperature,
+          reasoning_effort: llm.reasoningEffort,
+          max_tokens: llm.maxTokens,
+          messages,
+        }
       : {
           model: llm.model,
           stream: true,
@@ -93,6 +109,33 @@ export function chatRequest(
     headers: { "Content-Type": "application/json", ...headers(llm) },
     body: JSON.stringify(body),
   };
+}
+
+// Servers (URL and model) that refused a temperature.
+const noTemperature = new Set<string>();
+
+/**
+ * Asks for a streamed answer. Some hosted models, such as current Claude models,
+ * answer 400 to any temperature but their own: ask those again without one.
+ */
+export async function openChat(
+  llm: LlmConfig,
+  messages: { role: string; content: string }[],
+  signal?: AbortSignal,
+): Promise<Response> {
+  const key = `${llm.url} ${llm.model}`;
+  const post = (sendTemperature: boolean) => {
+    const { url, headers, body } = chatRequest(llm, messages, sendTemperature);
+    return fetch(url, { method: "POST", headers, body, signal });
+  };
+  if (noTemperature.has(key)) return post(false);
+  const res = await post(true);
+  if (res.status !== 400 || !/temperature/i.test(await res.clone().text()))
+    return res;
+  await res.body?.cancel();
+  const retry = await post(false);
+  if (retry.ok) noTemperature.add(key);
+  return retry;
 }
 
 /**

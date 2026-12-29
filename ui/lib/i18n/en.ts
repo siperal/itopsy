@@ -1030,6 +1030,9 @@ export const en = {
     notReachable: "The model server is not reachable.",
     howToStart:
       "Start it with <code>podman-compose --profile ai up -d</code>, then pull a model: <code>podman exec itopsy_ollama ollama pull gemma4:12b</code>.",
+    tooMany: (minutes: number) =>
+      `Too many questions from your network address. The assistant is paused for you: please try again in ${minutes} ${minutes === 1 ? "minute" : "minutes"}.`,
+    busy: "The assistant is answering many questions right now. Please try again in a moment.",
     about: (node: string) => `about ${node}`,
     reading: "reading the graph…",
     stopped: "(stopped)",

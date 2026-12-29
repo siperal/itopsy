@@ -1093,6 +1093,9 @@ export const tr: Messages = {
     notReachable: "Model sunucusuna ulaşılamıyor.",
     howToStart:
       "<code>podman-compose --profile ai up -d</code> ile başlatın, ardından bir model indirin: <code>podman exec itopsy_ollama ollama pull gemma4:12b</code>.",
+    tooMany: (minutes) =>
+      `Ağ adresinizden çok fazla soru geldi. Asistan sizin için duraklatıldı: lütfen ${minutes} dakika sonra yeniden deneyin.`,
+    busy: "Asistan şu anda çok sayıda soruyu yanıtlıyor. Lütfen biraz sonra yeniden deneyin.",
     about: (node) => `konu: ${node}`,
     reading: "graf okunuyor…",
     stopped: "(durduruldu)",
