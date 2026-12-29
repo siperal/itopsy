@@ -24,6 +24,8 @@
 | `ITOPSY_DATA_SOURCE` | `memgraph` | `mock` serves the bundled demo graph instead |
 | `OLLAMA_HOST`, `OLLAMA_MODEL` | `http://ollama:11434`, `gemma4:12b` | Assistant model |
 | `ITOPSY_OPENAI_URL`, `ITOPSY_OPENAI_MODEL`, `ITOPSY_OPENAI_API_KEY` | | A model server with an OpenAI-style API, used instead of Ollama when the URL is set ([assistant.md](assistant.md#use-another-model-server)) |
+| `ITOPSY_OPENAI_REASONING_EFFORT`, `ITOPSY_OPENAI_MAX_TOKENS` | | Optional, for that server: `none` turns reasoning off where `reasoning_effort` is supported; the longest answer in tokens |
+| `ITOPSY_AI_RATE_LIMIT` | `20` | Assistant questions per IP address in 10 minutes; more pause the address for 15 minutes. `0` = no limit ([assistant.md](assistant.md#limit-per-ip-address)) |
 | `AGENT_COLLECT` | `syft,grype,nmap` | Collectors of the containerised agent |
 | `AGENT_SCAN_DIR` | `/usr` | Host directory the containerised agent inventories |
 | `AGENT_SUBNET`, `AGENT_DEPTH` | detect, `1` | nmap target and follow depth |
@@ -55,6 +57,8 @@
 | `ITOPSY_ADMIN_TOKEN` | | Admin token; without it, the Agents and Tools pages report that the hub is not configured |
 | `OLLAMA_HOST`, `OLLAMA_MODEL` | `http://localhost:11434`, `gemma4:12b` | Assistant model |
 | `ITOPSY_OPENAI_URL`, `ITOPSY_OPENAI_MODEL`, `ITOPSY_OPENAI_API_KEY` | | A model server with an OpenAI-style API, used instead of Ollama when the URL is set ([assistant.md](assistant.md#use-another-model-server)) |
+| `ITOPSY_OPENAI_REASONING_EFFORT`, `ITOPSY_OPENAI_MAX_TOKENS` | | Optional, for that server: `none` turns reasoning off where `reasoning_effort` is supported; the longest answer in tokens |
+| `ITOPSY_AI_RATE_LIMIT` | `20` | Assistant questions per IP address in 10 minutes; more pause the address for 15 minutes. `0` = no limit ([assistant.md](assistant.md#limit-per-ip-address)) |
 | `ITOPSY_SNAPSHOTS` | on | `off` stops sending finding snapshots to the hub after each ingestion (used for **What changed**, reports, ticket verification and `findings_diff`) |
 | `ITOPSY_MCP_AUDIENCE` | `itopsy-mcp` | Audience the MCP endpoint requires in Keycloak access tokens ([mcp.md](mcp.md)) |
 | `ITOPSY_AUTH`, `ITOPSY_PUBLIC_URL`, `ITOPSY_AUTH_*` | | Sign-in; see [authentication.md](authentication.md#ui-settings) |

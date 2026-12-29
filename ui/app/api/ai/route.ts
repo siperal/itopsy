@@ -9,10 +9,13 @@ import { isSuspicious, scanText, systemMessage } from "@/lib/assistantPrompt";
 import { messages as i18n } from "@/lib/i18n";
 import type { Lang } from "@/lib/i18n/lang";
 import { serverLang } from "@/lib/i18n/server";
-import { LLM, chatRequest, parseChunk } from "@/lib/llm";
+import { LLM, openChat, parseChunk } from "@/lib/llm";
+import { clientAddress, rateLimit, RateLimiter } from "@/lib/rateLimit";
 import { requireRole } from "@/lib/auth/guard";
 
 export const dynamic = "force-dynamic";
+
+const limiter = new RateLimiter(rateLimit(process.env.ITOPSY_AI_RATE_LIMIT));
 
 interface ChatMessage {
   role: "user" | "assistant";
@@ -180,6 +183,13 @@ export async function POST(request: NextRequest) {
   if (denied) return denied;
   const lang = await serverLang();
   const { ai: t, api } = i18n(lang);
+  const wait = limiter.hit(clientAddress(request.headers));
+  if (wait) {
+    return NextResponse.json(
+      { error: t.tooMany(Math.ceil(wait / 60_000)) },
+      { status: 429, headers: { "Retry-After": String(Math.ceil(wait / 1000)) } },
+    );
+  }
   let body: ChatRequest;
   try {
     body = (await request.json()) as ChatRequest;
@@ -194,10 +204,9 @@ export async function POST(request: NextRequest) {
 
   const context = await buildContext({ ...body, messages }, lang);
 
-  const chat = chatRequest(LLM, [{ role: "system", content: systemMessage(context, lang) }, ...messages]);
   let upstream: Response;
   try {
-    upstream = await fetch(chat.url, { method: "POST", headers: chat.headers, body: chat.body, signal: request.signal });
+    upstream = await openChat(LLM, [{ role: "system", content: systemMessage(context, lang) }, ...messages], request.signal);
   } catch (err) {
     const detail = err instanceof Error ? err.message : String(err);
     return NextResponse.json(
@@ -207,6 +216,11 @@ export async function POST(request: NextRequest) {
   }
   if (!upstream.ok || !upstream.body) {
     const text = await upstream.text().catch(() => "");
+    if (upstream.status === 429) {
+      // The model server's own limit, e.g. on parallel requests.
+      console.warn("assistant: the model server is busy:", text.slice(0, 300));
+      return NextResponse.json({ error: t.busy }, { status: 429, headers: { "Retry-After": "30" } });
+    }
     return NextResponse.json(
       { error: t.upstream(upstream.status, `${text.slice(0, 300) || t.noBody}${upstream.status === 404 && LLM.api === "ollama" ? t.pullHint(LLM.model) : ""}`) },
       { status: 502 },
